@@ -1,0 +1,16 @@
+[workspace]
+authors = ["Juliana Midlej <j200208@dac.unicamp.br>"]
+channels = ["conda-forge"]
+name = "recomendacao-cursos-analise"
+platforms = ["osx-arm64", "linux-64"]
+version = "0.1.0"
+
+[tasks]
+test = "PYTHONPATH=src python -m pytest"
+
+[dependencies]
+python = "3.12.*"
+pandas = ">=2,<3"
+pyarrow = "*"
+pyyaml = ">=6,<7"
+pytest = ">=8,<10"

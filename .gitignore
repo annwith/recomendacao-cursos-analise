@@ -1,0 +1,12 @@
+.pixi/*
+!.pixi/config.toml
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+/outputs/
+.vscode/
+
+# Windows download metadata surfaced by WSL
+*:Zone.Identifier
