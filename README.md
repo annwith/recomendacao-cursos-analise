@@ -11,9 +11,10 @@ plantados estão em `gabarito.json`.
 ## Estrutura
 
 ```
-src/       código da análise
-tests/     testes, sem rede
-outputs/   saídas geradas, por execução, fora do git
+src/          código da análise
+data/fontes/  arquivos oficiais da Cine e do IBGE, sem modificação (ver FONTES.md)
+tests/        testes, sem rede
+outputs/      saídas geradas, por execução, fora do git
 ```
 
 ## Uso
