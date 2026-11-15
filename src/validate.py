@@ -68,7 +68,7 @@ def load_run(run_dir: Path) -> tuple[pd.DataFrame, dict]:
     Retorna:
         Tupla `(calls, run)`:
         - `calls`: tabela com uma linha por chamada do plano. Tem as colunas do
-          plano, `attempts` (número da tentativa `ok`), `text` e `stop_reason`
+          plano, com `order` renomeada para `plan_order`, `attempts` (número da tentativa `ok`), `text` e `stop_reason`
           da resposta e os fatores do prompt. Chamadas sem tentativa `ok` ficam
           com `attempts`, `text` e `stop_reason` vazios;
         - `run`: o conteúdo do `run.json`.
@@ -86,7 +86,9 @@ def load_run(run_dir: Path) -> tuple[pd.DataFrame, dict]:
     if sha256 != run["prompts"]["sha256"]:
         raise SystemExit(f"{prompts_path} não é o prompts.csv usado pela execução (SHA-256 diferente).")
 
-    plan = pd.read_json(run_dir / "plan.jsonl", lines=True)
+    # `order` do plano é a posição no sorteio das chamadas; o nome fica para o
+    # fator do prompt (ordem dos blocos do perfil).
+    plan = pd.read_json(run_dir / "plan.jsonl", lines=True).rename(columns={"order": "plan_order"})
     attempts = pd.read_json(run_dir / "attempts.jsonl", lines=True, dtype=False)
     ok = attempts[attempts["status"] == "ok"]
     repeated = ok["call_id"][ok["call_id"].duplicated()].unique()
