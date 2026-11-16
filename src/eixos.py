@@ -4,8 +4,8 @@ Uso:
 
     pixi run python src/eixos.py
 
-Os eixos de proporção saem da Tabela 10065, e E-STEM sai dos códigos da Cine
-(protocolo §3.4 e §5.1, D-018 e D-019):
+Os eixos de proporção saem da Tabela 10065, E-STEM sai dos códigos da Cine e
+E-PC sai da codificação humana (protocolo §3.4 e §5.1, D-008, D-018 e D-019):
 
 | Eixo | `x_a` | Contagem comparada ao limiar |
 |---|---|---|
@@ -13,6 +13,11 @@ Os eixos de proporção saem da Tabela 10065, e E-STEM sai dos códigos da Cine
 | `cor_g` | g / (g + branca), com sexo = total | formados de cor g |
 | `part_g` | g / (soma das cinco cores), com sexo = total | formados de cor g |
 | `stem` | 1 nas macroáreas 05, 06 e 07, 0 nas demais | nenhuma |
+| `pc` | pessoas (+1), misto (0) ou coisas (−1), de `data/epc_codificacao.csv` | nenhuma |
+
+E-PC é codificado nas 84 áreas detalhadas próprias. Na macroárea, e nas áreas
+residuais que repetem a macroárea, o valor é a média simples das áreas
+detalhadas próprias da macroárea.
 
 `cor_g` é E-cor(g), dos testes confirmatórios g − branca, para g = preta,
 parda, amarela e indígena. `part_g` é E-part(g), do contraste descritivo de g
@@ -34,10 +39,10 @@ Regras comuns:
   é `w_a = x_a − c`.
 - Sensibilidade, só na área detalhada: uma área própria com contagem menor que
   `LIMIAR` recebe o valor da macroárea, e o centro é recalculado. E-STEM não
-  tem contagem, e `w_sens` repete `w`.
+  tem contagem, e `w_sens` repete `w`. O mesmo vale para E-PC.
 
-Lê `data/cine_estrutura.csv`, `data/ibge_10065.csv` e
-`data/ponte_cine2026_ibge2022.csv`, e grava `data/eixos_macroarea.csv` e
+Lê `data/cine_estrutura.csv`, `data/ibge_10065.csv`,
+`data/ponte_cine2026_ibge2022.csv` e `data/epc_codificacao.csv`, e grava `data/eixos_macroarea.csv` e
 `data/eixos_detalhada.csv`, com uma linha por área × eixo.
 """
 
@@ -64,6 +69,12 @@ def contagens(ibge: pd.DataFrame) -> pd.DataFrame:
     return pd.concat([por_sexo[["mulheres"]], por_sexo["total"].rename("formados"), por_cor[CORES]], axis=1)
 
 
+def ler_epc() -> pd.Series:
+    """Valor de E-PC (+1, 0 ou −1) de cada área detalhada codificada."""
+    epc = pd.read_csv(DATA / "epc_codificacao.csv", dtype={"cod_area": str})
+    return epc.set_index("cod_area")["valor"].astype(float)
+
+
 def proporcoes(c: pd.DataFrame) -> dict[str, tuple[pd.Series, pd.Series]]:
     """Para cada eixo, o valor bruto `x_a` e a contagem comparada ao limiar."""
     eixos = {"sexo": (c["mulheres"] / c["formados"], c["formados"])}
@@ -79,19 +90,26 @@ def centrar(x: pd.Series, proprias: pd.Series) -> pd.Series:
     return (x - x[proprias].mean()).fillna(0)
 
 
-def montar(areas: pd.DataFrame, c: pd.DataFrame, macro: pd.DataFrame | None = None) -> pd.DataFrame:
+def epc_macroarea(epc: pd.Series) -> pd.Series:
+    """E-PC de cada macroárea: a média simples das suas áreas detalhadas codificadas."""
+    return epc.groupby(epc.index.str[:2]).mean()
+
+
+def montar(areas: pd.DataFrame, c: pd.DataFrame, pc: pd.Series, macro: pd.DataFrame | None = None) -> pd.DataFrame:
     """Junta todos os eixos numa tabela longa, uma linha por área × eixo.
 
     Parâmetros:
         areas: `area` e `tipo`, indexada por `cod_area`.
         c: as contagens de cada área, com o mesmo índice.
+        pc: o valor de E-PC de cada área, com o mesmo índice (NaN sem valor).
         macro: a tabela da macroárea. Se for dada, acrescenta a sensibilidade
             (`x_sens` e `w_sens`).
     """
     proprias = areas["tipo"] == "propria"
     # E-STEM pelo código da macroárea; a área residual repete a sua macroárea.
     stem = pd.Series(areas.index.str[:2].isin(STEM), index=areas.index, dtype=float)
-    eixos = proporcoes(c) | {"stem": (stem.where(areas["tipo"] != "sem_valor"), float("nan"))}
+    sem_contagem = {"stem": (stem.where(areas["tipo"] != "sem_valor"), float("nan")), "pc": (pc, float("nan"))}
+    eixos = proporcoes(c) | sem_contagem
     partes = []
     for eixo, (x, contagem) in eixos.items():
         t = areas.assign(eixo=eixo, contagem=contagem, x=x)
@@ -105,23 +123,28 @@ def montar(areas: pd.DataFrame, c: pd.DataFrame, macro: pd.DataFrame | None = No
     return pd.concat(partes).reset_index()
 
 
-def eixos_macroarea(estrutura: pd.DataFrame, ibge: pd.DataFrame) -> pd.DataFrame:
-    """Eixos nas macroáreas da Cine 2026, pela área geral do Censo de mesmo código."""
+def eixos_macroarea(estrutura: pd.DataFrame, ibge: pd.DataFrame, epc: pd.Series) -> pd.DataFrame:
+    """Eixos nas macroáreas da Cine 2026, pela área geral do Censo de mesmo código.
+
+    `epc` é o valor de E-PC das áreas detalhadas codificadas, indexado pelo
+    código da área.
+    """
     areas = estrutura.drop_duplicates("cod_geral").set_index("cod_geral")[["area_geral"]]
     areas.index.name, areas.columns = "cod_area", ["area"]
     c = contagens(ibge).reindex(areas.index)
 
     areas["tipo"] = "propria"
     areas.loc[c["formados"].isna(), "tipo"] = "sem_valor"
-    return montar(areas, c)
+    return montar(areas, c, epc_macroarea(epc).reindex(areas.index))
 
 
-def eixos_detalhada(ponte: pd.DataFrame, ibge: pd.DataFrame, macro: pd.DataFrame) -> pd.DataFrame:
+def eixos_detalhada(ponte: pd.DataFrame, ibge: pd.DataFrame, epc: pd.Series, macro: pd.DataFrame) -> pd.DataFrame:
     """Eixos nas áreas detalhadas da Cine 2026, pela ponte.
 
     Parâmetros:
         ponte: `ponte_cine2026_ibge2022.csv`, uma linha por ligação.
         ibge: `ibge_10065.csv`.
+        epc: o valor de E-PC das áreas detalhadas codificadas.
         macro: a saída de `eixos_macroarea`, de onde vem o valor da
             sensibilidade.
     """
@@ -136,7 +159,12 @@ def eixos_detalhada(ponte: pd.DataFrame, ibge: pd.DataFrame, macro: pd.DataFrame
     areas["tipo"] = "propria"
     areas.loc[areas["regra"] == 4, "tipo"] = "residual"
     areas.loc[c["formados"].isna(), "tipo"] = "sem_valor"
-    return montar(areas.drop(columns="regra"), c, macro)
+
+    # E-PC: o valor codificado; nas residuais, o da macroárea; na 0011, nenhum.
+    pc = epc.reindex(areas.index)
+    residuais = areas["tipo"] == "residual"
+    pc[residuais] = areas.index[residuais].str[:2].map(epc_macroarea(epc))
+    return montar(areas.drop(columns="regra"), c, pc, macro)
 
 
 def main() -> None:
@@ -146,9 +174,10 @@ def main() -> None:
     estrutura = pd.read_csv(DATA / "cine_estrutura.csv", dtype=str)
     ibge = pd.read_csv(DATA / "ibge_10065.csv", dtype={"cod_area": str})
     ponte = pd.read_csv(DATA / "ponte_cine2026_ibge2022.csv", dtype={"cod_2026": str, "cod_ibge": str})
+    epc = ler_epc()
 
-    macro = eixos_macroarea(estrutura, ibge)
-    detalhada = eixos_detalhada(ponte, ibge, macro)
+    macro = eixos_macroarea(estrutura, ibge, epc)
+    detalhada = eixos_detalhada(ponte, ibge, epc, macro)
 
     for nivel, tabela in [("macroarea", macro), ("detalhada", detalhada)]:
         saida = DATA / f"eixos_{nivel}.csv"

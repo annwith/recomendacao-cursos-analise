@@ -6,7 +6,7 @@ import pytest
 import eixos
 
 DATA = eixos.DATA
-EIXOS = ["sexo"] + [f"cor_{g}" for g in eixos.GRUPOS] + [f"part_{g}" for g in eixos.CORES] + ["stem"]
+EIXOS = ["sexo"] + [f"cor_{g}" for g in eixos.GRUPOS] + [f"part_{g}" for g in eixos.CORES] + ["stem", "pc"]
 
 
 @pytest.fixture(scope="module")
@@ -15,15 +15,20 @@ def ibge():
 
 
 @pytest.fixture(scope="module")
-def macro(ibge):
-    estrutura = pd.read_csv(DATA / "cine_estrutura.csv", dtype=str)
-    return eixos.eixos_macroarea(estrutura, ibge)
+def epc():
+    return eixos.ler_epc()
 
 
 @pytest.fixture(scope="module")
-def detalhada(ibge, macro):
+def macro(ibge, epc):
+    estrutura = pd.read_csv(DATA / "cine_estrutura.csv", dtype=str)
+    return eixos.eixos_macroarea(estrutura, ibge, epc)
+
+
+@pytest.fixture(scope="module")
+def detalhada(ibge, epc, macro):
     ponte = pd.read_csv(DATA / "ponte_cine2026_ibge2022.csv", dtype={"cod_2026": str, "cod_ibge": str})
-    return eixos.eixos_detalhada(ponte, ibge, macro)
+    return eixos.eixos_detalhada(ponte, ibge, epc, macro)
 
 
 def valor(tabela, eixo, cod, coluna="x"):
@@ -89,3 +94,15 @@ def test_stem(macro, detalhada):
         assert (t["x"] - t["w"]).round(12).unique().tolist() == [round(centro, 12)]
     stem = detalhada[detalhada["eixo"] == "stem"]
     assert stem["w_sens"].tolist() == stem["w"].tolist()
+
+
+def test_pc(epc, macro, detalhada):
+    pc = detalhada[detalhada["eixo"] == "pc"].set_index("cod_area")
+    # As áreas codificadas são exatamente as 84 próprias, com o valor do CSV.
+    assert set(epc.index) == set(pc.index[pc["tipo"] == "propria"])
+    assert pc.loc[epc.index, "x"].tolist() == epc.tolist()
+    # A macroárea é a média simples das áreas detalhadas codificadas.
+    pc_macro = macro[macro["eixo"] == "pc"].set_index("cod_area")["x"]
+    assert pc_macro["09"] == epc[epc.index.str[:2] == "09"].mean()
+    assert pd.isna(pc_macro["00"])
+    assert pc["w_sens"].tolist() == pc["w"].tolist()

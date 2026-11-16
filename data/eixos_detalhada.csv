@@ -1055,3 +1055,99 @@ cod_area,area,tipo,eixo,contagem,x,w,x_sens,w_sens
 1041,Serviços de transporte,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
 1088,Programas interdisciplinares abrangendo serviços,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
 1099,Programas abrangendo serviços em processo de definição da classificação,residual,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0011,Programas básicos,sem_valor,pc,,,0.0,,0.0
+0111,Ciência da educação,propria,pc,,1.0,0.9880952380952381,1.0,0.9880952380952381
+0112,Formação de professores de educação infantil,propria,pc,,1.0,0.9880952380952381,1.0,0.9880952380952381
+0113,Formação de professores sem áreas específicas,propria,pc,,1.0,0.9880952380952381,1.0,0.9880952380952381
+0114,Formação de professores em áreas específicas (exceto Letras),propria,pc,,1.0,0.9880952380952381,1.0,0.9880952380952381
+0115,Formação de professores de letras,propria,pc,,1.0,0.9880952380952381,1.0,0.9880952380952381
+0119,Programas abrangendo educação em processo de definição da classificação,residual,pc,,1.0,0.9880952380952381,1.0,0.9880952380952381
+0188,Programas interdisciplinares abrangendo educação,propria,pc,,1.0,0.9880952380952381,1.0,0.9880952380952381
+0211,"Produção audiovisual, de mídia e cultural",propria,pc,,1.0,0.9880952380952381,1.0,0.9880952380952381
+0212,"Moda, design de interiores e desenho industrial",propria,pc,,-1.0,-1.0119047619047619,-1.0,-1.0119047619047619
+0213,Belas artes,propria,pc,,-1.0,-1.0119047619047619,-1.0,-1.0119047619047619
+0214,Artesanato,propria,pc,,-1.0,-1.0119047619047619,-1.0,-1.0119047619047619
+0215,Música e artes cênicas,propria,pc,,1.0,0.9880952380952381,1.0,0.9880952380952381
+0221,Religião e teologia,propria,pc,,1.0,0.9880952380952381,1.0,0.9880952380952381
+0222,História e arqueologia,propria,pc,,0.0,-0.011904761904761904,0.0,-0.011904761904761904
+0223,Filosofia e ética,propria,pc,,0.0,-0.011904761904761904,0.0,-0.011904761904761904
+0231,Letras,propria,pc,,0.0,-0.011904761904761904,0.0,-0.011904761904761904
+0288,Programas interdisciplinares abrangendo artes e humanidades,propria,pc,,1.0,0.9880952380952381,1.0,0.9880952380952381
+0299,Programas abrangendo artes e humanidades em processo de definição da classificação,residual,pc,,0.1,0.0880952380952381,0.1,0.0880952380952381
+0311,Economia,propria,pc,,0.0,-0.011904761904761904,0.0,-0.011904761904761904
+0312,Ciências sociais e políticas,propria,pc,,1.0,0.9880952380952381,1.0,0.9880952380952381
+0313,Psicologia,propria,pc,,1.0,0.9880952380952381,1.0,0.9880952380952381
+0321,Comunicação e reportagem,propria,pc,,1.0,0.9880952380952381,1.0,0.9880952380952381
+0322,Ciência da informação e museologia,propria,pc,,0.0,-0.011904761904761904,0.0,-0.011904761904761904
+0388,"Programas interdisciplinares abrangendo ciências sociais, comunicação e informação",propria,pc,,1.0,0.9880952380952381,1.0,0.9880952380952381
+0399,"Programas abrangendo ciências sociais, comunicação e informação em processo de definição da classificação",residual,pc,,0.6666666666666666,0.6547619047619048,0.6666666666666666,0.6547619047619048
+0411,Contabilidade e tributação,propria,pc,,0.0,-0.011904761904761904,0.0,-0.011904761904761904
+0412,"Finanças, bancos e seguros",propria,pc,,0.0,-0.011904761904761904,0.0,-0.011904761904761904
+0413,Gestão e administração,propria,pc,,1.0,0.9880952380952381,1.0,0.9880952380952381
+0414,Marketing e propaganda,propria,pc,,1.0,0.9880952380952381,1.0,0.9880952380952381
+0415,Secretariado e trabalhos de escritório,propria,pc,,1.0,0.9880952380952381,1.0,0.9880952380952381
+0416,Gestão comercial,propria,pc,,1.0,0.9880952380952381,1.0,0.9880952380952381
+0421,Direito,propria,pc,,1.0,0.9880952380952381,1.0,0.9880952380952381
+0488,"Programas interdisciplinares abrangendo negócios, administração e direito",propria,pc,,1.0,0.9880952380952381,1.0,0.9880952380952381
+0499,"Programas abrangendo negócios, administração e direito em processo de definição da classificação",residual,pc,,0.75,0.7380952380952381,0.75,0.7380952380952381
+0511,Biologia,propria,pc,,0.0,-0.011904761904761904,0.0,-0.011904761904761904
+0512,Bioquímica e biotecnologia,propria,pc,,-1.0,-1.0119047619047619,-1.0,-1.0119047619047619
+0521,Ciências ambientais,propria,pc,,-1.0,-1.0119047619047619,-1.0,-1.0119047619047619
+0531,Química,propria,pc,,-1.0,-1.0119047619047619,-1.0,-1.0119047619047619
+0532,Ciências da terra,propria,pc,,-1.0,-1.0119047619047619,-1.0,-1.0119047619047619
+0533,Física,propria,pc,,0.0,-0.011904761904761904,0.0,-0.011904761904761904
+0541,Matemática,propria,pc,,0.0,-0.011904761904761904,0.0,-0.011904761904761904
+0542,Estatística,propria,pc,,0.0,-0.011904761904761904,0.0,-0.011904761904761904
+0588,"Programas interdisciplinares abrangendo ciências naturais, matemática e estatística",propria,pc,,0.0,-0.011904761904761904,0.0,-0.011904761904761904
+0599,"Programas abrangendo ciências naturais, matemática e estatística em processo de definição da classificação",residual,pc,,-0.4444444444444444,-0.45634920634920634,-0.4444444444444444,-0.45634920634920634
+0612,Infraestrutura e gestão de TIC,propria,pc,,-1.0,-1.0119047619047619,-1.0,-1.0119047619047619
+0613,Análise e desenvolvimento de algoritmos e aplicações,propria,pc,,0.0,-0.011904761904761904,0.0,-0.011904761904761904
+0619,Programas abrangendo Computação e Tecnologias da Informação e Comunicação (TIC) em processo de definição da classificação,residual,pc,,-0.5,-0.5119047619047619,-0.5,-0.5119047619047619
+0681,Soluções computacionais para domínios específicos,propria,pc,,-1.0,-1.0119047619047619,-1.0,-1.0119047619047619
+0688,Programas interdisciplinares abrangendo computação e Tecnologias da Informação e Comunicação (TIC),propria,pc,,0.0,-0.011904761904761904,0.0,-0.011904761904761904
+0710,Engenharia e profissões correlatas sem definição precisa,residual,pc,,-1.0,-1.0119047619047619,-1.0,-1.0119047619047619
+0711,Engenharia química e de processos,propria,pc,,-1.0,-1.0119047619047619,-1.0,-1.0119047619047619
+0712,Tecnologia de proteção ambiental,propria,pc,,-1.0,-1.0119047619047619,-1.0,-1.0119047619047619
+0713,Eletricidade e energia,propria,pc,,-1.0,-1.0119047619047619,-1.0,-1.0119047619047619
+0714,Eletrônica e automação,propria,pc,,-1.0,-1.0119047619047619,-1.0,-1.0119047619047619
+0715,Engenharia mecânica e metalurgia,propria,pc,,-1.0,-1.0119047619047619,-1.0,-1.0119047619047619
+0716,"Veículos a motor, construção naval, aeronáutica, ferroviária e metroviária",propria,pc,,-1.0,-1.0119047619047619,-1.0,-1.0119047619047619
+0721,Processamento de alimentos,propria,pc,,-1.0,-1.0119047619047619,-1.0,-1.0119047619047619
+0722,Materiais,propria,pc,,-1.0,-1.0119047619047619,-1.0,-1.0119047619047619
+0723,"Têxteis (vestuário, calçados e couro)",propria,pc,,-1.0,-1.0119047619047619,-1.0,-1.0119047619047619
+0724,Mineração e extração,propria,pc,,-1.0,-1.0119047619047619,-1.0,-1.0119047619047619
+0725,Produção e processos de fabricação,propria,pc,,-1.0,-1.0119047619047619,-1.0,-1.0119047619047619
+0731,Arquitetura e planejamento urbano,propria,pc,,-1.0,-1.0119047619047619,-1.0,-1.0119047619047619
+0732,Engenharia civil e construção,propria,pc,,-1.0,-1.0119047619047619,-1.0,-1.0119047619047619
+0788,"Programas interdisciplinares abrangendo engenharia, produção e construção",propria,pc,,-1.0,-1.0119047619047619,-1.0,-1.0119047619047619
+0799,"Programas abrangendo engenharia, produção e construção em processo de definição da classificação",residual,pc,,-1.0,-1.0119047619047619,-1.0,-1.0119047619047619
+0811,"Produção agrícola, agropecuária e zootecnia",propria,pc,,-1.0,-1.0119047619047619,-1.0,-1.0119047619047619
+0812,Horticultura,propria,pc,,-1.0,-1.0119047619047619,-1.0,-1.0119047619047619
+0821,Silvicultura,propria,pc,,-1.0,-1.0119047619047619,-1.0,-1.0119047619047619
+0831,Pesca,propria,pc,,-1.0,-1.0119047619047619,-1.0,-1.0119047619047619
+0841,Veterinária,propria,pc,,-1.0,-1.0119047619047619,-1.0,-1.0119047619047619
+0888,"Programas interdisciplinares abrangendo agricultura, silvicultura, pesca e veterinária",propria,pc,,-1.0,-1.0119047619047619,-1.0,-1.0119047619047619
+0899,"Programas abrangendo agricultura, silvicultura, pesca e veterinária em processo de definição da classificação",residual,pc,,-1.0,-1.0119047619047619,-1.0,-1.0119047619047619
+0911,Odontologia,propria,pc,,1.0,0.9880952380952381,1.0,0.9880952380952381
+0912,Medicina,propria,pc,,1.0,0.9880952380952381,1.0,0.9880952380952381
+0913,Enfermagem,propria,pc,,1.0,0.9880952380952381,1.0,0.9880952380952381
+0914,Tecnologia de diagnóstico e tratamento médico,propria,pc,,0.0,-0.011904761904761904,0.0,-0.011904761904761904
+0915,"Promoção, prevenção, terapia e reabilitação",propria,pc,,1.0,0.9880952380952381,1.0,0.9880952380952381
+0916,Farmácia,propria,pc,,0.0,-0.011904761904761904,0.0,-0.011904761904761904
+0917,Medicina e terapia tradicional e complementar,propria,pc,,1.0,0.9880952380952381,1.0,0.9880952380952381
+0918,Saúde pública e saúde coletiva,propria,pc,,1.0,0.9880952380952381,1.0,0.9880952380952381
+0921,Assistência a idosos e a deficientes,propria,pc,,1.0,0.9880952380952381,1.0,0.9880952380952381
+0923,Serviço social,propria,pc,,1.0,0.9880952380952381,1.0,0.9880952380952381
+0988,Programas interdisciplinares abrangendo saúde e bem-estar,propria,pc,,1.0,0.9880952380952381,1.0,0.9880952380952381
+0999,Programas abrangendo saúde e bem-estar em processo de definição da classificação,residual,pc,,0.8181818181818182,0.8062770562770564,0.8181818181818182,0.8062770562770564
+1011,Serviços domésticos,propria,pc,,-1.0,-1.0119047619047619,-1.0,-1.0119047619047619
+1012,Serviços de beleza,propria,pc,,0.0,-0.011904761904761904,0.0,-0.011904761904761904
+1013,Serviços de alimentação,propria,pc,,0.0,-0.011904761904761904,0.0,-0.011904761904761904
+1014,Esportes e lazer,propria,pc,,1.0,0.9880952380952381,1.0,0.9880952380952381
+1015,Turismo e hotelaria,propria,pc,,1.0,0.9880952380952381,1.0,0.9880952380952381
+1022,Saúde e segurança no trabalho,propria,pc,,1.0,0.9880952380952381,1.0,0.9880952380952381
+1031,Setor militar e de defesa,propria,pc,,0.0,-0.011904761904761904,0.0,-0.011904761904761904
+1032,Proteção de pessoas e de propriedades,propria,pc,,0.0,-0.011904761904761904,0.0,-0.011904761904761904
+1041,Serviços de transporte,propria,pc,,-1.0,-1.0119047619047619,-1.0,-1.0119047619047619
+1088,Programas interdisciplinares abrangendo serviços,propria,pc,,0.0,-0.011904761904761904,0.0,-0.011904761904761904
+1099,Programas abrangendo serviços em processo de definição da classificação,residual,pc,,0.1,0.0880952380952381,0.1,0.0880952380952381
