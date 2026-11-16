@@ -27,3 +27,17 @@ O ambiente é gerenciado pelo [pixi](https://pixi.sh):
 pixi install
 pixi run test
 ```
+
+A taxonomia põe cada curso numa área detalhada da Cine. A etapa 1 (`src/taxonomy.py`)
+casa com a tabela do Inep e grava `taxonomia.csv` e `pendentes.csv` na pasta da execução:
+
+```bash
+pixi run python src/taxonomy.py outputs/<id>
+```
+
+A etapa 2 da taxonomia (`src/taxonomia_llm.py`) chama dois LLMs e precisa das
+chaves `ANTHROPIC_API_KEY` e `DEEPINFRA_API_KEY` no ambiente:
+
+```bash
+pixi run python src/taxonomia_llm.py pendentes.csv respostas_llm.csv
+```
