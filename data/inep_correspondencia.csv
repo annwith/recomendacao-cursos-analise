@@ -1,0 +1,1442 @@
+denominacao,cod_denominacao,grau,cod_rotulo,rotulo
+ACUPUNTURA,4967,Tecnologico,0917P01,Práticas integrativas
+ACUPUNTURA,4967,Bacharelado,0917P01,Práticas integrativas
+ADMINISTRAÇÃO,1,Bacharelado,0413A01,Administração
+ADMINISTRAÇÃO PÚBLICA,2469,Bacharelado,0413A02,Administração pública
+ADMINISTRAÇÃO PÚBLICA E GESTÃO SOCIAL,5533,Bacharelado,0413A02,Administração pública
+ADMINISTRAÇÃO RURAL,2467,Tecnologico,0413G09,Gestão do agronegócio
+AGENTE COMUNITÁRIO DE SAÚDE E ENDEMIAS,5492,Tecnologico,0918S01,Saúde coletiva
+AGRIMENSURA,172,Tecnologico,0731A01,Agrimensura
+AGROCOMPUTAÇÃO,5284,Tecnologico,0681A01,Agrocomputação
+AGROECOLOGIA,235,Tecnologico,0811A01,Agroecologia
+AGROECOLOGIA,2227,Bacharelado,0811A01,Agroecologia
+AGROINDÚSTRIA,137,Tecnologico,0811A02,Agroindústria
+AGROINDÚSTRIA,137,Bacharelado,0811A02,Agroindústria
+AGRONEGÓCIO,138,Tecnologico,0413G09,Gestão do agronegócio
+AGRONEGÓCIO,5601,Bacharelado,0413G09,Gestão do agronegócio
+AGRONOMIA,3,Bacharelado,0811A04,Agronomia
+AGRONOMIA,5563,Tecnologico,0811A04,Agronomia
+AGROPECUÁRIA,2324,Tecnologico,0811A05,Agropecuária
+ALIMENTOS,184,Tecnologico,0721A01,Alimentos
+ANÁLISE DE DADOS,5303,Tecnologico,0681C01,Ciência de dados
+ANÁLISE DE INFRAESTRUTURA DE REDES E SISTEMAS COMPUTACIONAIS,5496,Tecnologico,0612R01,Redes de computadores
+ANÁLISE DE SISTEMAS,2238,Bacharelado,0613S01,Sistemas de informação
+ANÁLISE DE SISTEMAS E TECNOLOGIAS DA INFORMAÇÃO,2345,Tecnologico,0613S01,Sistemas de informação
+ANÁLISE E DESENVOLVIMENTO DE SISTEMAS,211,Tecnologico,0613S01,Sistemas de informação
+ANÁLISE E DESENVOLVIMENTO DE SISTEMAS,5344,Tecnologico,0613S01,Sistemas de informação
+ANÁLISES CLÍNICAS,5741,Tecnologico,0914A01,Análises clínicas e toxicológicas
+ANIMAÇÃO,5002,Bacharelado,0211A01,Animação
+ANTROPOLOGIA,13,Bacharelado,0312A01,Antropologia
+ANTROPOLOGIA - DIVERSIDADE CULTURAL LATINO-AMERICANA,4632,Bacharelado,0312A01,Antropologia
+APICULTURA E MELIPONICULTURA,4882,Tecnologico,0811A05,Agropecuária
+AQUACULTURA,2679,Bacharelado,0831A01,Aquicultura
+AQÜICULTURA,139,Tecnologico,0831A01,Aquicultura
+ARQUEOLOGIA,65,Bacharelado,0222A01,Arqueologia
+ARQUEOLOGIA,65,Tecnologico,0222A01,Arqueologia
+ARQUEOLOGIA E PRESERVAÇÃO PATRIMONIAL,2363,Bacharelado,0222A01,Arqueologia
+ARQUITETURA DE DADOS,5428,Tecnologico,0612B01,Banco de dados
+ARQUITETURA DEVOPS PARA SOLUÇÕES EM MULTICLOUD,5494,Tecnologico,0688P01,Programas interdisciplinares abrangendo computação e Tecnologias da Informação e Comunicação (TIC)
+ARQUITETURA E URBANISMO,4636,Bacharelado,0731A02,Arquitetura e urbanismo
+ARQUIVOLOGIA,6,Bacharelado,0322A01,Arquivologia
+ARTE,4748,Licenciatura,0114A01,Artes formação de professor
+ARTE E MÍDIA,2676,Bacharelado,0213A01,Artes
+"ARTE: HISTóRIA, CRíTICA E CURADORIA",4800,Bacharelado,0213A01,Artes
+ARTES,2239,Licenciatura,0114A01,Artes formação de professor
+ARTES,2239,Bacharelado,0213A01,Artes
+ARTES,4619,Licenciatura,0114A01,Artes formação de professor
+ARTES APLICADAS,2365,Bacharelado,0213A02,Artes plásticas
+ARTES CÊNICAS,90,Bacharelado,0215A01,Artes cênicas
+ARTES CÊNICAS,90,Licenciatura,0114T01,Teatro formação de professor
+ARTES CÊNICAS - CENOGRAFIA,5235,Bacharelado,0215A01,Artes cênicas
+ARTES CÊNICAS - DIREÇÃO TEATRAL,5234,Bacharelado,0215A01,Artes cênicas
+ARTES CÊNICAS - INDUMENTÁRIA,5236,Bacharelado,0215A01,Artes cênicas
+ARTES CÊNICAS - INTERPRETAÇÃO TEATRAL,5590,Bacharelado,0215A01,Artes cênicas
+ARTES CÊNICAS - TEATRO,5754,Licenciatura,0114T01,Teatro formação de professor
+ARTES DO CORPO EM CENA,5181,Bacharelado,0215A01,Artes cênicas
+ARTES DO ESPETÁCULO,2759,Tecnologico,0211P02,Produção cênica
+ARTES E MÍDIAS DIGITAIS,5172,Tecnologico,0213A01,Artes
+ARTES PLÁSTICAS,91,Bacharelado,0213A02,Artes plásticas
+ARTES PLÁSTICAS,91,Licenciatura,0114A02,Artes visuais formação de professor
+ARTES PLÁSTICAS,91,Licenciatura,0114A02,Artes visuais formação de professor
+ARTES VISUAIS,92,Licenciatura,0114A02,Artes visuais formação de professor
+ARTES VISUAIS,92,Bacharelado,0213A03,Artes visuais
+ARTES VISUAIS,92,Tecnologico,0213A03,Artes visuais
+ARTES VISUAIS - ESCULTURA,4203,Bacharelado,0213A03,Artes visuais
+"ARTES VISUAIS, PINTURA, GRAVURA E ESCULTURA",4677,Bacharelado,0213A03,Artes visuais
+ARTILHARIA,5506,Tecnologico,1031C01,Ciências militares
+ASCENSÃO FEMININA E LIDERANÇA,5500,Tecnologico,0413E01,Empreendedorismo
+ASSESSORIA EXECUTIVA DIGITAL,5292,Tecnologico,0488P01,"Programas interdisciplinares abrangendo negócios, administração e direito"
+ASTRONOMIA,2672,Bacharelado,0533A01,Astronomia
+AUDIOVISUAL,4721,Bacharelado,0211C01,Cinema e audiovisual
+AUDITORIA EM SAÚDE,5388,Tecnologico,0413G03,Gestão da saúde
+AUTOMAÇÃO E MANUFATURA DIGITAL,4878,Tecnologico,0714A01,Automação industrial
+AUTOMAÇÃO INDUSTRIAL,185,Tecnologico,0714A01,Automação industrial
+AVIAÇÃO CIVIL,2667,Bacharelado,1041C01,Ciências aeronáuticas
+BACHARELADO EM PSICOPEDAGOGIA,5767,Bacharelado,0111P02,Psicopedagogia
+BACHARELADO EM SAÚDE COLETIVA,5768,Bacharelado,0918S01,Saúde coletiva
+BACHARELADO INTERDISCIPLINAR EM CIÊNCIAS MÉDICAS,5759,Bacharelado,0988P01,Programas interdisciplinares abrangendo saúde e bem-estar
+BACHARELADO INTERDISCIPLINAR EM SAÚDE,5765,Bacharelado,0988P01,Programas interdisciplinares abrangendo saúde e bem-estar
+BANCO DE DADOS,212,Tecnologico,0612B01,Banco de dados
+BELAS ARTES,2397,Bacharelado,0213A01,Artes
+BELAS ARTES,2397,Licenciatura,0114A01,Artes formação de professor
+BENEFICIAMENTO DE MINÉRIOS,5572,Tecnologico,0724M01,Mineração
+BIBLIOTECONOMIA,7,Bacharelado,0322B01,Biblioteconomia
+BIBLIOTECONOMIA,7,Licenciatura,0114E06,Ensino profissionalizante em área específica formação de professor
+BIBLIOTECONOMIA E CIÊNCIA DA INFORMAÇÃO,2607,Bacharelado,0322B01,Biblioteconomia
+BIBLIOTECONOMIA E CIÊNCIA DA INFORMAÇÃO,5025,Bacharelado,0322B01,Biblioteconomia
+BIBLIOTECONOMIA E DOCUMENTAÇÃO,2582,Bacharelado,0322B01,Biblioteconomia
+BIBLIOTECONOMIA E GESTÃO DE UNIDADES DE INFORMAÇÃO,2583,Bacharelado,0322B01,Biblioteconomia
+BIG DATA ANALYTICS,5567,Tecnologico,0681C01,Ciência de dados
+BIG DATA E BUSINESS INTELLIGENCE,5348,Tecnologico,0681C01,Ciência de dados
+BIG DATA E INTELIGÊNCIA ANALÍTICA,5163,Tecnologico,0681C01,Ciência de dados
+BIG DATA E INTELIGÊNCIA ARTIFICIAL,5339,Tecnologico,0681C01,Ciência de dados
+BIG DATA NO AGRONEGÓCIO,5176,Tecnologico,0681A01,Agrocomputação
+BIOCOMBUSTÍVEIS,3007,Tecnologico,0711B01,Biocombustíveis
+BIOINFORMÁTICA,5221,Tecnologico,0681C02,Computação e Tecnologias da Informação e Comunicação (TIC) em biociências e saúde
+BIOLOGIA,2297,Licenciatura,0114B01,Biologia formação de professor
+BIOLOGIA,2297,Bacharelado,0511B01,Biologia
+BIOMEDICINA,8,Bacharelado,0914B01,Biomedicina
+BIOQUÍMICA,2684,Bacharelado,0512B01,Bioquímica
+BIOTECNOLOGIA,2298,Bacharelado,0512B02,Biotecnologia
+BIOTECNOLOGIA INDUSTRIAL,2597,Bacharelado,0512B02,Biotecnologia
+BLOCKCHAIN E CRIPTOGRAFIA DIGITAL,5437,Tecnologico,0688P01,Programas interdisciplinares abrangendo computação e Tecnologias da Informação e Comunicação (TIC)
+"BLOCKCHAIN, CRIPTOMOEDAS E FINANÇAS NA ERA DIGITAL",5293,Tecnologico,0412G01,Gestão financeira
+CAFEICULTURA,140,Tecnologico,0811C01,Cafeicultura
+CANTO,2252,Bacharelado,0215M01,Música
+CAVALARIA,5507,Tecnologico,1031C01,Ciências militares
+CENOGRAFIA E INDUMENTÁRIA,5120,Bacharelado,0215A01,Artes cênicas
+CIÊNCIA DE DADOS E BIG DATA,5375,Tecnologico,0681C01,Ciência de dados
+CIÊNCIA AMBIENTAL,2692,Bacharelado,0521C01,Ciências ambientais
+CIÊNCIA DA COMPUTAÇÃO,63,Bacharelado,0613C01,Ciência da computação
+CIÊNCIA DA COMPUTAÇÃO,63,Licenciatura,0114C05,Computação formação de professor
+CIÊNCIA DA INFORMAÇÃO,1686,Bacharelado,0322B01,Biblioteconomia
+CIÊNCIA DA RELIGIÃO,4580,Bacharelado,0221C01,Ciências da religião
+CIÊNCIA DA RELIGIÃO,4580,Licenciatura,0114E07,Ensino religioso formação de professor
+CIÊNCIA DE DADOS,5175,Bacharelado,0681C01,Ciência de dados
+CIÊNCIA DE DADOS,5175,Tecnologico,0681C01,Ciência de dados
+CIÊNCIA DE DADOS E INTELIGÊNCIA ANALÍTICA,5584,Tecnologico,0681C01,Ciência de dados
+CIÊNCIA DE DADOS E INTELIGÊNCIA ARTIFICIAL,5173,Bacharelado,0681C01,Ciência de dados
+CIÊNCIA DE DADOS E INTELIGÊNCIA ARTIFICIAL,5173,Tecnologico,0681C01,Ciência de dados
+CIÊNCIA DE DADOS E MACHINE LEARNING,5520,Bacharelado,0681C01,Ciência de dados
+CIÊNCIA DE DADOS PARA NEGÓCIOS,5479,Bacharelado,0681C01,Ciência de dados
+CIÊNCIA DO ESPORTE,2702,Bacharelado,0915E01,Educação física
+CIÊNCIA DOS DADOS,5644,Tecnologico,0681C01,Ciência de dados
+CIÊNCIA E TECNOLOGIA,2608,Bacharelado,0588P01,"Programas interdisciplinares abrangendo ciências naturais, matemática e estatística"
+CIêNCIA E TECNOLOGIA,4790,Bacharelado,0588P01,"Programas interdisciplinares abrangendo ciências naturais, matemática e estatística"
+CIÊNCIA E TECNOLOGIA,5705,Bacharelado,0588P01,"Programas interdisciplinares abrangendo ciências naturais, matemática e estatística"
+CIÊNCIA E TECNOLOGIA DE ALIMENTOS,2379,Bacharelado,0721A01,Alimentos
+CIÊNCIA E TECNOLOGIA DE LATICÍNIOS,2704,Bacharelado,0721L01,Laticínios
+CIÊNCIA ECONÔMICA,1727,Bacharelado,0311E01,Economia
+CIÊNCIA POLÍTICA,2151,Bacharelado,0312C01,Ciência política
+CIÊNCIA POLÍTICA,2151,Tecnologico,0312C01,Ciência política
+"CIÊNCIA POLÍTICA E SOCIOLOGIA - SOCIEDADE, ESTADO E POLÍTICA NA AMÉRICA LATINA",3900,Bacharelado,0312C01,Ciência política
+CIÊNCIAS,4380,Licenciatura,0114C02,Ciências naturais formação de professor
+CIÊNCIAS - MATEMÁTICA,4063,Licenciatura,0114M01,Matemática formação de professor
+CIÊNCIAS - MATEMÁTICA E FÍSICA,3798,Licenciatura,0114C02,Ciências naturais formação de professor
+CIÊNCIAS - QUÍMICA E BIOLOGIA,3470,Licenciatura,0114C02,Ciências naturais formação de professor
+CIÊNCIAS - QUÍMICA/BIOLOGIA,5237,Licenciatura,0114C02,Ciências naturais formação de professor
+CIÊNCIAS AERONÁUTICAS,2322,Bacharelado,1041C01,Ciências aeronáuticas
+CIÊNCIAS AGRÁRIAS,2323,Licenciatura,0114C01,Ciências agrárias formação de professor
+CIÊNCIAS AGRÁRIAS E DO AMBIENTE,3469,Licenciatura,0114C01,Ciências agrárias formação de professor
+CIÊNCIAS AGRÍCOLAS,3009,Licenciatura,0114C01,Ciências agrárias formação de professor
+CIÊNCIAS AMBIENTAIS,2620,Bacharelado,0521C01,Ciências ambientais
+CIÊNCIAS ATMOSFÉRICAS,2706,Bacharelado,0532M01,Meteorologia
+CIÊNCIAS ATMOSFÉRICAS,4759,Bacharelado,0532M01,Meteorologia
+CIÊNCIAS ATUARIAIS,2319,Bacharelado,0542C01,Ciências atuariais
+CIÊNCIAS ATUARIAIS,5213,Bacharelado,0542C01,Ciências atuariais
+CIÊNCIAS BIOLÓGICAS,9,Licenciatura,0114B01,Biologia formação de professor
+CIÊNCIAS BIOLÓGICAS,9,Bacharelado,0511B01,Biologia
+CIÊNCIAS BIOLÓGICAS - BIODIVERSIDADE E CONSERVAÇÃO,5720,Bacharelado,0511B01,Biologia
+CIÊNCIAS BIOLÓGICAS - BIOLOGIA MARINHA,4164,Bacharelado,0511B01,Biologia
+CIÊNCIAS BIOLÓGICAS - BIOLOGIA VEGETAL,4165,Bacharelado,0511B01,Biologia
+CIÊNCIAS BIOLÓGICAS - BIOTECNOLOGIA E PRODUÇÃO,5011,Bacharelado,0511B01,Biologia
+CIÊNCIAS BIOLÓGICAS - ECOLOGIA,4166,Bacharelado,0511B01,Biologia
+CIÊNCIAS BIOLÓGICAS - ECOLOGIA E BIODIVERSIDADE,3898,Bacharelado,0511B01,Biologia
+CIÊNCIAS BIOLÓGICAS - GENÉTICA,4167,Bacharelado,0511B01,Biologia
+CIÊNCIAS BIOLÓGICAS - GESTÃO AMBIENTAL,5012,Bacharelado,0511B01,Biologia
+CIÊNCIAS BIOLÓGICAS - LICENCIATURA OU BACHARELADO,4163,Licenciatura,0114B01,Biologia formação de professor
+CIêNCIAS BIOLóGICAS - MODALIDADE MéDICA,4532,Bacharelado,0914B01,Biomedicina
+CIÊNCIAS BIOLÓGICAS - PROGRAMA DE FORMAÇÃO INICIAL DE PROFESSORES - PARA ATUAÇÃO NO ENSINO FUNDAMENTAL E MÉDIO,4846,Licenciatura,0114B01,Biologia formação de professor
+CIÊNCIAS BIOLÓGICAS - ZOOLOGIA,4168,Bacharelado,0511B01,Biologia
+CIÊNCIAS BIOLÓGICAS: BIOFÍSICA,3765,Bacharelado,0511B01,Biologia
+CIÊNCIAS BIOLÓGICAS: BIOTECNOLOGIA,4189,Bacharelado,0511B01,Biologia
+CIÊNCIAS BIOLÓGICAS: MICROBIOLOGIA E IMUNOLOGIA,3768,Bacharelado,0511B01,Biologia
+CIÊNCIAS BIOLÓGICAS: MODALIDADE MÉDICA,3766,Bacharelado,0914B01,Biomedicina
+CIÊNCIAS BIOMÉDICAS,3010,Bacharelado,0914B01,Biomedicina
+CIÊNCIAS CONTÁBEIS,10,Bacharelado,0411C01,Contabilidade
+CIÊNCIAS DA ACUPUNTURA,5248,Bacharelado,0917P01,Práticas integrativas
+CIÊNCIAS DA COMPUTAÇÃO,1486,Bacharelado,0613C01,Ciência da computação
+CIÊNCIAS DA COMPUTAÇÃO,1486,Licenciatura,0114C05,Computação formação de professor
+CIÊNCIAS DA NATUREZA,2590,Licenciatura,0114C02,Ciências naturais formação de professor
+CIÊNCIAS DA NATUREZA,2590,Bacharelado,0588P01,"Programas interdisciplinares abrangendo ciências naturais, matemática e estatística"
+CIÊNCIAS DA NATUREZA - BIOLOGIA,4943,Licenciatura,0114B01,Biologia formação de professor
+CIÊNCIAS DA NATUREZA - BIOLOGIA E QUÍMICA,5110,Licenciatura,0114C02,Ciências naturais formação de professor
+"CIêNCIAS DA NATUREZA - BIOLOGIA, FíSICA E QUíMICA",4633,Licenciatura,0114C02,Ciências naturais formação de professor
+CIêNCIAS DA NATUREZA - QUíMICA,4594,Licenciatura,0114Q01,Química formação de professor
+CIÊNCIAS DA NATUREZA PARA OS ANOS FINAIS DO ENSINO FUNDAMENTAL,5132,Licenciatura,0114C02,Ciências naturais formação de professor
+CIÊNCIAS DA NATUREZA: CIÊNCIAS E BIOLOGIA,5542,Licenciatura,0114C02,Ciências naturais formação de professor
+CIÊNCIAS DA NATUREZA: CIÊNCIAS E FÍSICA,5541,Licenciatura,0114C02,Ciências naturais formação de professor
+CIÊNCIAS DA NATUREZA: CIÊNCIAS E QUÍMICA,5540,Licenciatura,0114C02,Ciências naturais formação de professor
+CIÊNCIAS DA RELIGIÃO,2698,Licenciatura,0114E07,Ensino religioso formação de professor
+CIÊNCIAS DA RELIGIÃO - ENSINO RELIGIOSO,4544,Licenciatura,0114E07,Ensino religioso formação de professor
+CIÊNCIAS DAS RELIGIÕES,4578,Bacharelado,0221C01,Ciências da religião
+CIÊNCIAS DAS RELIGIÕES,4578,Licenciatura,0114E07,Ensino religioso formação de professor
+CIêNCIAS DE COMPUTAçãO,4472,Bacharelado,0613C01,Ciência da computação
+CIÊNCIAS DE DADOS,5220,Tecnologico,0681C01,Ciência de dados
+CIÊNCIAS DE DADOS E ANÁLISE DE COMPORTAMENTO,5463,Tecnologico,0681C01,Ciência de dados
+CIÊNCIAS DE DEFESA SOCIAL E CIDADANIA,5554,Bacharelado,1032S03,Segurança pública
+CIÊNCIAS DO CONSUMO,5074,Bacharelado,0388P01,"Programas interdisciplinares abrangendo ciências sociais, comunicação e informação"
+CIÊNCIAS DO ESTADO,2696,Bacharelado,0312C01,Ciência política
+CIêNCIAS DOS ALIMENTOS,4534,Bacharelado,0721A01,Alimentos
+CIÊNCIAS ECONÔMICAS,11,Bacharelado,0311E01,Economia
+"CIÊNCIAS ECONÔMICAS - ECONOMIA, INTEGRAÇÃO E DESENVOLVIMENTO",3899,Bacharelado,0311E01,Economia
+CIÊNCIAS EXATAS,2695,Licenciatura,0114C02,Ciências naturais formação de professor
+CIÊNCIAS EXATAS,2695,Bacharelado,0588P01,"Programas interdisciplinares abrangendo ciências naturais, matemática e estatística"
+CIÊNCIAS EXATAS - BI/LI,5090,Bacharelado,0588P01,"Programas interdisciplinares abrangendo ciências naturais, matemática e estatística"
+CIÊNCIAS EXATAS - FÍSICA,4989,Licenciatura,0114F02,Física formação de professor
+"CIÊNCIAS EXATAS - FÍSICA, MATEMÁTICA E QUÍMICA",5832,Licenciatura,0188P01,Programas interdisciplinares abrangendo educação
+CIÊNCIAS EXATAS - MATEMÁTICA,4991,Licenciatura,0114M01,Matemática formação de professor
+CIÊNCIAS EXATAS - QUÍMICA,4990,Licenciatura,0114Q01,Química formação de professor
+CIÊNCIAS EXATAS E TECNOLÓGICAS - BI/LI,5091,Bacharelado,0588P01,"Programas interdisciplinares abrangendo ciências naturais, matemática e estatística"
+CIÊNCIAS FÍSICAS E BIOMOLECULARES,2609,Bacharelado,0533F02,Física aplicada
+CIêNCIAS FUNDAMENTAIS PARA A SAúDE,4481,Bacharelado,0988P01,Programas interdisciplinares abrangendo saúde e bem-estar
+CIÊNCIAS HUMANAS,3884,Bacharelado,0388P01,"Programas interdisciplinares abrangendo ciências sociais, comunicação e informação"
+CIÊNCIAS HUMANAS,3884,Licenciatura,0188P01,Programas interdisciplinares abrangendo educação
+CIÊNCIAS HUMANAS,5270,Bacharelado,0388P01,"Programas interdisciplinares abrangendo ciências sociais, comunicação e informação"
+CIÊNCIAS HUMANAS - FILOSOFIA,4787,Licenciatura,0114F01,Filosofia formação de professor
+"CIÊNCIAS HUMANAS - FILOSOFIA, GEOGRAFIA, HISTÓRIA E SOCIOLOGIA",5833,Licenciatura,0188P01,Programas interdisciplinares abrangendo educação
+CIÊNCIAS HUMANAS - GEOGRAFIA,4780,Licenciatura,0114G01,Geografia formação de professor
+CIÊNCIAS HUMANAS - HISTÓRIA,4779,Licenciatura,0114H01,História formação de professor
+CIÊNCIAS HUMANAS - SOCIOLOGIA,4781,Licenciatura,0114C03,Ciências sociais formação de professor
+CIÊNCIAS IMOBILIÁRIAS,2678,Bacharelado,0416N01,Negócios imobiliários
+CIÊNCIAS JURÍDICAS E SOCIAIS,2688,Bacharelado,0421D01,Direito
+CIÊNCIAS MATEMÁTICAS E DA TERRA,4744,Bacharelado,0588P01,"Programas interdisciplinares abrangendo ciências naturais, matemática e estatística"
+CIÊNCIAS MATEMÁTICAS E DA TERRA - ANALISTA DE SUPORTE À DECISÃO,4741,Bacharelado,0588P01,"Programas interdisciplinares abrangendo ciências naturais, matemática e estatística"
+CIÊNCIAS MATEMÁTICAS E DA TERRA - CIÊNCIAS DA TERRA E PATRIMÔNIO NATURAL,4740,Bacharelado,0588P01,"Programas interdisciplinares abrangendo ciências naturais, matemática e estatística"
+CIÊNCIAS MATEMÁTICAS E DA TERRA - SENSORIAMENTO REMOTO E GEOPROCESSAMENTO,2666,Bacharelado,0588P01,"Programas interdisciplinares abrangendo ciências naturais, matemática e estatística"
+CIÊNCIAS MILITARES,3958,Bacharelado,1031C01,Ciências militares
+CIÊNCIAS MOLECULARES,2663,Bacharelado,0588P01,"Programas interdisciplinares abrangendo ciências naturais, matemática e estatística"
+CIÊNCIAS NATURAIS,2296,Licenciatura,0114C02,Ciências naturais formação de professor
+CIÊNCIAS NATURAIS,4325,Licenciatura,0114C02,Ciências naturais formação de professor
+CIÊNCIAS NATURAIS - BIOLOGIA,2639,Licenciatura,0114C02,Ciências naturais formação de professor
+CIêNCIAS NATURAIS - FíSICA,4783,Licenciatura,0114C02,Ciências naturais formação de professor
+CIêNCIAS NATURAIS - QUíMICA,4782,Licenciatura,0114C02,Ciências naturais formação de professor
+CIÊNCIAS NATURAIS E MATEMÁTICA,2640,Licenciatura,0114C02,Ciências naturais formação de professor
+CIêNCIAS NATURAIS E MATEMáTICA - FíSICA,4223,Licenciatura,0114F02,Física formação de professor
+CIêNCIAS NATURAIS E MATEMáTICA - MATEMáTICA,4225,Licenciatura,0114M01,Matemática formação de professor
+CIêNCIAS NATURAIS E MATEMáTICA - QUíMICA,4224,Licenciatura,0114Q01,Química formação de professor
+CIÊNCIAS POLICIAIS,4297,Bacharelado,1031C01,Ciências militares
+CIÊNCIAS POLICIAIS E SEGURANÇA PÚBLICA,5524,Bacharelado,1031C01,Ciências militares
+CIÊNCIAS POLÍTICAS,14,Bacharelado,0312C01,Ciência política
+CIÊNCIAS SOCIAIS,12,Bacharelado,0312C02,Ciências sociais
+CIÊNCIAS SOCIAIS,12,Licenciatura,0114C03,Ciências sociais formação de professor
+CIÊNCIAS SOCIAIS - ANTROPOLOGIA,4369,Bacharelado,0312A01,Antropologia
+CIÊNCIAS SOCIAIS - CIÊNCIA POLÍTICA,4607,Bacharelado,0312C01,Ciência política
+CIêNCIAS SOCIAIS - POLíTICAS PúBLICAS,4606,Bacharelado,0312C02,Ciências sociais
+CIÊNCIAS SOCIAIS - PROGRAMA DE FORMAÇÃO INICIAL DE PROFESSORES - PARA ATUAÇÃO NO ENSINO FUNDAMENTAL E MÉDIO,4836,Licenciatura,0114C03,Ciências sociais formação de professor
+CIÊNCIAS SOCIAIS - SOCIOLOGIA,4370,Bacharelado,0312C02,Ciências sociais
+CIÊNCIAS SOCIOAMBIENTAIS,3752,Bacharelado,0312C02,Ciências sociais
+CIÊNCIAS TEOLÓGICAS,3013,Bacharelado,0221T01,Teologia
+"CIÊNCIAS: BIOLOGIA, FÍSICA E QUÍMICA",3924,Licenciatura,0114C02,Ciências naturais formação de professor
+CINEMA,2462,Bacharelado,0211C01,Cinema e audiovisual
+CINEMA DE ANIMAÇÃO,2394,Bacharelado,0211A01,Animação
+CINEMA DE ANIMAÇÃO E ARTES DIGITAIS,2398,Bacharelado,0211A01,Animação
+CINEMA E ANIMAÇÃO,4543,Bacharelado,0211A01,Animação
+CINEMA E ANIMAÇÃO,5622,Tecnologico,0211A01,Animação
+CINEMA E AUDIOVISUAL,16,Bacharelado,0211C01,Cinema e audiovisual
+CINEMA E AUDIOVISUAL,4620,Licenciatura,0114C04,Cinema e audiovisual formação de professor
+CINEMA E AUDIOVISUAL,5334,Tecnologico,0211P01,Produção audiovisual
+CINEMA E MÍDIAS DIGITAIS,5761,Bacharelado,0211C01,Cinema e audiovisual
+CINEMA E PRODUÇÃO AUDIOVISUAL,5636,Tecnologico,0211C01,Cinema e audiovisual
+CLOUD COMPUTING,5791,Tecnologico,0612G01,Gestão da tecnologia da informação
+COACH DIGITAL,5330,Tecnologico,0413G07,Gestão de pessoas
+COACHING,5166,Tecnologico,0413G07,Gestão de pessoas
+COACHING CORPORATIVO,5373,Tecnologico,0413G07,Gestão de pessoas
+COACHING DIGITAL,5696,Tecnologico,0413G07,Gestão de pessoas
+COACHING E DESENVOLVIMENTO HUMANO,5278,Tecnologico,0413G07,Gestão de pessoas
+COACHING E MENTORING,5333,Tecnologico,0413G07,Gestão de pessoas
+CODING,5320,Tecnologico,0613S01,Sistemas de informação
+COMÉRCIO EXTERIOR,159,Tecnologico,0413C01,Comércio exterior
+COMÉRCIO EXTERIOR,159,Bacharelado,0413C01,Comércio exterior
+COMÉRCIO EXTERIOR E NEGÓCIOS INTERNACIONAIS,3014,Bacharelado,0413C01,Comércio exterior
+COMÉRCIO INTERNACIONAL,2499,Bacharelado,0413C01,Comércio exterior
+COMPOSIÇÃO E REGÊNCIA,2652,Bacharelado,0215M01,Música
+COMPUTAÇÃO,2306,Licenciatura,0114C05,Computação formação de professor
+COMPUTAÇÃO,2306,Bacharelado,0613C01,Ciência da computação
+COMPUTAÇÃO,4600,Licenciatura,0114C05,Computação formação de professor
+COMPUTAÇÃO E INFORMÁTICA,53,Licenciatura,0114C05,Computação formação de professor
+COMPUTAÇÃO E ROBÓTICA EDUCATIVA,5550,Licenciatura,0114C05,Computação formação de professor
+COMPUTAÇÃO EM NUVEM,5368,Tecnologico,0612G01,Gestão da tecnologia da informação
+COMPUTAÇÃO GRÁFICA,2711,Tecnologico,0681J01,Jogos digitais
+COMPUTAÇÃO GRÁFICA,2711,Bacharelado,0681J01,Jogos digitais
+COMUNICAÇÃO ASSISTIVA,146,Tecnologico,0211C02,Comunicação assistiva
+COMUNICAÇÃO DAS ARTES DO CORPO,2399,Bacharelado,0215T01,Teatro
+COMUNICAÇÃO DIGITAL,2619,Tecnologico,0211P01,Produção audiovisual
+COMUNICAÇÃO DIGITAL,2619,Bacharelado,0211P05,Produção multimídia
+COMUNICAÇÃO E MARKETING,2628,Bacharelado,0414M01,Marketing
+COMUNICAÇÃO E MULTIMEIOS,2624,Bacharelado,0321C01,Comunicação social
+COMUNICAÇÃO E MULTIMEIOS,4362,Bacharelado,0321C01,Comunicação social
+COMUNICAÇÃO E PRODUÇÃO DIGITAL,5465,Tecnologico,0414M01,Marketing
+COMUNICAÇÃO EM COMPUTAÇÃO GRÁFICA,2710,Tecnologico,0211P05,Produção multimídia
+COMUNICAÇÃO EM MÍDIAS DIGITAIS,4141,Bacharelado,0211P05,Produção multimídia
+COMUNICAÇÃO EMPRESARIAL,2626,Tecnologico,0414R01,Relações públicas
+COMUNICAÇÃO INSTITUCIONAL,147,Tecnologico,0414R01,Relações públicas
+COMUNICAçãO ORGANIZACIONAL,4251,Bacharelado,0414R01,Relações públicas
+COMUNICAÇÃO SOCIAL,17,Bacharelado,0321C01,Comunicação social
+COMUNICAÇÃO SOCIAL - RADIALISMO,2251,Bacharelado,0321R01,"Rádio, TV e internet"
+COMUNICAÇÃO SOCIAL - AUDIOVISUAL,4248,Bacharelado,0321R01,"Rádio, TV e internet"
+COMUNICAÇÃO SOCIAL - CINEMA,3895,Bacharelado,0211C01,Cinema e audiovisual
+COMUNICAÇÃO SOCIAL - CINEMA E AUDIOVISUAL,4717,Bacharelado,0211C01,Cinema e audiovisual
+COMUNICAÇÃO SOCIAL - CINEMA E MÍDIAS DIGITAIS,4683,Bacharelado,0211C01,Cinema e audiovisual
+COMUNICAÇÃO SOCIAL - COMUNICAÇÃO ORGANIZACIONAL,5591,Bacharelado,0414R01,Relações públicas
+COMUNICAÇÃO SOCIAL - EDITORAÇÃO,5095,Bacharelado,0321C01,Comunicação social
+COMUNICAÇÃO SOCIAL - JORNALISMO,71,Bacharelado,0321J01,Jornalismo
+COMUNICAÇÃO SOCIAL - PRODUÇÃO EDITORIAL,4574,Bacharelado,0321P01,Produção editorial
+COMUNICAÇÃO SOCIAL - PUBLICIDADE E PROPAGANDA,4663,Bacharelado,0414P01,Publicidade e propaganda
+COMUNICAçãO SOCIAL - PUBLICIDADE E PROPAGANDA E MíDIAS DIGITAIS,4575,Bacharelado,0414P01,Publicidade e propaganda
+COMUNICAÇÃO SOCIAL - RADIALISMO,4761,Bacharelado,0321R01,"Rádio, TV e internet"
+COMUNICAÇÃO SOCIAL - RADIALISMO (RÁDIO E TV),4695,Bacharelado,0321R01,"Rádio, TV e internet"
+COMUNICAÇÃO SOCIAL - RÁDIO E TELEVISÃO,73,Bacharelado,0321R01,"Rádio, TV e internet"
+"COMUNICAÇÃO SOCIAL - RÁDIO, TV E INTERNET",4921,Bacharelado,0321R01,"Rádio, TV e internet"
+"COMUNICAÇÃO SOCIAL - RÁDIO, TV E MULTIMÍDIA",4776,Bacharelado,0321R01,"Rádio, TV e internet"
+COMUNICAÇÃO SOCIAL - RELAÇÕES PÚBLICAS,74,Bacharelado,0414R01,Relações públicas
+COMUNICAÇÃO VISUAL DESIGN,4170,Bacharelado,0212D02,Design
+"COMUNICAÇÃO: RÁDIO, TELEVISÃO E INTERNET",5322,Bacharelado,0321R01,"Rádio, TV e internet"
+COMUNICAÇÕES MILITARES,5658,Tecnologico,1031C01,Ciências militares
+"CONCILIAÇÃO, MEDIAÇÃO E ARBITRAGEM",5630,Tecnologico,0421M01,Mediação
+CONSERVAÇÃO E RESTAURAÇÃO,4186,Bacharelado,0222C01,Conservação e restauro
+CONSERVAÇÃO E RESTAURAÇÃO DE BENS CULTURAIS MÓVEIS,3046,Bacharelado,0222C01,Conservação e restauro
+CONSERVAÇÃO E RESTAURO,148,Tecnologico,0222C01,Conservação e restauro
+CONSERVAÇÃO E RESTAURO,148,Bacharelado,0222C01,Conservação e restauro
+CONSTRUÇÃO CIVIL,3096,Tecnologico,0732C01,Construção de edifícios
+CONSTRUÇÃO CIVIL - MODALIDADE EDIFÍCIOS,5421,Tecnologico,0732C01,Construção de edifícios
+CONSTRUÇÃO DE EDIFÍCIOS,173,Tecnologico,0732C01,Construção de edifícios
+CONSTRUÇÃO NAVAL,186,Tecnologico,0716C01,Construção naval
+CONSTRUÇÕES MILITARES,5509,Tecnologico,1031C01,Ciências militares
+CONTROLADORIA E FINANÇAS,2910,Bacharelado,0412G01,Gestão financeira
+CONTROLE AMBIENTAL,3151,Tecnologico,0712G01,Gestão ambiental
+CONTROLE DE OBRAS,174,Tecnologico,0732C02,Controle de obras
+COOPERATIVISMO,3136,Bacharelado,0413G04,Gestão de cooperativas
+COSMÉTICOS,3153,Tecnologico,0531Q02,Química industrial e tecnológica
+COZINHA CONTEMPORÂNEA,5182,Tecnologico,1013G01,Gastronomia
+CRIAÇÃO DIGITAL,5383,Bacharelado,0681C03,Criação digital
+DANÇA,18,Licenciatura,0114D01,Dança formação de professor
+DANÇA,18,Bacharelado,0215D01,Dança
+DATA SCIENCE,5325,Tecnologico,0681C01,Ciência de dados
+DATA SCIENCE ANALYTICS,5495,Tecnologico,0681C01,Ciência de dados
+DECORAÇÃO,3700,Bacharelado,0212D03,Design de interiores
+DEFESA CIBERNÉTICA,5043,Tecnologico,0612D01,Defesa cibernética
+DEFESA E GESTÃO ESTRATÉGICA INTERNACIONAL,4148,Bacharelado,0312R01,Relações internacionais
+DEFESA MÉDICA HOSPITALAR,5398,Tecnologico,0413G03,Gestão da saúde
+DESENHO E PLÁSTICA,2392,Licenciatura,0114A02,Artes visuais formação de professor
+DESENHO INDUSTRIAL,2246,Bacharelado,0212D01,Desenho industrial
+DESENHO INDUSTRIAL - PROGRAMAÇÃO VISUAL,4559,Bacharelado,0212D01,Desenho industrial
+DESENVOLVILMENTO DE SOFTWARE MULTIPLATAFORMAS,5803,Tecnologico,0688P01,Programas interdisciplinares abrangendo computação e Tecnologias da Informação e Comunicação (TIC)
+DESENVOLVIMENTO BACK-END,5411,Tecnologico,0613S01,Sistemas de informação
+DESENVOLVIMENTO CÊNICO,5483,Tecnologico,0215A01,Artes cênicas
+DESENVOLVIMENTO DE PRODUTOS PLÁSTICOS,5351,Tecnologico,0722P02,Polímeros
+DESENVOLVIMENTO DE SISTEMAS,2383,Tecnologico,0613S01,Sistemas de informação
+DESENVOLVIMENTO DE SOFTWARE MULTIPLATAFORMA,5478,Tecnologico,0688P01,Programas interdisciplinares abrangendo computação e Tecnologias da Informação e Comunicação (TIC)
+DESENVOLVIMENTO DE STARTUPS,5626,Tecnologico,0413E01,Empreendedorismo
+DESENVOLVIMENTO E GESTÃO DE STARTUPS,5372,Tecnologico,0413E01,Empreendedorismo
+DESENVOLVIMENTO FULL STACK,5568,Tecnologico,0613E01,Engenharia de software
+DESENVOLVIMENTO PARA INTERNET,3187,Tecnologico,0613S02,Sistemas para internet
+DESENVOLVIMENTO PARA WEB,3168,Tecnologico,0613S02,Sistemas para internet
+DESENVOLVIMENTO REGIONAL,3170,Bacharelado,0413G12,Gestão pública
+DESENVOLVIMENTO RURAL,4845,Bacharelado,0811A01,Agroecologia
+DESENVOLVIMENTO RURAL E GESTÃO AGROINDUSTRIAL,3712,Bacharelado,0811A01,Agroecologia
+DESENVOLVIMENTO RURAL E SEGURANçA ALIMENTAR,4628,Bacharelado,0811A01,Agroecologia
+DESENVOLVIMENTO WEB,5543,Tecnologico,0613S02,Sistemas para internet
+DESIGN,19,Bacharelado,0212D02,Design
+DESIGN,19,Tecnologico,0212D02,Design
+DESIGN - MODA,4736,Bacharelado,0212M01,Moda
+DESIGN - PROGRAMAÇÃO VISUAL,5546,Bacharelado,0212D01,Desenho industrial
+DESIGN - PROJETO DO PRODUTO,5547,Bacharelado,0212D02,Design
+DESIGN DE AMBIENTES,3723,Bacharelado,0212D03,Design de interiores
+DESIGN DE ANIMAÇÃO,3713,Bacharelado,0211A01,Animação
+DESIGN DE ANIMAÇÃO,3713,Tecnologico,0211A01,Animação
+DESIGN DE EXPERIÊNCIA,5471,Tecnologico,0488P01,"Programas interdisciplinares abrangendo negócios, administração e direito"
+DESIGN DE GAMES,3715,Bacharelado,0211A01,Animação
+DESIGN DE GAMES,3715,Tecnologico,0211A01,Animação
+DESIGN DE INTERIORES,149,Tecnologico,0212D03,Design de interiores
+DESIGN DE INTERIORES,149,Bacharelado,0212D03,Design de interiores
+DESIGN DE MÍDIAS DIGITAIS,5352,Tecnologico,0681C03,Criação digital
+DESIGN DE MOBILIÁRIO,3178,Tecnologico,0212D04,Design de produto
+DESIGN DE MODA,150,Tecnologico,0212M01,Moda
+DESIGN DE MODA,150,Bacharelado,0212M01,Moda
+DESIGN DE PRODUTO,151,Tecnologico,0212D04,Design de produto
+DESIGN DE PRODUTO,151,Bacharelado,0212D04,Design de produto
+DESIGN DE PRODUTO E SERVIÇO,5531,Bacharelado,0212D04,Design de produto
+DESIGN DE PRODUTOS DIGITAIS,5740,Tecnologico,0212D04,Design de produto
+DESIGN DIGITAL,2461,Bacharelado,0211D01,Design gráfico
+DESIGN DIGITAL,2461,Tecnologico,0211D01,Design gráfico
+DESIGN EDITORIAL,5387,Tecnologico,0211D01,Design gráfico
+DESIGN EDUCACIONAL,5013,Tecnologico,0188P01,Programas interdisciplinares abrangendo educação
+DESIGN GRÁFICO,152,Tecnologico,0211D01,Design gráfico
+DESIGN GRÁFICO,152,Bacharelado,0211D01,Design gráfico
+DESIGN GRÁFICO,3181,Tecnologico,0211D01,Design gráfico
+DESIGN GRÁFICO DIGITAL,5480,Tecnologico,0211D01,Design gráfico
+DESIGN GRÁFICO E DIGITAL,5532,Bacharelado,0211D01,Design gráfico
+DESIGN GRÁFICO E DIGITAL,5532,Tecnologico,0211D01,Design gráfico
+DESIGN INDUSTRIAL,4743,Bacharelado,0212D02,Design
+DESIGN MUSICAL,5635,Tecnologico,0215M01,Música
+DESIGN VISUAL,3721,Bacharelado,0212D02,Design
+DIGITAL SECURITY,5326,Tecnologico,0612D01,Defesa cibernética
+DIREÇÃO,2369,Bacharelado,0215A01,Artes cênicas
+DIREÇÃO DE ARTE,4546,Bacharelado,0215A01,Artes cênicas
+DIREITO,20,Bacharelado,0421D01,Direito
+ECOLOGIA,2622,Bacharelado,0521E01,Ecologia
+ECOLOGIA E ANÁLISE AMBIENTAL,4246,Bacharelado,0521E01,Ecologia
+E-COMMERCE,5369,Tecnologico,0416G01,Gestão comercial
+ECONOMIA DOMÉSTICA,54,Bacharelado,1011E01,Economia doméstica
+ECONOMIA DOMÉSTICA,54,Licenciatura,0114E01,Economia doméstica formação de professor
+ECONOMIA ECOLóGICA,4941,Bacharelado,0311E01,Economia
+EDUCAÇÃO ARTÍSTICA,66,Licenciatura,0114A01,Artes formação de professor
+EDUCAÇÃO ARTÍSTICA,66,Bacharelado,0213A01,Artes
+EDUCAÇÃO ARTÍSTICA - MÚSICA,4919,Licenciatura,0114M02,Música formação de professor
+EDUCAÇÃO BÁSICA INTERCULTURAL,2733,Licenciatura,0113E03,Educação indígena formação de professor
+EDUCAÇÃO BILÍNGUE DE SURDOS,5859,Licenciatura,0113E04,Educação bilíngue de surdos formação de professor
+EDUCAÇÃO BILÍNGUE: PORTUGUÊS E LIBRAS,5907,Licenciatura,0113E04,Educação bilíngue de surdos formação de professor
+EDUCAÇÃO DE INDÍGENAS DO ALTO SOLIMÕES,2357,Licenciatura,0113E03,Educação indígena formação de professor
+EDUCAÇÃO DO CAMPO,2618,Licenciatura,0113E01,Educação do campo formação de professor
+EDUCAÇÃO DO CAMPO,4765,Licenciatura,0113E01,Educação do campo formação de professor
+EDUCAÇÃO DO CAMPO - CIÊNCIAS AGRÁRIAS,4812,Licenciatura,0114E02,Educação do campo em áreas de conhecimento da educação básica formação de professor
+EDUCAÇÃO DO CAMPO - CIÊNCIAS AGRÁRIAS E BIOLOGIA,4955,Licenciatura,0114E02,Educação do campo em áreas de conhecimento da educação básica formação de professor
+EDUCAÇÃO DO CAMPO - CIÊNCIAS DA NATUREZA,4813,Licenciatura,0114E02,Educação do campo em áreas de conhecimento da educação básica formação de professor
+EDUCAÇÃO DO CAMPO - CIÊNCIAS DA NATUREZA E CIÊNCIAS HUMANAS,5522,Licenciatura,0114E02,Educação do campo em áreas de conhecimento da educação básica formação de professor
+EDUCAÇÃO DO CAMPO - CIÊNCIAS DA NATUREZA E MATEMÁTICA,4705,Licenciatura,0114E02,Educação do campo em áreas de conhecimento da educação básica formação de professor
+EDUCAÇÃO DO CAMPO - CIÊNCIAS HUMANAS E SOCIAIS,4704,Licenciatura,0114E02,Educação do campo em áreas de conhecimento da educação básica formação de professor
+EDUCAÇÃO DO CAMPO - EM CIÊNCIAS AGRÁRIAS,5149,Licenciatura,0114E02,Educação do campo em áreas de conhecimento da educação básica formação de professor
+EDUCAÇÃO DO CAMPO - EM CIÊNCIAS DA NATUREZA E MATEMÁTICA,5148,Licenciatura,0114E02,Educação do campo em áreas de conhecimento da educação básica formação de professor
+EDUCAçãO DO CAMPO - FíSICA E BIOLOGIA,4273,Licenciatura,0114E02,Educação do campo em áreas de conhecimento da educação básica formação de professor
+EDUCAÇÃO DO CAMPO - LINGUAGENS E CÓDIGOS,4811,Licenciatura,0114E02,Educação do campo em áreas de conhecimento da educação básica formação de professor
+EDUCAÇÃO DO CAMPO - LINGUAGENS E CÓDIGOS (ARTES E MÚSICA),4874,Licenciatura,0114E02,Educação do campo em áreas de conhecimento da educação básica formação de professor
+EDUCAÇÃO E PROCESSOS DE TRABALHO: ALIMENTAÇÃO ESCOLAR,5307,Tecnologico,0111P01,Processos escolares
+EDUCAÇÃO ESCOLAR QUILOMBOLA,5409,Licenciatura,0113E05,Educação quilombola formação de professor
+EDUCAÇÃO ESPECIAL,2814,Licenciatura,0113E02,Educação especial formação de professor
+EDUCAÇÃO FÍSICA,21,Licenciatura,0114E03,Educação física formação de professor
+EDUCAÇÃO FÍSICA,21,Bacharelado,0915E01,Educação física
+EDUCAÇÃO FÍSICA - ÊNFASE EM DESENVOLVIMENTO HUMANO,5668,Bacharelado,0915E01,Educação física
+EDUCAÇÃO FÍSICA - PROGRAMA DE FORMAÇÃO INICIAL DE PROFESSORES - PARA ATUAÇÃO NO ENSINO FUNDAMENTAL E MÉDIO,4852,Licenciatura,0114E03,Educação física formação de professor
+EDUCAÇÃO FÍSICA - PROMOÇÃO EM SAÚDE E LAZER,3413,Bacharelado,0915E01,Educação física
+EDUCAÇÃO FÍSICA - TREINAMENTO ESPORTIVO,3940,Bacharelado,0915E01,Educação física
+EDUCAÇÃO FÍSICA COM ÊNFASE EM TREINAMENTO E GESTÃO NO ESPORTE,5656,Bacharelado,0915E01,Educação física
+EDUCAÇÃO FÍSICA E SAÚDE,2673,Bacharelado,0915E01,Educação física
+EDUCAÇÃO INCLUSIVA,5638,Licenciatura,0113E02,Educação especial formação de professor
+EDUCAÇÃO INDÍGENA,5272,Licenciatura,0113E03,Educação indígena formação de professor
+EDUCAÇÃO INFANTIL,2241,Licenciatura,0112E01,Educação infantil formação de professor
+EDUCAÇÃO INTERCULTURAL - CIÊNCIAS DA CULTURA,4612,Licenciatura,0114E04,Educação indígena em áreas de conhecimento da educação básica formação de professor
+EDUCAÇÃO INTERCULTURAL - CIÊNCIAS DA LINGUAGEM,4613,Licenciatura,0114E04,Educação indígena em áreas de conhecimento da educação básica formação de professor
+EDUCAÇÃO INTERCULTURAL - CIÊNCIAS DA NATUREZA,4614,Licenciatura,0114E04,Educação indígena em áreas de conhecimento da educação básica formação de professor
+EDUCAÇÃO MUSICAL,2259,Licenciatura,0114M02,Música formação de professor
+EDUCAÇÃO PROFISSIONAL E TECNOLÓGICA,3995,Licenciatura,0114E06,Ensino profissionalizante em área específica formação de professor
+"EDUCAÇÃO PROFISSIONAL, CIENTÍFICA E TECNOLÓGICA",4028,Licenciatura,0114E06,Ensino profissionalizante em área específica formação de professor
+EDUCAÇÃO QUILOMBOLA,5634,Licenciatura,0113E05,Educação quilombola formação de professor
+EDUCADOR SOCIAL,5155,Tecnologico,0188P01,Programas interdisciplinares abrangendo educação
+EDUCOMUNICAÇÃO,4673,Licenciatura,0114E06,Ensino profissionalizante em área específica formação de professor
+ELETROMECÂNICA,3189,Licenciatura,0114E06,Ensino profissionalizante em área específica formação de professor
+ELETRÔNICA AUTOMOTIVA,4403,Tecnologico,0716S01,Sistemas automotivos
+ELETRÔNICA AUTOMOTIVA,4451,Tecnologico,0716S01,Sistemas automotivos
+ELETRÔNICA INDUSTRIAL,187,Tecnologico,0714E01,Eletrônica industrial
+ELETROTÉCNICA INDUSTRIAL,188,Tecnologico,0713E01,Eletrotécnica industrial
+EMBELEZAMENTO E IMAGEM PESSOAL,4997,Tecnologico,1012E01,Estética e cosmética
+EMPREENDEDORISMO,2465,Tecnologico,0413E01,Empreendedorismo
+EMPREENDEDORISMO DIGITAL,5329,Tecnologico,0413E01,Empreendedorismo
+EMPREENDEDORISMO E NOVOS NEGÓCIOS,5370,Tecnologico,0413E01,Empreendedorismo
+ENERGIAS RENOVÁVEIS,4747,Tecnologico,0713E02,Energias renováveis
+ENFERMAGEM,22,Bacharelado,0913E01,Enfermagem
+ENFERMAGEM,22,Licenciatura,0114E05,Enfermagem formação de professor
+ENGENHARIA ACÚSTICA,3284,Bacharelado,0714E02,Engenharia acústica
+ENGENHARIA AEROESPACIAL,3285,Bacharelado,0716E01,Engenharia aeroespacial
+ENGENHARIA AERONÁUTICA,77,Bacharelado,0716E02,Engenharia aeronáutica
+ENGENHARIA AERONÁUTICA E ESPAÇO,3286,Bacharelado,0716E02,Engenharia aeronáutica
+ENGENHARIA AGRÍCOLA,24,Bacharelado,0811E01,Engenharia agrícola
+ENGENHARIA AGRÍCOLA E AMBIENTAL,2752,Bacharelado,0811E01,Engenharia agrícola
+ENGENHARIA AGRÍCOLA E AMBIENTAL,5209,Bacharelado,0811E01,Engenharia agrícola
+ENGENHARIA AGROINDUSTRIAL,5390,Bacharelado,0725E02,Engenharia de produção
+ENGENHARIA AGROINDUSTRIAL AGROQUÍMICA,3287,Bacharelado,0711E05,Engenharia química
+ENGENHARIA AGROINDUSTRIAL INDÚSTRIAS ALIMENTÍCIAS,3288,Bacharelado,0721E01,Engenharia de alimentos
+ENGENHARIA AGRONÔMICA,4,Bacharelado,0811A04,Agronomia
+ENGENHARIA AMBIENTAL,4236,Bacharelado,0712E01,Engenharia ambiental
+ENGENHARIA AMBIENTAL,4236,Bacharelado,0712E01,Engenharia ambiental
+ENGENHARIA AMBIENTAL,4237,Bacharelado,0712E01,Engenharia ambiental
+ENGENHARIA AMBIENTAL E DA SUSTENTABILIDADE,5212,Bacharelado,0712E01,Engenharia ambiental
+ENGENHARIA AMBIENTAL E ENERGIAS RENOVÁVEIS,3923,Bacharelado,0712E01,Engenharia ambiental
+ENGENHARIA AMBIENTAL E SANITÁRIA,89,Bacharelado,0712E02,Engenharia ambiental e sanitária
+ENGENHARIA AMBIENTAL E SANITÁRIA,89,Bacharelado,0712E02,Engenharia ambiental e sanitária
+ENGENHARIA AMBIENTAL E URBANA,3290,Bacharelado,0712E01,Engenharia ambiental
+ENGENHARIA AUTOMOTIVA,3291,Bacharelado,0716E03,Engenharia automotiva
+ENGENHARIA BIOMÉDICA,3293,Bacharelado,0714E03,Engenharia biomédica
+ENGENHARIA BIOQUÍMICA,2764,Bacharelado,0711E01,Engenharia bioquímica
+ENGENHARIA BIOTECNOLÓGICA,3294,Bacharelado,0711E03,Engenharia de biotecnologia
+ENGENHARIA CARTOGRÁFICA,3295,Bacharelado,0731E01,Engenharia cartográfica
+ENGENHARIA CARTOGRÁFICA E DE AGRIMENSURA,4198,Bacharelado,0731E03,Engenharia de agrimensura e cartográfica
+ENGENHARIA CIVIL,78,Bacharelado,0732E01,Engenharia civil
+ENGENHARIA CIVIL COSTEIRA E PORTUÁRIA,4031,Bacharelado,0732E01,Engenharia civil
+ENGENHARIA CIVIL DA MOBILIDADE,4866,Bacharelado,0732E01,Engenharia civil
+ENGENHARIA CIVIL DE INFRAESTRUTURA,3905,Bacharelado,0732E01,Engenharia civil
+ENGENHARIA CIVIL E AMBIENTAL,3297,Bacharelado,0732E01,Engenharia civil
+ENGENHARIA CIVIL EMPRESARIAL,3298,Bacharelado,0732E01,Engenharia civil
+ENGENHARIA COMPUTACIONAL,3507,Bacharelado,0714E04,Engenharia de computação
+ENGENHARIA DA COMPLEXIDADE,5391,Bacharelado,0788P01,"Programas interdisciplinares abrangendo engenharia, produção e construção"
+ENGENHARIA DA COMPUTAÇÃO,2217,Bacharelado,0714E04,Engenharia de computação
+ENGENHARIA DA MOBILIDADE,3301,Bacharelado,0732E03,Engenharia de transportes
+ENGENHARIA DE AGRIMENSURA,2328,Bacharelado,0731E02,Engenharia de agrimensura
+ENGENHARIA DE AGRIMENSURA E CARTOGRÁFICA,4150,Bacharelado,0731E03,Engenharia de agrimensura e cartográfica
+ENGENHARIA DE AGRONEGÓCIOS,2333,Bacharelado,0725E02,Engenharia de produção
+ENGENHARIA DE ALIMENTOS,62,Bacharelado,0721E01,Engenharia de alimentos
+ENGENHARIA DE ALIMENTOS,62,Bacharelado,0721E01,Engenharia de alimentos
+ENGENHARIA DE AQUICULTURA,2359,Bacharelado,0831A01,Aquicultura
+ENGENHARIA DE AQUICULTURA E RECURSOS HÍDRICOS,5498,Bacharelado,0831A01,Aquicultura
+ENGENHARIA DE AUTOMAÇÃO,3313,Bacharelado,0714E05,Engenharia de controle e automação
+ENGENHARIA DE AUTOMAÇÃO E CONTROLE,4730,Bacharelado,0714E05,Engenharia de controle e automação
+ENGENHARIA DE AUTOMAÇÃO INDUSTRIAL,2576,Bacharelado,0714E05,Engenharia de controle e automação
+ENGENHARIA DE BIOPROCESSOS,3310,Bacharelado,0711E02,Engenharia de bioprocessos
+ENGENHARIA DE BIOPROCESSOS E BIOTECNOLOGIA,2600,Bacharelado,0711E02,Engenharia de bioprocessos
+ENGENHARIA DE BIOSSISTEMAS,3318,Bacharelado,0811E02,Engenharia de biossistemas
+ENGENHARIA DE BIOTECNOLOGIA,4701,Bacharelado,0711E03,Engenharia de biotecnologia
+ENGENHARIA DE BIOTECNOLOGIA E BIOPROCESSOS,4454,Bacharelado,0711E03,Engenharia de biotecnologia
+ENGENHARIA DE COMPUTAÇÃO,1823,Bacharelado,0714E04,Engenharia de computação
+ENGENHARIA DE COMPUTAÇÃO E INFORMAÇÃO,2714,Bacharelado,0714E04,Engenharia de computação
+ENGENHARIA DE CONTROLE E AUTOMAÇÃO,83,Bacharelado,0714E05,Engenharia de controle e automação
+ENGENHARIA DE CONTROLE E AUTOMAÇÃO DE PROCESSOS,3373,Bacharelado,0714E05,Engenharia de controle e automação
+ENGENHARIA DE CUSTOS,5233,Bacharelado,0488P01,"Programas interdisciplinares abrangendo negócios, administração e direito"
+ENGENHARIA DE DESIGN DIGITAL,5457,Bacharelado,0211D01,Design gráfico
+ENGENHARIA DE ENERGIA,3316,Bacharelado,0713E04,Engenharia de energia
+ENGENHARIA DE ENERGIA,5259,Bacharelado,0713E04,Engenharia de energia
+ENGENHARIA DE ENERGIAS,4399,Bacharelado,0713E04,Engenharia de energia
+ENGENHARIA DE ENERGIAS RENOVÁVEIS,3901,Bacharelado,0713E04,Engenharia de energia
+ENGENHARIA DE EXPLORAÇÃO E PRODUÇÃO DE PETRÓLEO,3320,Bacharelado,0724E02,Engenharia de petróleo
+ENGENHARIA DE FORTIFICAÇÃO E CONSTRUÇÃO,3299,Bacharelado,0732E01,Engenharia civil
+ENGENHARIA DE GESTÃO,3322,Bacharelado,0725E02,Engenharia de produção
+ENGENHARIA DE GESTÃO DE ENERGIA,5019,Bacharelado,0713E04,Engenharia de energia
+ENGENHARIA DE INFORMAÇÃO,3323,Bacharelado,0714E06,Engenharia de informação
+"ENGENHARIA DE INSTRUMENTAÇÃO, AUTOMAÇÃO E ROBÓTICA",3324,Bacharelado,0714E05,Engenharia de controle e automação
+ENGENHARIA DE MANUFATURA,3325,Bacharelado,0725E01,Engenharia de manufatura
+ENGENHARIA DE MANUTENÇÃO E DIAGNÓSTICO INDUSTRIAL,5528,Bacharelado,0715E02,Engenharia mecânica
+ENGENHARIA DE MATERIAIS,79,Bacharelado,0722E01,Engenharia de materiais
+ENGENHARIA DE MATERIAIS E MANUFATURA,4533,Bacharelado,0722E01,Engenharia de materiais
+ENGENHARIA DE MATERIAIS E NANOTECNOLOGIA,4942,Bacharelado,0722E01,Engenharia de materiais
+ENGENHARIA DE MECATRÔNICA,3510,Bacharelado,0714E09,Engenharia mecatrônica
+ENGENHARIA DE MINAS,81,Bacharelado,0724E01,Engenharia de minas
+ENGENHARIA DE MINAS E MEIO AMBIENTE,3511,Bacharelado,0724E01,Engenharia de minas
+ENGENHARIA DE PESCA,25,Bacharelado,0831E01,Engenharia de pesca
+ENGENHARIA DE PETRÓLEO,2224,Bacharelado,0724E02,Engenharia de petróleo
+ENGENHARIA DE PETRÓLEO E GÁS,2236,Bacharelado,0724E02,Engenharia de petróleo
+ENGENHARIA DE PRODUÇÃO,1806,Bacharelado,0725E02,Engenharia de produção
+ENGENHARIA DE PRODUÇÃO,2219,Bacharelado,0725E02,Engenharia de produção
+ENGENHARIA DE PRODUCAO - HABILITACAO MECANICA,4694,Bacharelado,0725E02,Engenharia de produção
+ENGENHARIA DE PRODUÇÃO AGROINDUSTRIAL,3300,Bacharelado,0725E02,Engenharia de produção
+ENGENHARIA DE PRODUÇÃO CIVIL,3255,Bacharelado,0725E02,Engenharia de produção
+ENGENHARIA DE PRODUÇÃO E QUALIDADE,3312,Bacharelado,0725E02,Engenharia de produção
+ENGENHARIA DE PRODUÇÃO E SISTEMAS,3355,Bacharelado,0725E02,Engenharia de produção
+ENGENHARIA DE PRODUÇÃO ELÉTRICA,3303,Bacharelado,0725E02,Engenharia de produção
+ENGENHARIA DE PRODUÇÃO MECÂNICA,2245,Bacharelado,0725E02,Engenharia de produção
+ENGENHARIA DE RECURSOS HÍDRICOS E DO MEIO AMBIENTE,3520,Bacharelado,0732E02,Engenharia de recursos hídricos
+ENGENHARIA DE REDES DE COMUNICAÇÃO,3354,Bacharelado,0714E07,Engenharia de telecomunicações
+ENGENHARIA DE ROBÔS,5300,Bacharelado,0788P01,"Programas interdisciplinares abrangendo engenharia, produção e construção"
+ENGENHARIA DE SAÚDE E SEGURANÇA,3347,Bacharelado,0788P01,"Programas interdisciplinares abrangendo engenharia, produção e construção"
+ENGENHARIA DE SERVIÇOS,5020,Bacharelado,0725E02,Engenharia de produção
+ENGENHARIA DE SISTEMAS,1768,Bacharelado,0714E04,Engenharia de computação
+ENGENHARIA DE SISTEMAS CIBER FÍSICOS,5435,Bacharelado,0714E05,Engenharia de Controle e Automação
+ENGENHARIA DE SOFTWARE,3319,Bacharelado,0613E01,Engenharia de software
+ENGENHARIA DE SOFTWARE,5205,Bacharelado,0613E01,Engenharia de software
+ENGENHARIA DE TECNOLOGIA ASSISTIVA E ACESSIBILIDADE,5114,Bacharelado,0788P01,"Programas interdisciplinares abrangendo engenharia, produção e construção"
+ENGENHARIA DE TELECOMUNICAÇÕES,2237,Bacharelado,0714E07,Engenharia de telecomunicações
+ENGENHARIA DE TRANSPORTE E LOGíSTICA,4699,Bacharelado,0732E03,Engenharia de transportes
+ENGENHARIA DE TRANSPORTE E MOBILIDADE,5365,Bacharelado,0732E03,Engenharia de transportes
+ENGENHARIA DE TRANSPORTES,1818,Bacharelado,0732E03,Engenharia de transportes
+ENGENHARIA DE TRANSPORTES E LOGíSTICA,4889,Bacharelado,0732E03,Engenharia de transportes
+ENGENHARIA ELÉTRICA,84,Bacharelado,0713E05,Engenharia elétrica
+ENGENHARIA ELÉTRICA - ELETRÔNICA,4220,Bacharelado,0713E05,Engenharia elétrica
+ENGENHARIA ELÉTRICA - ELETROTÉCNICA,4221,Bacharelado,0713E05,Engenharia elétrica
+ENGENHARIA ELÉTRICA - ENERGIA,4316,Bacharelado,0713E05,Engenharia elétrica
+ENGENHARIA ELÉTRICA - ÊNFASE EM ELETRÔNICA E SISTEMAS COMPUTACIONAIS,5477,Bacharelado,0713E05,Engenharia elétrica
+ENGENHARIA ELÉTRICA - ROBÓTICA E AUTOMAÇÃO INDUSTRIAL,4317,Bacharelado,0714E05,Engenharia de controle e automação
+ENGENHARIA ELÉTRICA - SISTEMAS DE POTÊNCIA,4318,Bacharelado,0713E05,Engenharia elétrica
+ENGENHARIA ELÉTRICA - SISTEMAS ELETRÔNICOS,4319,Bacharelado,0714E08,Engenharia eletrônica
+ENGENHARIA ELÉTRICA - TELECOMUNICAÇÕES,4219,Bacharelado,0713E05,Engenharia elétrica
+ENGENHARIA ELÉTRICA - TELECOMUNICAÇÕES,4320,Bacharelado,0713E05,Engenharia elétrica
+ENGENHARIA ELÉTRICA E ELETRÔNICA,3359,Bacharelado,0713E05,Engenharia elétrica
+ENGENHARIA ELETRÔNICA,2317,Bacharelado,0714E08,Engenharia eletrônica
+ENGENHARIA ELETRÔNICA E DE COMPUTAÇÃO,2713,Bacharelado,0714E08,Engenharia eletrônica
+ENGENHARIA ELETRÔNICA E DE TELECOMUNICAÇÕES,3360,Bacharelado,0714E08,Engenharia eletrônica
+ENGENHARIA EM ENERGIA,3906,Bacharelado,0713E04,Engenharia de energia
+ENGENHARIA EM SISTEMAS DIGITAIS,3363,Bacharelado,0714E04,Engenharia de computação
+ENGENHARIA FERROVIÁRIA E LOGÍSTICA,4877,Bacharelado,0716E04,Engenharia ferroviária e metroviária
+ENGENHARIA FERROVIÁRIA E METROVIÁRIA,4697,Bacharelado,0716E04,Engenharia ferroviária e metroviária
+ENGENHARIA FÍSICA,3364,Bacharelado,0715E01,Engenharia física
+ENGENHARIA FLORESTAL,26,Bacharelado,0821E01,Engenharia florestal
+ENGENHARIA GEOLÓGICA,3365,Bacharelado,0532G02,Geologia
+ENGENHARIA HÍDRICA,3366,Bacharelado,0732E02,Engenharia de recursos hídricos
+ENGENHARIA INDUSTRIAL ELÉTRICA,3335,Bacharelado,0713E05,Engenharia elétrica
+ENGENHARIA INDUSTRIAL MADEIREIRA,3330,Bacharelado,0725E03,Engenharia industrial
+ENGENHARIA INDUSTRIAL MECÂNICA,2318,Bacharelado,0715E02,Engenharia mecânica
+ENGENHARIA MATEMÁTICA,5280,Bacharelado,0588P01,"Programas interdisciplinares abrangendo ciências naturais, matemática e estatística"
+ENGENHARIA MECÂNICA,85,Bacharelado,0715E02,Engenharia mecânica
+ENGENHARIA MECÂNICA AERONÁUTICA,3526,Bacharelado,0715E02,Engenharia mecânica
+ENGENHARIA MECÂNICA AUTOMOTIVA,3370,Bacharelado,0715E02,Engenharia mecânica
+ENGENHARIA MECÂNICA E DE ARMAMENTO,3308,Bacharelado,0715E02,Engenharia mecânica
+ENGENHARIA MECÂNICA E DE AUTOMÓVEL,5688,Bacharelado,0715E02,Engenharia mecânica
+ENGENHARIA MECÂNICA EMPRESARIAL,3350,Bacharelado,0715E02,Engenharia mecânica
+ENGENHARIA MECÂNICA NAVAL,4032,Bacharelado,0715E02,Engenharia mecânica
+ENGENHARIA MECATRÔNICA,2218,Bacharelado,0714E09,Engenharia mecatrônica
+ENGENHARIA METALÚRGICA,80,Bacharelado,0715E03,Engenharia metalúrgica
+ENGENHARIA NAVAL,87,Bacharelado,0716E05,Engenharia naval
+ENGENHARIA NAVAL E OCEÂNICA,3348,Bacharelado,0716E05,Engenharia naval
+ENGENHARIA NUCLEAR,4187,Bacharelado,0713E06,Engenharia nuclear
+ENGENHARIA QUÍMICA,88,Bacharelado,0711E05,Engenharia química
+ENGENHARIA SANITARIA E AMBIENTAL,3346,Bacharelado,0712E02,Engenharia ambiental e sanitária
+ENGENHARIA SANITÁRIA E AMBIENTAL,4661,Bacharelado,0712E02,Engenharia ambiental e sanitária
+ENGENHARIA TÊXTIL,86,Bacharelado,0723E01,Engenharia têxtil
+ENGENHARIA URBANA,1781,Bacharelado,0788P01,"Programas interdisciplinares abrangendo engenharia, produção e construção"
+ENOLOGIA,4249,Bacharelado,0811V01,Viticultura e enologia
+ENSINO RELIGIOSO,5281,Licenciatura,0114E07,Ensino religioso formação de professor
+ESCRITA CRIATIVA,4054,Tecnologico,0231L02,Letras escrita criativa
+ESTATÍSTICA,55,Bacharelado,0542E01,Estatística
+ESTATÍSTICA,55,Licenciatura,0114E08,Estatística formação de professor
+ESTATÍSTICA E CIÊNCIA DE DADOS,5385,Bacharelado,0542E01,Estatística
+ESTÉTICA,2326,Tecnologico,1012E01,Estética e cosmética
+ESTÉTICA,2326,Bacharelado,1012E01,Estética e cosmética
+ESTÉTICA,4821,Bacharelado,1012E01,Estética e cosmética
+ESTÉTICA E COSMÉTICA,2264,Bacharelado,1012E01,Estética e cosmética
+ESTÉTICA E COSMÉTICA,5035,Tecnologico,1012E01,Estética e cosmética
+ESTÉTICA E COSMETOLOGIA,2919,Tecnologico,1012E01,Estética e cosmética
+ESTÉTICA E IMAGEM PESSOAL,2920,Tecnologico,1012E01,Estética e cosmética
+ESTÉTICA E TEORIA DO TEATRO,4867,Bacharelado,0215T01,Teatro
+ESTILISMO,2921,Tecnologico,0212M01,Moda
+ESTRADAS,175,Tecnologico,0732E05,Estradas
+ESTUDO DE GÊNERO E DIVERSIDADE,4045,Bacharelado,0312S01,Sociologia
+ESTUDOS DA LINGUAGEM,1889,Bacharelado,0321Z99,Aguardando defnição de rótulo
+ESTUDOS DE MÍDIA,4046,Bacharelado,0321C01,Comunicação social
+ESTUDOS LITERÁRIOS,1895,Bacharelado,0231L12,Letras português
+ESTUDOS SOCIAIS,2307,Licenciatura,0114H01,História formação de professor
+ETNODESENVOLVIMENTO,3921,Bacharelado,0388P01,"Programas interdisciplinares abrangendo ciências sociais, comunicação e informação"
+ETNODESENVOLVIMENTO,4684,Licenciatura,0188P01,Programas interdisciplinares abrangendo educação
+EVENTOS,222,Tecnologico,1015E01,Eventos
+EXPERIÊNCIA DO USUÁRIO E MODELAGEM DE PROJETOS INOVADORES,5521,Tecnologico,0688P01,Programas interdisciplinares abrangendo computação e Tecnologias da Informação e Comunicação (TIC)
+EXPRESSÃO GRÁFICA,4597,Bacharelado,0211D01,Design gráfico
+EXPRESSÃO GRÁFICA,4597,Licenciatura,0114E06,Ensino profissionalizante em área específica formação de professor
+FABRICAÇÃO MECÂNICA,189,Tecnologico,0715F01,Fabricação mecânica
+FARMÁCIA,27,Bacharelado,0916F01,Farmácia
+FARMÁCIA E BIOQUÍMICA,2300,Bacharelado,0916F01,Farmácia
+FILMMAKER,5332,Tecnologico,0211P01,Produção audiovisual
+FILOSOFIA,28,Licenciatura,0114F01,Filosofia formação de professor
+FILOSOFIA,28,Bacharelado,0223F01,Filosofia
+FILOSOFIA - PROGRAMA DE FORMAÇÃO INICIAL DE PROFESSORES - PARA ATUAÇÃO NO ENSINO FUNDAMENTAL E MÉDIO,4849,Licenciatura,0114F01,Filosofia formação de professor
+FINANÇAS,2571,Bacharelado,0412G01,Gestão financeira
+FINANÇAS E NEGÓCIOS,5557,Bacharelado,0412G01,Gestão financeira
+FÍSICA,29,Bacharelado,0533F01,Física
+FÍSICA,29,Licenciatura,0114F02,Física formação de professor
+FÍSICA BIOLÓGICA,4114,Bacharelado,0533F02,Física aplicada
+FÍSICA COMPUTACIONAL,4079,Bacharelado,0533F02,Física aplicada
+FÍSICA DE MATERIAIS,4015,Bacharelado,0533F02,Física aplicada
+FÍSICA MÉDICA,3004,Bacharelado,0533F03,Física médica
+FÍSICA MÉDICA,3527,Bacharelado,0533F03,Física médica
+FISIOTERAPIA,30,Bacharelado,0915F01,Fisioterapia
+FITOTERAPIA,5283,Tecnologico,0917P01,Práticas integrativas
+FONOAUDIOLOGIA,31,Bacharelado,0915F02,Fonoaudiologia
+FORMAÇÃO DE OFICIAIS (CCSA),4106,Bacharelado,1031C01,Ciências militares
+FORMAÇÃO DE OFICIAIS BOMBEIRO MILITAR,4107,Bacharelado,1031C01,Ciências militares
+FORMAçãO DE PROFESSORES INDíGENAS,4671,Licenciatura,0113E03,Educação indígena formação de professor
+FORMAÇÃO INTERCULTURAL PARA EDUCADORES INDÍGENAS,2647,Licenciatura,0113E03,Educação indígena formação de professor
+FOTOGRAFIA,153,Tecnologico,0211F01,Fotografia
+FOTOGRAFIA,153,Bacharelado,0211F01,Fotografia
+FOTOGRAFIA E NARRATIVAS VISUAIS,5782,Tecnologico,0211F01,Fotografia
+FRUTICULTURA,4339,Tecnologico,0811F01,Fruticultura
+FUTEBOL,3275,Tecnologico,1014F01,Formação de técnicos e treinadores esportivos
+GAME DESIGN,5327,Tecnologico,0681J01,Jogos digitais
+GAME DEVELOPMENT,5779,Tecnologico,0681J01,Jogos digitais
+GASTRONOMIA,223,Tecnologico,1013G01,Gastronomia
+GASTRONOMIA,223,Bacharelado,1013G01,Gastronomia
+GASTRONOMIA,4215,Bacharelado,1013G01,Gastronomia
+GASTRONOMIA,4868,Tecnologico,1013G01,Gastronomia
+GEMOLOGIA,4043,Bacharelado,0588P01,"Programas interdisciplinares abrangendo ciências naturais, matemática e estatística"
+GEOCIÊNCIAS E EDUCAÇÃO AMBIENTAL,4078,Licenciatura,0114C02,Ciências naturais formação de professor
+GEOFISICA,3922,Bacharelado,0532G01,Geofísica
+GEOFÍSICA,2203,Bacharelado,0532G01,Geofísica
+GEOGRAFIA,33,Licenciatura,0114G01,Geografia formação de professor
+GEOGRAFIA,33,Bacharelado,0312G01,Geografia
+GEOGRAFIA - PROGRAMA DE FORMAÇÃO INICIAL DE PROFESSORES - PARA ATUAÇÃO NO ENSINO FUNDAMENTAL E MÉDIO,4851,Licenciatura,0114G01,Geografia formação de professor
+GEOLOGIA,56,Bacharelado,0532G02,Geologia
+GEOPROCESSAMENTO,176,Tecnologico,0532G03,Geoprocessamento
+GERÊNCIA EM SAÚDE,5841,Tecnologico,0413G03,Gestão da saúde
+GERONTOLOGIA,3933,Bacharelado,0921G01,Gerontologia
+GERONTOLOGIA,3933,Tecnologico,0921G01,Gerontologia
+GERONTOLOGIA - BEM-ESTAR E EDUCAÇÃO,5341,Tecnologico,0921G01,Gerontologia
+GERONTOLOGIA - CUIDADO AO IDOSO,5290,Tecnologico,0921G01,Gerontologia
+GERONTOLOGIA E BEM ESTAR,5472,Tecnologico,0921G01,Gerontologia
+GESTÃO AMBIENTAL,227,Tecnologico,0712G01,Gestão ambiental
+GESTÃO AMBIENTAL,227,Bacharelado,0712G01,Gestão ambiental
+GESTÃO AMBIENTAL E SUSTENTABILIDADE,5648,Bacharelado,0712G01,Gestão ambiental
+GESTÃO COMERCIAL,160,Tecnologico,0416G01,Gestão comercial
+GESTÃO CULTURAL,3233,Tecnologico,0211P03,Produção cultural
+GESTÃO DA AVALIAÇÃO,4796,Tecnologico,0413G02,Gestão da qualidade
+GESTÃO DA COMUNICAÇÃO ORGANIZACIONAL,5682,Tecnologico,0414R01,Relações públicas
+GESTÃO DA INFORMAÇÃO,1688,Bacharelado,0322G01,Gestão da informação
+GESTÃO DA INOVAÇÃO,3458,Tecnologico,0413E01,Empreendedorismo
+GESTÃO DA INOVAÇÃO E EMPREENDEDORISMO DIGITAL,5438,Tecnologico,0413G05,Gestão de negócios
+GESTÃO DA PRODUÇÃO,3231,Tecnologico,0413G01,Gestão da produção
+GESTÃO DA PRODUÇÃO INDUSTRIAL,190,Tecnologico,0413G01,Gestão da produção
+GESTÃO DA QUALIDADE,161,Tecnologico,0413G02,Gestão da qualidade
+GESTÃO DA SAÚDE PÚBLICA,5633,Tecnologico,0413G03,Gestão da saúde
+GESTÃO DA SEGURANÇA E DEFESA CIBERNÉTICA,5291,Tecnologico,0612D01,Defesa cibernética
+GESTÃO DA SEGURANÇA PÚBLICA E PATRIMONIAL,3223,Tecnologico,1032S03,Segurança pública
+GESTÃO DA TECNOLOGIA DA INFORMAÇÃO,213,Tecnologico,0612G01,Gestão da tecnologia da informação
+GESTÃO DAS ORGANIZAÇÕES DO TERCEIRO SETOR,3222,Tecnologico,0413G04,Gestão de cooperativas
+GESTÃO DAS RELAÇÕES ELETRÔNICAS,5405,Tecnologico,0413G05,Gestão de negócios
+GESTÃO DE AGRONEGÓCIOS,2301,Tecnologico,0413G09,Gestão do agronegócio
+GESTÃO DE AGRONEGÓCIOS,2301,Bacharelado,0413G09,Gestão do agronegócio
+GESTÃO DE ATIVIDADE POLICIAL,5847,Tecnologico,1032S03,Segurança pública
+GESTÃO DE CALL CENTER,2798,Tecnologico,0416G01,Gestão comercial
+GESTÃO DE CIDADES INTELIGENTES E SUSTENTÁVEIS,5486,Tecnologico,0488P01,"Programas interdisciplinares abrangendo negócios, administração e direito"
+GESTÃO DE COOPERATIVAS,162,Tecnologico,0413G04,Gestão de cooperativas
+GESTÃO DE DADOS,5377,Tecnologico,0413G10,Gestão estratégica
+GESTÃO DE E-COMMERCE,5558,Tecnologico,0416G01,Gestão comercial
+GESTÃO DE ENERGIA E EFICIÊNCIA ENERGÉTICA,5242,Tecnologico,0713S01,Sistemas elétricos
+GESTÃO DE EQUINOCULTURA,3742,Tecnologico,0811Z01,Zootecnia
+GESTÃO DE ESPORTE E ALTO RENDIMENTO,5619,Tecnologico,1014G01,Gestão desportiva e de lazer
+GESTÃO DE EVENTOS,2878,Tecnologico,1015E01,Eventos
+GESTÃO DE HOSPITALIDADE,5525,Bacharelado,1015H01,Hotelaria
+GESTÃO DE INVENTÁRIO EXTRAJUDICIAL,5399,Tecnologico,0488P01,"Programas interdisciplinares abrangendo negócios, administração e direito"
+GESTÃO DE INVESTIMENTOS,5357,Tecnologico,0412G01,Gestão financeira
+GESTÃO DE INVESTIMENTOS E MERCADO FINANCEIRO,5717,Tecnologico,0412G01,Gestão financeira
+GESTÃO DE LOJAS E PONTOS DE VENDAS,5048,Tecnologico,0414M01,Marketing
+GESTÃO DE MARKETING,2717,Tecnologico,0414M01,Marketing
+GESTÃO DE MARKETING DIGITAL,5600,Tecnologico,0414M01,Marketing
+GESTÃO DE MARKETING EM MÍDIAS DIGITAIS,5162,Tecnologico,0414M01,Marketing
+GESTÃO DE MICRO E PEQUENAS EMPRESAS,2876,Tecnologico,0413G05,Gestão de negócios
+GESTÃO DE MÍDIAS DIGITAIS,5523,Tecnologico,0414M01,Marketing
+GESTÃO DE MÍDIAS SOCIAIS,5459,Tecnologico,0414M01,Marketing
+GESTÃO DE NEGÓCIOS,2468,Tecnologico,0413G05,Gestão de negócios
+GESTÃO DE NEGÓCIOS DIGITAIS,5318,Tecnologico,0413G05,Gestão de negócios
+GESTÃO DE NEGÓCIOS DIGITAIS E E- COMMERCE,5404,Tecnologico,0413G05,Gestão de negócios
+GESTÃO DE NEGÓCIOS E INOVAÇÃO,4905,Tecnologico,0413G05,Gestão de negócios
+GESTÃO DE NEGÓCIOS NO VAREJO,3484,Tecnologico,0416G01,Gestão comercial
+GESTÃO DE PARTIDOS POLÍTICOS,5403,Tecnologico,0388P01,"Programas interdisciplinares abrangendo ciências sociais, comunicação e informação"
+GESTÃO DE PEQUENAS E MÉDIAS EMPRESAS,2716,Tecnologico,0413G05,Gestão de negócios
+GESTÃO DE PESSOAS,2715,Tecnologico,0413G07,Gestão de pessoas
+GESTÃO DE PESSOAS E EQUIPES,5727,Tecnologico,0413G07,Gestão de pessoas
+GESTÃO DE POLÍTICAS PÚBLICAS,2744,Bacharelado,0413G12,Gestão pública
+GESTÃO DE PROCESSOS EDUCACIONAIS,5488,Tecnologico,0111P01,Processos escolares
+GESTÃO DE PRODUÇÃO INDUSTRIAL,2863,Tecnologico,0413G01,Gestão da produção
+GESTÃO DE PRODUTO,5468,Tecnologico,0488P01,"Programas interdisciplinares abrangendo negócios, administração e direito"
+GESTÃO DE PROJETOS,5499,Tecnologico,0488P01,"Programas interdisciplinares abrangendo negócios, administração e direito"
+GESTÃO DE RECURSOS HÍDRICOS,2767,Tecnologico,0732G01,Gestão de recursos hídricos
+GESTÃO DE RECURSOS HUMANOS,163,Tecnologico,0413G07,Gestão de pessoas
+GESTÃO DE REDES SOCIAIS,4132,Tecnologico,0414M01,Marketing
+GESTÃO DE REPRESENTAÇÃO COMERCIAL,3109,Tecnologico,0416G01,Gestão comercial
+GESTÃO DE RESÍDUOS DE SERVIÇOS DE SAÚDE,5256,Tecnologico,0712G02,Gestão de resíduos
+GESTÃO DE RESÍDUOS SÓLIDOS,5133,Tecnologico,0712G02,Gestão de resíduos
+GESTÃO DE RISCOS LOGÍSTICOS,5274,Tecnologico,0413L01,Logística
+GESTÃO DE SAÚDE,3495,Tecnologico,0413G03,Gestão da saúde
+GESTÃO DE SAÚDE PÚBLICA,5003,Tecnologico,0413G03,Gestão da saúde
+GESTÃO DE SEGURANÇA PRIVADA,164,Tecnologico,1032S02,Segurança privada
+GESTÃO DE SEGURANÇA PÚBLICA,3500,Tecnologico,1032S03,Segurança pública
+GESTÃO DE SEGUROS,3502,Tecnologico,0412S01,Seguros
+GESTÃO DE SERVIÇOS,2573,Tecnologico,0413G08,Gestão de serviços
+GESTÃO DE SERVIÇOS DE SAÚDE,3529,Bacharelado,0413G03,Gestão da saúde
+GESTÃO DE SERVIÇOS JUDICIAIS E NOTARIAIS,5712,Tecnologico,0421S01,Serviços jurídicos e cartoriais
+GESTÃO DE SERVIÇOS JUDICIÁRIOS E NOTARIAIS,5046,Tecnologico,0421S01,Serviços jurídicos e cartoriais
+GESTÃO DE SERVIÇOS JURÍDICOS,5311,Tecnologico,0421S01,Serviços jurídicos e cartoriais
+GESTÃO DE SERVIÇOS JURÍDICOS E NOTARIAIS,4825,Tecnologico,0421S01,Serviços jurídicos e cartoriais
+"GESTÃO DE SERVIÇOS JURÍDICOS, NOTARIAIS E DE REGISTRO",5168,Tecnologico,0421S01,Serviços jurídicos e cartoriais
+GESTÃO DE STARTUPS,5490,Tecnologico,0413E01,Empreendedorismo
+GESTÃO DE STARTUPS E EMPREENDEDORISMO DIGITAL,5294,Tecnologico,0413E01,Empreendedorismo
+GESTÃO DE TELECOMUNICAÇÕES,214,Tecnologico,0714G01,Gestão de telecomunicações
+GESTÃO DE TRÂNSITO,3534,Tecnologico,1041T02,Transporte terrestre
+GESTÃO DE TURISMO,224,Tecnologico,1015T01,Turismo
+"GESTÃO DE TURISMO, EVENTOS E LAZER",5716,Tecnologico,1015T01,Turismo
+GESTÃO DE VAREJO,3535,Tecnologico,0416G01,Gestão comercial
+GESTÃO DE VENDAS,3023,Tecnologico,0416G01,Gestão comercial
+GESTÃO DESPORTIVA E DE LAZER,225,Tecnologico,1014G01,Gestão desportiva e de lazer
+GESTÃO DO AGRONEGÓCIO,2204,Bacharelado,0413G09,Gestão do agronegócio
+GESTÃO DO AGRONEGÓCIO,2565,Tecnologico,0413G09,Gestão do agronegócio
+GESTÃO DO E-COMMERCE E SISTEMAS LOGÍSTICOS,5295,Tecnologico,0416G01,Gestão comercial
+GESTÃO DO ESPORTE,3536,Tecnologico,1014G01,Gestão desportiva e de lazer
+GESTÃO DO SETOR AUTOMOTIVO,5381,Tecnologico,0413G05,Gestão de negócios
+GESTÃO DO TRÂNSITO E MOBILIDADE URBANA,5286,Tecnologico,1041T02,Transporte terrestre
+Gestão e Análise Ambiental,3931,Bacharelado,0712G01,Gestão ambiental
+GESTÃO E DESENVOLVIMENTO DO AGRONEGÓCIO,5674,Tecnologico,0413G09,Gestão do agronegócio
+GESTÃO E EMPREENDEDORISMO,4041,Bacharelado,0413E01,Empreendedorismo
+GESTÃO E EMPREENDEDORISMO,4041,Tecnologico,0413E01,Empreendedorismo
+GESTÃO E EMPREENDEDORISMO,4041,Licenciatura,0114E06,Ensino profissionalizante em área específica formação de professor
+GESTÃO EM LOGÍSTICA,3759,Tecnologico,0413L01,Logística
+GESTÃO EM SAÚDE,2556,Bacharelado,0413G03,Gestão da saúde
+GESTÃO EM SAÚDE,2556,Tecnologico,0413G03,Gestão da saúde
+GESTÃO EM SAÚDE COLETIVA INDÍGENA,4703,Bacharelado,0918S01,Saúde coletiva
+GESTÃO EM SERVIÇOS,5289,Tecnologico,0413G08,Gestão de serviços
+GESTÃO EM SERVIÇOS JUDICIAIS,5047,Tecnologico,0421S01,Serviços jurídicos e cartoriais
+GESTÃO EM VIGILÂNCIA EM SAÚDE,5156,Tecnologico,0413G03,Gestão da saúde
+GESTÃO EMPREENDEDORA,2299,Tecnologico,0413E01,Empreendedorismo
+GESTÃO EMPREENDEDORA DE SERVIÇOS,5258,Tecnologico,0413G08,Gestão de serviços
+GESTÃO EMPRESARIAL,2560,Tecnologico,0413G05,Gestão de negócios
+GESTÃO ESTRATÉGICA EMPRESARIAL,5282,Tecnologico,0413G10,Gestão estratégica
+GESTÃO EXECUTIVA DE NEGÓCIOS,3554,Tecnologico,0413G05,Gestão de negócios
+GESTÃO FINANCEIRA,165,Tecnologico,0412G01,Gestão financeira
+GESTÃO FISCAL E TRIBUTÁRIA,3556,Tecnologico,0411G01,Gestão fiscal e tributária
+"GESTÃO GLOBAL TRADING: NEGÓCIOS, LOGÍSTICA E FINANÇAS GLOBAIS",5296,Tecnologico,0413C01,Comércio exterior
+GESTÃO HOSPITALAR,228,Tecnologico,0413G11,Gestão hospitalar
+GESTÃO INTEGRADA DE AGRONEGÓCIOS,5449,Bacharelado,0811A02,Agroindústria
+GESTÃO PORTUÁRIA,177,Tecnologico,1041G01,Gestão portuária
+GESTÃO PÚBLICA,166,Tecnologico,0413G12,Gestão pública
+GESTÃO PÚBLICA,166,Bacharelado,0413G12,Gestão pública
+GESTÃO PÚBLICA E DESENVOLVIMENTO REGIONAL,4749,Bacharelado,0413G12,Gestão pública
+GESTÃO PÚBLICA E SOCIAL,5517,Bacharelado,0413A02,Administração pública
+GESTÃO PÚBLICA PARA O DESENVOLVIMENTO ECONÔMICO E SOCIAL,4147,Bacharelado,0413G12,Gestão pública
+GESTÃO TERRITORIAL INDÍGENA,4700,Bacharelado,0388P01,"Programas interdisciplinares abrangendo ciências sociais, comunicação e informação"
+GESTÃO TRIBUTÁRIA,5392,Tecnologico,0411G01,Gestão fiscal e tributária
+GRADUAÇÃO DE PROFESSORES DA PARTE FORMAÇÃO ESPECIAL DO ENSINO DE 2.º GRAU,2754,Licenciatura,0113F01,Formação pedagógica de professor para a educação básica
+HIDRÁULICA E SANEAMENTO AMBIENTAL,5419,Tecnologico,0712S01,Saneamento ambiental
+HISTÓRIA,34,Licenciatura,0114H01,História formação de professor
+HISTÓRIA,34,Bacharelado,0222H01,História
+HISTóRIA - AMéRICA LATINA,4630,Bacharelado,0222H01,História
+HISTóRIA - MEMóRIA E IMAGEM,4260,Bacharelado,0222H01,História
+HISTóRIA - MOVIMENTOS SOCIAIS DO CAMPO,4557,Licenciatura,0114H01,História formação de professor
+HISTÓRIA - PROGRAMA DE FORMAÇÃO INICIAL DE PROFESSORES - PARA ATUAÇÃO NO ENSINO FUNDAMENTAL E MÉDIO,4850,Licenciatura,0114H01,História formação de professor
+HISTÓRIA DA ARTE,2376,Bacharelado,0213H01,História da arte
+HORTICULTURA,141,Tecnologico,0812H01,Horticultura
+HORTICULTURA E AGRICULTURA ORGÂNICA,5624,Tecnologico,0812H01,Horticultura
+HOTELARIA,226,Tecnologico,1015H01,Hotelaria
+HOTELARIA,226,Bacharelado,1015H01,Hotelaria
+HOTELARIA E GESTÃO DE EMPRESAS DE TURISMO,3400,Tecnologico,1015H01,Hotelaria
+HUMANIDADES - BI/LI,5094,Bacharelado,0288P01,Programas interdisciplinares abrangendo artes e humanidades
+IMAGEM E SOM,3932,Bacharelado,0211C01,Cinema e audiovisual
+INDÍGENA,4691,Licenciatura,0113E03,Educação indígena formação de professor
+INFANTARIA,5510,Tecnologico,1031C01,Ciências militares
+INFORMÁTICA,1493,Licenciatura,0114C05,Computação formação de professor
+INFORMÁTICA,1493,Bacharelado,0613C01,Ciência da computação
+INFORMÁTICA - PROGRAMA DE FORMAÇÃO INICIAL DE PROFESSORES - PARA ATUAÇÃO NO ENSINO FUNDAMENTAL E MÉDIO,4847,Licenciatura,0114C05,Computação formação de professor
+INFORMÁTICA BIOMÉDICA,2434,Bacharelado,0681C02,Computação e Tecnologias da Informação e Comunicação (TIC) em biociências e saúde
+INFORMáTICA EDUCACIONAL,4659,Licenciatura,0114C05,Computação formação de professor
+INFORMÁTICA EM SAÚDE,1317,Tecnologico,0681C02,Computação e Tecnologias da Informação e Comunicação (TIC) em biociências e saúde
+INFORMÁTICA PARA NEGÓCIOS,4405,Tecnologico,0612G01,Gestão da tecnologia da informação
+INSTALAÇÕES ELÉTRICAS,4951,Tecnologico,0713S01,Sistemas elétricos
+INSTRUMENTAÇÃO CIRÚRGICA,5440,Tecnologico,0913E01,Enfermagem
+INSTRUMENTO,2258,Bacharelado,0215M01,Música
+INTELIGÊNCIA ARTIFICIAL,5240,Tecnologico,0613I01,Inteligência artificial
+INTELIGÊNCIA ARTIFICIAL,5240,Bacharelado,0613I01,Inteligência artificial
+INTELIGÊNCIA ARTIFICIAL APLICADA,5460,Tecnologico,0613I01,Inteligência artificial
+INTELIGÊNCIA ARTIFICIAL E CIÊNCIA DE DADOS,5770,Bacharelado,0613I01,Inteligência artificial
+INTELIGÊNCIA ARTIFICIAL E MACHINE LEARNING,5608,Tecnologico,0613I01,Inteligência artificial
+INTELIGÊNCIA DE MERCADO E ANÁLISE DE DADOS,5429,Tecnologico,0612B01,Banco de dados
+INTENDÊNCIA,5665,Tecnologico,1031C01,Ciências militares
+INTERCULTURAL EM CIÊNCIAS BIOLÓGICAS,5415,Licenciatura,0114E04,Educação indígena em áreas de conhecimento da educação básica formação de professor
+INTERCULTURAL EM EDUCAÇÃO FÍSICA,5414,Licenciatura,0114E04,Educação indígena em áreas de conhecimento da educação básica formação de professor
+"INTERCULTURAL EM LETRAS-LÍNGUA PORTUGUESA, LÍNGUA KAINGANG E RESPECTIVAS LITERATURAS",5416,Licenciatura,0114E04,Educação indígena em áreas de conhecimento da educação básica formação de professor
+INTERCULTURAL INDíGENA,4140,Licenciatura,0113E03,Educação indígena formação de professor
+INTERCULTURAL INDÍGENA EM CIÊNCIAS SOCIAIS,4687,Licenciatura,0114E04,Educação indígena em áreas de conhecimento da educação básica formação de professor
+"INTERCULTURAL INDÍGENA EM LÍNGUAS, ARTES E LITERATURA",4689,Licenciatura,0114E04,Educação indígena em áreas de conhecimento da educação básica formação de professor
+INTERCULTURAL INDÍGENA EM MATEMÁTICA E CIÊNCIAS NATURAIS,4685,Licenciatura,0114E04,Educação indígena em áreas de conhecimento da educação básica formação de professor
+INTERCULTURAL INDÍGENA EM PEDAGOGIA,4686,Licenciatura,0113E03,Educação indígena formação de professor
+INTERDISCIPLINAR EM ARTES,4862,Bacharelado,0213A01,Artes
+INTERDISCIPLINAR EM ARTES,5335,Licenciatura,0114A01,Artes formação de professor
+INTERDISCIPLINAR EM ARTES E SUAS TECNOLOGIAS,4910,Licenciatura,0114A01,Artes formação de professor
+INTERDISCIPLINAR EM BIOSSISTEMAS,4565,Bacharelado,0588P01,"Programas interdisciplinares abrangendo ciências naturais, matemática e estatística"
+INTERDISCIPLINAR EM CIÊNCIA E ECONOMIA - BI/LI,5092,Bacharelado,0388P01,"Programas interdisciplinares abrangendo ciências sociais, comunicação e informação"
+INTERDISCIPLINAR EM CIÊNCIA E TECNOLOGIA,2740,Bacharelado,0588P01,"Programas interdisciplinares abrangendo ciências naturais, matemática e estatística"
+INTERDISCIPLINAR EM CIÊNCIA E TECNOLOGIA,4648,Bacharelado,0588P01,"Programas interdisciplinares abrangendo ciências naturais, matemática e estatística"
+INTERDISCIPLINAR EM CIÊNCIA E TECNOLOGIA,5077,Bacharelado,0588P01,"Programas interdisciplinares abrangendo ciências naturais, matemática e estatística"
+INTERDISCIPLINAR EM CIÊNCIA E TECNOLOGIA,5101,Bacharelado,0588P01,"Programas interdisciplinares abrangendo ciências naturais, matemática e estatística"
+INTERDISCIPLINAR EM CIÊNCIA E TECNOLOGIA DO MAR - BI/LI,4609,Bacharelado,0588P01,"Programas interdisciplinares abrangendo ciências naturais, matemática e estatística"
+"INTERDISCIPLINAR EM CIÊNCIA, TECNOLOGIA E INOVAÇÃO",5253,Bacharelado,0588P01,"Programas interdisciplinares abrangendo ciências naturais, matemática e estatística"
+INTERDISCIPLINAR EM CIÊNCIAS,4911,Bacharelado,0588P01,"Programas interdisciplinares abrangendo ciências naturais, matemática e estatística"
+INTERDISCIPLINAR EM CIÊNCIAS AGRÁRIAS - BI/LI,4982,Bacharelado,0888P01,"Programas interdisciplinares abrangendo agricultura, silvicultura, pesca e veterinária"
+INTERDISCIPLINAR EM CIÊNCIAS AMBIENTAIS,5113,Bacharelado,0588P01,"Programas interdisciplinares abrangendo ciências naturais, matemática e estatística"
+INTERDISCIPLINAR EM CIÊNCIAS DA NATUREZA E SUAS TECNOLOGIAS,4906,Licenciatura,0114C02,Ciências naturais formação de professor
+INTERDISCIPLINAR EM CIÊNCIAS DA TERRA - BI/LI,4647,Bacharelado,0588P01,"Programas interdisciplinares abrangendo ciências naturais, matemática e estatística"
+INTERDISCIPLINAR EM CIÊNCIAS DO TRABALHO,4711,Bacharelado,0388P01,"Programas interdisciplinares abrangendo ciências sociais, comunicação e informação"
+INTERDISCIPLINAR EM CIÊNCIAS E HUMANIDADES,5104,Bacharelado,0388P01,"Programas interdisciplinares abrangendo ciências sociais, comunicação e informação"
+INTERDISCIPLINAR EM CIÊNCIAS E TECNOLOGIA DAS ÁGUAS - BI/LI,4651,Bacharelado,0588P01,"Programas interdisciplinares abrangendo ciências naturais, matemática e estatística"
+INTERDISCIPLINAR EM CIÊNCIAS HUMANAS,2055,Licenciatura,0188P01,Programas interdisciplinares abrangendo educação
+INTERDISCIPLINAR EM CIÊNCIAS HUMANAS - BI/LI,5088,Bacharelado,0288P01,Programas interdisciplinares abrangendo artes e humanidades
+INTERDISCIPLINAR EM CIÊNCIAS HUMANAS - BI/LI,5088,Licenciatura,0188P01,Programas interdisciplinares abrangendo educação
+INTERDISCIPLINAR EM CIÊNCIAS HUMANAS E SOCIAIS E SUAS TECNOLOGIAS,4907,Licenciatura,0188P01,Programas interdisciplinares abrangendo educação
+INTERDISCIPLINAR EM CIÊNCIAS NATURAIS,3993,Licenciatura,0114C02,Ciências naturais formação de professor
+INTERDISCIPLINAR EM CIÊNCIAS NATURAIS,5704,Licenciatura,0114C02,Ciências naturais formação de professor
+INTERDISCIPLINAR EM CIÊNCIAS NATURAIS E EXATAS,5376,Licenciatura,0114C02,Ciências naturais formação de professor
+"INTERDISCIPLINAR EM CULTURA, LINGUAGENS E TECNOLOGIAS APLICADAS",4859,Bacharelado,0288P01,Programas interdisciplinares abrangendo artes e humanidades
+INTERDISCIPLINAR EM EDUCAÇÃO DO CAMPO,5675,Licenciatura,0114E02,Educação do campo em áreas de conhecimento da educação básica formação de professor
+INTERDISCIPLINAR EM EDUCAÇÃO DO CAMPO: CIÊNCIAS DA NATUREZA,4857,Licenciatura,0114E02,Educação do campo em áreas de conhecimento da educação básica formação de professor
+INTERDISCIPLINAR EM EDUCAÇÃO ESCOLAR QUILOMBOLA: CIÊNCIAS HUMANAS,5897,Licenciatura,0113E05,Educação quilombola formação de professor
+INTERDISCIPLINAR EM EDUCAÇÃO NO CAMPO,3999,Licenciatura,0114E02,Educação do campo em áreas de conhecimento da educação básica formação de professor
+INTERDISCIPLINAR EM ENERGIA E SUSTENTABILIDADE,4858,Bacharelado,0588P01,"Programas interdisciplinares abrangendo ciências naturais, matemática e estatística"
+INTERDISCIPLINAR EM ESTUDOS AFRICANOS E AFRO-BRASILEIROS,4966,Licenciatura,0188P01,Programas interdisciplinares abrangendo educação
+INTERDISCIPLINAR EM HUMANIDADES,4259,Bacharelado,0388P01,"Programas interdisciplinares abrangendo ciências sociais, comunicação e informação"
+INTERDISCIPLINAR EM HUMANIDADES,5093,Bacharelado,0388P01,"Programas interdisciplinares abrangendo ciências sociais, comunicação e informação"
+"INTERDISCIPLINAR EM HUMANIDADES, ARTES E TECNOLOGIA",5302,Bacharelado,0288P01,Programas interdisciplinares abrangendo artes e humanidades
+INTERDISCIPLINAR EM LINGUAGENS E SUAS TECNOLOGIAS,5544,Licenciatura,0188P01,Programas interdisciplinares abrangendo educação
+INTERDISCIPLINAR EM MATEMÁTICA E COMPUTAÇÃO E SUAS TECNOLOGIAS,4909,Licenciatura,0188P01,Programas interdisciplinares abrangendo educação
+INTERDISCIPLINAR EM NEGÓCIOS,5277,Bacharelado,0413G05,Gestão de negócios
+INTERDISCIPLINAR EM SAÚDE,4864,Bacharelado,0988P01,Programas interdisciplinares abrangendo saúde e bem-estar
+INTERDISCIPLINAR EM SAÚDE,5027,Bacharelado,0988P01,Programas interdisciplinares abrangendo saúde e bem-estar
+INTERDISCIPLINAR EM SAÚDE E BEM- ESTAR,5555,Bacharelado,0988P01,Programas interdisciplinares abrangendo saúde e bem-estar
+INTERDISCIPLINAR EM TECNOLOGIA DA INFORMAÇÃO - BI/LI,5109,Bacharelado,0688P01,Programas interdisciplinares abrangendo computação e Tecnologias da Informação e Comunicação (TIC)
+INTERIORES E DECORAÇÕES,3568,Tecnologico,0212D03,Design de interiores
+INTERNET DAS COISAS,5204,Tecnologico,0613I02,Internet das coisas
+INTERNET DAS COISAS E COMPUTAÇÃO EM NUVEM,5467,Tecnologico,0613I02,Internet das coisas
+INTERNET E REDES DE COMPUTADORES,2411,Tecnologico,0612R01,Redes de computadores
+INVESTIGAÇÃO E PERÍCIA,5734,Tecnologico,1032I01,Investigação e perícia
+INVESTIGAÇÃO E PERÍCIA CRIMINAL,5430,Tecnologico,1032I01,Investigação e perícia
+INVESTIGAÇÃO FORENSE E PERÍCIA CRIMINAL,3575,Tecnologico,1032I01,Investigação e perícia
+INVESTIGAÇÃO FORENSE E PERÍCIA JUDICIAL,5732,Tecnologico,1032I01,Investigação e perícia
+INVESTIGAÇÃO PROFISSIONAL,5154,Tecnologico,1032I01,Investigação e perícia
+INVESTIMENTOS,5612,Tecnologico,0412G01,Gestão financeira
+IRRIGAÇÃO E DRENAGEM,142,Tecnologico,0811I01,Irrigação e drenagem
+JOGOS DIGITAIS,215,Tecnologico,0681J01,Jogos digitais
+JOGOS DIGITAIS,215,Bacharelado,0681J01,Jogos digitais
+JORNALISMO,1689,Bacharelado,0321J01,Jornalismo
+JORNALISMO,2446,Bacharelado,0321J01,Jornalismo
+JORNALISMO DIGITAL,5347,Bacharelado,0321J01,Jornalismo
+JORNALISMO EM MULTIMEIOS,4194,Bacharelado,0321J01,Jornalismo
+LATICÍNIOS,191,Tecnologico,0721L01,Laticínios
+LAZER E TURISMO,3406,Bacharelado,1015T01,Turismo
+LETRAS,35,Licenciatura,0115L13,Letras português formação de professor
+LETRAS,35,Bacharelado,0231L12,Letras português
+LETRAS,35,Licenciatura,0115L13,Letras português formação de professor
+LETRAS - INGLÊS E LITERATURAS DA LÍNGUA INGLESA,5382,Licenciatura,0115L04,Letras inglês formação de professor
+LETRAS - ALEMÃO,2221,Licenciatura,0115L01,Letras alemão formação de professor
+LETRAS - ALEMÃO,2221,Bacharelado,0231L01,Letras alemão
+LETRAS - ÁRABE,2232,Bacharelado,0231L11,Letras outras línguas estrangeiras modernas
+LETRAS - ARMÊNIO,3964,Bacharelado,0231L11,Letras outras línguas estrangeiras modernas
+LETRAS - CHINÊS,2226,Bacharelado,0231L11,Letras outras línguas estrangeiras modernas
+LETRAS - COREANO,4896,Bacharelado,0231L11,Letras outras línguas estrangeiras modernas
+LETRAS - ESPANHOL,2223,Licenciatura,0115L02,Letras espanhol formação de professor
+LETRAS - ESPANHOL,2223,Bacharelado,0231L03,Letras espanhol
+LETRAS - ESPANHOL E LITERATURA HISPâNICA,4144,Licenciatura,0115L02,Letras espanhol formação de professor
+LETRAS - ESPANHOL E LITERATURAS DE LÍNGUA ESPANHOLA,5180,Licenciatura,0115L02,Letras espanhol formação de professor
+LETRAS - ESPANHOL E PORTUGUÊS COMO LÍNGUAS ESTRANGEIRAS,4935,Licenciatura,0115L12,Letras português espanhol formação de professor
+LETRAS - ESTUDOS LITERÁRIOS,4590,Bacharelado,0231L12,Letras português
+LETRAS - FRANCÊS,2225,Licenciatura,0115L03,Letras francês formação de professor
+LETRAS - FRANCÊS,2225,Bacharelado,0231L04,Letras francês
+LETRAS - FRANCÊS E LITERATURAS DE LÍNGUA FRANCESA,5474,Licenciatura,0115L03,Letras francês formação de professor
+LETRAS - GREGO,2234,Bacharelado,0231L09,Letras línguas estrangeiras clássicas
+LETRAS - GREGO,2234,Licenciatura,0115L08,Letras línguas estrangeiras clássicas formação de professor
+LETRAS - HEBRAICO,2235,Bacharelado,0231L09,Letras línguas estrangeiras clássicas
+LETRAS - INGLÊS,2220,Licenciatura,0115L04,Letras inglês formação de professor
+LETRAS - INGLÊS,2220,Bacharelado,0231L05,Letras inglês
+LETRAS - ITALIANO,2228,Licenciatura,0115L05,Letras italiano formação de professor
+LETRAS - ITALIANO,2228,Bacharelado,0231L06,Letras italiano
+LETRAS - JAPONÊS,2231,Bacharelado,0231L07,Letras japonês
+LETRAS - JAPONÊS,2231,Licenciatura,0115L06,Letras japonês formação de professor
+LETRAS - LATIM,2230,Licenciatura,0115L08,Letras línguas estrangeiras clássicas formação de professor
+LETRAS - LATIM,2230,Bacharelado,0231L09,Letras línguas estrangeiras clássicas
+LETRAS - LETRAS CLáSSICAS (GREGO E LATIM),4556,Licenciatura,0115L08,Letras línguas estrangeiras clássicas formação de professor
+LETRAS - LIBRAS,3965,Licenciatura,0115L07,Letras língua brasileira de sinais formação de professor
+LETRAS - LIBRAS,3965,Bacharelado,0231L08,Letras língua brasileira de sinais
+LETRAS - LIBRAS,4757,Licenciatura,0115L07,Letras língua brasileira de sinais formação de professor
+LETRAS - LIBRAS,4758,Licenciatura,0115L07,Letras língua brasileira de sinais formação de professor
+LETRAS - LIBRAS - LÍNGUA PORTUGUESA,5345,Licenciatura,0115L18,Letras português língua brasileira de sinais formação de professor
+LETRAS - LIBRAS - PORTUGUÊS,4945,Licenciatura,0115L18,Letras português língua brasileira de sinais formação de professor
+LETRAS - LIBRAS/LÍNGUA ESTRANGEIRA,4735,Licenciatura,0115L07,Letras língua brasileira de sinais formação de professor
+LETRAS - LÍNGUA DE SINAIS BRASILEIRA/PORTUGUÊS COMO SEGUNDA LÍNGUA,5023,Licenciatura,0115L18,Letras português língua brasileira de sinais formação de professor
+LETRAS - LÍNGUA E LITERATURA ESPANHOLA,4890,Licenciatura,0115L02,Letras espanhol formação de professor
+LETRAS - LÍNGUA E LITERATURA FRANCESA,4892,Licenciatura,0115L03,Letras francês formação de professor
+LETRAS - LÍNGUA E LITERATURA INGLESA,4891,Licenciatura,0115L04,Letras inglês formação de professor
+LETRAS - LÍNGUA E LITERATURA JAPONESA,4893,Licenciatura,0115L06,Letras japonês formação de professor
+LETRAS - LÍNGUA E LITERATURA PORTUGUESA,4722,Licenciatura,0115L13,Letras português formação de professor
+LETRAS - LÍNGUA E LITERATURA PORTUGUESA E LÍNGUA E LITERATURA ESPANHOLA,5715,Licenciatura,0115L12,Letras português espanhol formação de professor
+LETRAS - LÍNGUA E LITERATURA PORTUGUESA E LÍNGUA E LITERATURA INGLESA,5700,Licenciatura,0115L15,Letras português inglês formação de professor
+LETRAS - LíNGUA E LITERATURAS DE LíNGUA INGLESA,4239,Licenciatura,0115L04,Letras inglês formação de professor
+LETRAS - LINGUA ESPANHOLA,4552,Licenciatura,0115L02,Letras espanhol formação de professor
+LETRAS - LíNGUA ESPANHOLA E LITERATURA,4368,Licenciatura,0115L02,Letras espanhol formação de professor
+LETRAS - LÍNGUA ESPANHOLA E LITERATURA ESPANHOLA E HISPANO- AMERICANA,5594,Licenciatura,0115L02,Letras espanhol formação de professor
+LETRAS - LÍNGUA ESTRANGEIRA,4016,Licenciatura,0115L10,Letras outras línguas estrangeiras modernas formação de professor
+LETRAS - LÍNGUA ESTRANGEIRA,4016,Bacharelado,0231L11,Letras outras línguas estrangeiras modernas
+LETRAS - LíNGUA FRANCESA E LITERATURA,4367,Licenciatura,0115L03,Letras francês formação de professor
+LETRAS - LÍNGUA FRANCESA E RESPECTIVA LITERATURA,5595,Bacharelado,0231L04,Letras francês
+LETRAS - LÍNGUA FRANCESA E RESPECTIVA LITERATURA,5595,Licenciatura,0115L03,Letras francês formação de professor
+LETRAS - LíNGUA INGLESA,4789,Licenciatura,0115L04,Letras inglês formação de professor
+LETRAS - LÍNGUA INGLESA E RESPECTIVA LITERATURA,5596,Bacharelado,0231L05,Letras inglês
+LETRAS - LÍNGUA INGLESA E RESPECTIVA LITERATURA,5596,Licenciatura,0115L04,Letras inglês formação de professor
+LETRAS - LíNGUA INGLESA E RESPECTIVAS LITERATURAS,4295,Licenciatura,0115L04,Letras inglês formação de professor
+LETRAS - LÍNGUA INGLESA E SUAS LITERATURAS,5217,Licenciatura,0115L04,Letras inglês formação de professor
+LETRAS - LÍNGUA PORTUGUESA,94,Licenciatura,0115L13,Letras português formação de professor
+LETRAS - LÍNGUA PORTUGUESA,94,Bacharelado,0231L12,Letras português
+LETRAS - LÍNGUA PORTUGUESA COM DOMÍNIO DE LIBRAS,4830,Licenciatura,0115L18,Letras português língua brasileira de sinais formação de professor
+LETRAS - LÍNGUA PORTUGUESA E LIBRAS,3967,Licenciatura,0115L18,Letras português língua brasileira de sinais formação de professor
+LETRAS - LÍNGUA PORTUGUESA E LÍNGUA FRANCESA,5393,Licenciatura,0115L14,Letras português francês formação de professor
+LETRAS - LÍNGUA PORTUGUESA E LÍNGUA INGLESA,5652,Licenciatura,0115L15,Letras português inglês formação de professor
+LETRAS - LÍNGUA PORTUGUESA E LITERATURAS DE LíNGUA PORTUGUESA,4240,Licenciatura,0115L13,Letras português formação de professor
+LETRAS - LÍNGUA PORTUGUESA E RESPECTIVA LITERATURA,5593,Licenciatura,0115L13,Letras português formação de professor
+LETRAS - LÍNGUA PORTUGUESA E RESPECTIVA LITERATURA,5593,Bacharelado,0231L12,Letras português
+LETRAS - LÍNGUA PORTUGUESA E RESPECTIVAS LITERATURAS,5548,Licenciatura,0115L13,Letras português formação de professor
+"LETRAS - LÍNGUA PORTUGUESA, LÍNGUA ESPANHOLA E RESPECTIVAS LITERATURAS",4871,Licenciatura,0115L12,Letras português espanhol formação de professor
+"LETRAS - LÍNGUA PORTUGUESA, LÍNGUA ESTRANGEIRA (INGLESA OU ESPANHOLA) E LITERATURA BRASILEIRA",4117,Licenciatura,0115L15,Letras português inglês formação de professor
+"LETRAS - LÍNGUA PORTUGUESA, LÍNGUA INGLESA E RESPECTIVAS LITERATURAS",4870,Licenciatura,0115L15,Letras português inglês formação de professor
+"LETRAS - LÍNGUA PORTUGUESA, LÍNGUA INGLESA E SUAS RESPECTIVAS LITERATURAS",5776,Licenciatura,0115L15,Letras português inglês formação de professor
+"LETRAS - LÍNGUAS ADICIONAIS INGLÊS, ESPANHOL E RESPECTIVAS LITERATURAS",4732,Licenciatura,0115L10,Letras outras línguas estrangeiras modernas formação de professor
+LETRAS - LITERATURA,5337,Licenciatura,0115L13,Letras português formação de professor
+LETRAS - POLONÊS,3966,Bacharelado,0231L11,Letras outras línguas estrangeiras modernas
+LETRAS - PORTUGUÊS,2222,Licenciatura,0115L13,Letras português formação de professor
+LETRAS - PORTUGUÊS,2222,Bacharelado,0231L12,Letras português
+LETRAS - PORTUGUÊS,2222,Licenciatura,0115L13,Letras português formação de professor
+LETRAS - PORTUGUÊS DO BRASIL COMO SEGUNDA LÍNGUA,4853,Licenciatura,0115L13,Letras português formação de professor
+LETRAS - PORTUGUÊS E ALEMÃO,3804,Licenciatura,0115L11,Letras português alemão formação de professor
+LETRAS - PORTUGUÊS E ALEMÃO,3804,Bacharelado,0231L13,Letras português alemão
+LETRAS - PORTUGUÊS E ÁRABE,4172,Licenciatura,0115L20,Letras português outras línguas estrangeiras modernas formação de professor
+LETRAS - PORTUGUÊS E ÁRABE,4172,Bacharelado,0231L21,Letras português outras línguas estrangeiras modernas
+LETRAS - PORTUGUÊS E ESPANHOL,3887,Licenciatura,0115L12,Letras português espanhol formação de professor
+LETRAS - PORTUGUÊS E ESPANHOL,3887,Bacharelado,0231L14,Letras português espanhol
+LETRAS - PORTUGUÊS E FRANCÊS,3888,Licenciatura,0115L14,Letras português francês formação de professor
+LETRAS - PORTUGUÊS E FRANCÊS,3888,Bacharelado,0231L15,Letras português francês
+LETRAS - PORTUGUÊS E GREGO,3802,Licenciatura,0115L19,Letras português línguas estrangeiras clássicas formação de professor
+LETRAS - PORTUGUÊS E GREGO,3802,Bacharelado,0231L20,Letras português línguas estrangeiras clássicas
+LETRAS - PORTUGUÊS E HEBRAICO,4177,Licenciatura,0115L19,Letras português línguas estrangeiras clássicas formação de professor
+LETRAS - PORTUGUÊS E HEBRAICO,4177,Bacharelado,0231L20,Letras português línguas estrangeiras clássicas
+LETRAS - PORTUGUÊS E INGLÊS,3911,Licenciatura,0115L15,Letras português inglês formação de professor
+LETRAS - PORTUGUÊS E INGLÊS,3911,Bacharelado,0231L16,Letras português inglês
+LETRAS - PORTUGUÊS E INGLÊS,3911,Licenciatura,0115L15,Letras português inglês formação de professor
+LETRAS - PORTUGUÊS E INGLÊS E RESPECTIVAS LITERATURAS,4338,Licenciatura,0115L15,Letras português inglês formação de professor
+LETRAS - PORTUGUÊS E ITALIANO,3811,Licenciatura,0115L16,Letras português italiano formação de professor
+LETRAS - PORTUGUÊS E ITALIANO,3811,Bacharelado,0231L17,Letras português italiano
+LETRAS - PORTUGUÊS E JAPONÊS,4180,Licenciatura,0115L17,Letras português japonês formação de professor
+LETRAS - PORTUGUÊS E JAPONÊS,4180,Bacharelado,0231L18,Letras português japonês
+LETRAS - PORTUGUÊS E LATIM,3803,Licenciatura,0115L19,Letras português línguas estrangeiras clássicas formação de professor
+LETRAS - PORTUGUÊS E LATIM,3803,Bacharelado,0231L20,Letras português línguas estrangeiras clássicas
+LETRAS - PORTUGUÊS E LITERATURA,4157,Licenciatura,0115L13,Letras português formação de professor
+LETRAS - PORTUGUÊS E LITERATURAS,3736,Licenciatura,0115L13,Letras português formação de professor
+LETRAS - PORTUGUÊS E LITERATURAS DA LÍNGUA PORTUGUESA,4152,Licenciatura,0115L13,Letras português formação de professor
+LETRAS - PORTUGUÊS E LITERATURAS DE LÍNGUA PORTUGUESA,4156,Licenciatura,0115L13,Letras português formação de professor
+LETRAS - PORTUGUÊS E LITERATURAS DE LÍNGUA PORTUGUESA,4156,Bacharelado,0231L12,Letras português
+LETRAS - PORTUGUÊS E POLONÊS,5614,Licenciatura,0115L20,Letras português outras línguas estrangeiras modernas formação de professor
+LETRAS - PORTUGUÊS E RUSSO,4182,Licenciatura,0115L20,Letras português outras línguas estrangeiras modernas formação de professor
+LETRAS - PORTUGUÊS E RUSSO,4182,Bacharelado,0231L21,Letras português outras línguas estrangeiras modernas
+LETRAS - PORTUGUÊS-INGLÊS,5621,Licenciatura,0115L15,Letras português inglês formação de professor
+LETRAS - REDAÇÃO E REVISÃO DE TEXTOS,3915,Bacharelado,0231L12,Letras português
+LETRAS - RUSSO,2233,Bacharelado,0231L11,Letras outras línguas estrangeiras modernas
+LETRAS - TRADUÇÃO,3602,Bacharelado,0231L22,Letras tradutor e intérprete
+LETRAS - TRADUÇÃO ESPANHOL,4254,Bacharelado,0231L22,Letras tradutor e intérprete
+LETRAS - TRADUÇÃO ESPANHOL - PORTUGUÊS,3912,Bacharelado,0231L22,Letras tradutor e intérprete
+LETRAS - TRADUÇÃO FRANCÊS,4854,Bacharelado,0231L22,Letras tradutor e intérprete
+LETRAS - TRADUÇÃO INGLÊS,4855,Bacharelado,0231L22,Letras tradutor e intérprete
+LETRAS - TRADUÇÃO INGLÊS - PORTUGUÊS,3914,Bacharelado,0231L22,Letras tradutor e intérprete
+LETRAS - TRADUÇÃO INGLÊS E PORTUGUÊS,3913,Bacharelado,0231L22,Letras tradutor e intérprete
+LETRAS - TRADUÇÃO PORTUGUÊS E INGLÊS,4888,Bacharelado,0231L22,Letras tradutor e intérprete
+LETRAS - TRADUTOR,4323,Bacharelado,0231L22,Letras tradutor e intérprete
+LETRAS - TRADUTOR E INTÉRPRETE,3947,Bacharelado,0231L22,Letras tradutor e intérprete
+LETRAS COM PORTUGUÊS E ESPANHOL,3925,Licenciatura,0115L12,Letras português espanhol formação de professor
+LETRAS LIBRAS - TRADUTOR/INTÉRPRETE EM LIBRAS,5215,Bacharelado,0231L08,Letras língua brasileira de sinais
+LETRAS LIBRAS/LITERATURA SURDA,5671,Licenciatura,0115L07,Letras língua brasileira de sinais formação de professor
+LETRAS MODERNAS - PORTUGUÊS/INGLÊS E RESPECTIVAS LITERATURAS,5010,Licenciatura,0115L15,Letras português inglês formação de professor
+LETRAS PORTUGUÊS E ESPANHOL E RESPECTIVAS LITERATURAS,3733,Licenciatura,0115L12,Letras português espanhol formação de professor
+LETRAS PORTUGUÊS E FRANCÊS,3735,Licenciatura,0115L14,Letras português francês formação de professor
+LETRAS PORTUGUÊS E INGLÊS,3734,Licenciatura,0115L15,Letras português inglês formação de professor
+LETRAS PORTUGUÊS E INGLÊS,3734,Bacharelado,0231L16,Letras português inglês
+LETRAS PORTUGUÊS E SUAS LITERATURAS,5616,Licenciatura,0115L13,Letras português formação de professor
+"LETRAS PORTUGUÊS, INGLÊS E SUAS LITERATURAS",5723,Licenciatura,0115L15,Letras português inglês formação de professor
+LETRAS VERNÁCULAS,4099,Licenciatura,0115L13,Letras português formação de professor
+LETRAS VERNÁCULAS,4099,Bacharelado,0231L12,Letras português
+LETRAS VERNáCULAS - LíNGUA ESTRANGEIRA,4321,Licenciatura,0115L20,Letras português outras línguas estrangeiras modernas formação de professor
+LETRAS VERNÁCULAS - PORTUGUÊS E RESPECTIVAS LITERATURAS,4098,Licenciatura,0115L13,Letras português formação de professor
+LETRAS VERNÁCULAS -PORTUGUÊS - LÍNGUA ESTRANGEIRA,4322,Licenciatura,0115L20,Letras português outras línguas estrangeiras modernas formação de professor
+LETRAS: ESPANHOL,5078,Licenciatura,0115L02,Letras espanhol formação de professor
+LETRAS: ESTUDOS LITERÁRIOS,5079,Bacharelado,0231L12,Letras português
+LETRAS: FRANCÊS,5080,Licenciatura,0115L03,Letras francês formação de professor
+LETRAS: INGLÊS,5081,Licenciatura,0115L04,Letras inglês formação de professor
+LETRAS: LIBRAS,5150,Licenciatura,0115L07,Letras língua brasileira de sinais formação de professor
+LETRAS: LINGUÍSTICA,3805,Bacharelado,0231L10,Letras linguística
+LETRAS: PORTUGUÊS,5082,Licenciatura,0115L13,Letras português formação de professor
+LETRAS: TRADUÇÃO E INTERPRETAÇÃO EM LIBRAS/PORTUGUÊS,4932,Bacharelado,0231L19,Letras português língua brasileira de sinais
+LICENCIATURA EM EDUCAÇÃO ESPECIAL,5764,Licenciatura,0113E02,Educação especial formação de professor
+LICENCIATURA INDÍGENA POLÍTICAS EDUCACIONAIS E DESENVOLVIMENTO SUSTENTÁVEL,4690,Licenciatura,0114E04,Educação indígena em áreas de conhecimento da educação básica formação de professor
+LICENCIATURA INTEGRADA EM BIOLOGIA E QUÍMICA,4654,Licenciatura,0114B01,Biologia formação de professor
+"LICENCIATURA INTEGRADA EM CIêNCIAS, MATEMáTICA E LINGUAGENS",4641,Licenciatura,0188P01,Programas interdisciplinares abrangendo educação
+LICENCIATURA INTEGRADA EM HISTÓRIA E GEOGRAFIA,4657,Licenciatura,0114H01,História formação de professor
+LICENCIATURA INTEGRADA EM MATEMÁTICA E FÍSICA,4655,Licenciatura,0114M01,Matemática formação de professor
+LICENCIATURA INTERCULTURAL - CIÊNCIAS DA NATUREZA,4754,Licenciatura,0114E04,Educação indígena em áreas de conhecimento da educação básica formação de professor
+LICENCIATURA INTERCULTURAL - CIÊNCIAS SOCIAIS,4755,Licenciatura,0114E04,Educação indígena em áreas de conhecimento da educação básica formação de professor
+LICENCIATURA INTERCULTURAL - COMUNICAÇÃO E ARTES,4756,Licenciatura,0114E04,Educação indígena em áreas de conhecimento da educação básica formação de professor
+LICENCIATURA INTERCULTURAL INDÍGENA,3920,Licenciatura,0113E03,Educação indígena formação de professor
+LÍNGUA E LITERATURAS DA LÍNGUA INGLESA,3737,Licenciatura,0115L04,Letras inglês formação de professor
+LÍNGUA PORTUGUESA E RESPECTIVAS LITERATURAS,3731,Licenciatura,0115L13,Letras português formação de professor
+LINGUAGEM,5315,Licenciatura,0115L13,Letras português formação de professor
+LINGUAGEM E COMUNICAÇÃO,4040,Licenciatura,0115L13,Letras português formação de professor
+LINGUAGENS E CóDIGOS - LíNGUA PORTUGUESA,4784,Licenciatura,0115L13,Letras português formação de professor
+LINGUAGENS E CÓDIGOS - MÚSICA,4786,Licenciatura,0114M02,Música formação de professor
+LÍNGUAS ESTRANGEIRAS APLICADAS ÀS NEGOCIAÇÕES INTERNACIONAIS,3244,Bacharelado,0231L11,Letras outras línguas estrangeiras modernas
+LíNGUAS ESTRANGEIRAS APLICADAS àS NEGOCIAçõES INTERNACIONAIS,4579,Bacharelado,0231L11,Letras outras línguas estrangeiras modernas
+Linguística,3930,Bacharelado,0231L10,Letras linguística
+LOGÍSTICA,167,Tecnologico,0413L01,Logística
+LOGÍSTICA,167,Bacharelado,0413L01,Logística
+LOGÍSTICA,5343,Tecnologico,0413L01,Logística
+LOGÍSTICA AEROPORTUÁRIA,4406,Tecnologico,0413L01,Logística
+LOGÍSTICA DE TRANSPORTES,2440,Tecnologico,0413L01,Logística
+LUTERIA,4725,Tecnologico,0214F01,Fabricação de instrumentos musicais não industrial
+MANUFATURA AVANÇADA,5231,Tecnologico,0725E01,Engenharia de manufatura
+MANUTENÇÃO DE AERONAVE DE ASAS ROTATIVAS,5667,Tecnologico,1031C01,Ciências militares
+MANUTENÇÃO DE AERONAVES,192,Tecnologico,0716M01,Manutenção de aeronaves
+MANUTENÇÃO DE ARMAMENTO MILITAR,5661,Tecnologico,1031C01,Ciências militares
+MANUTENÇÃO DE COMUNICAÇÕES MILITARES,5659,Tecnologico,1031C01,Ciências militares
+MANUTENÇÃO DE VIATURA BLINDADA,5662,Tecnologico,1031C01,Ciências militares
+MANUTENÇÃO DE VIATURA MILITAR,5663,Tecnologico,1031C01,Ciências militares
+MANUTENÇÃO INDUSTRIAL,193,Tecnologico,0715M01,Manutenção industrial
+MANUTENÇÃO MECÂNICA,3578,Tecnologico,0715M01,Manutenção industrial
+MANUTENÇÃO METAL-MECÂNICA MILITAR,5660,Tecnologico,1031C01,Ciências militares
+MARKETING,168,Tecnologico,0414M01,Marketing
+MARKETING,168,Bacharelado,0414M01,Marketing
+MARKETING DIGITAL,5028,Tecnologico,0414M01,Marketing
+MARKETING DIGITAL E DATA SCIENCE,5349,Tecnologico,0414M01,Marketing
+MARKETING DIGITAL E DE INFLUÊNCIA,5786,Tecnologico,0414M01,Marketing
+MARKETING E PUBLICIDADE,5389,Bacharelado,0414M01,Marketing
+MARKETING ESTRATÉGICO,2893,Tecnologico,0414M01,Marketing
+MASSOTERAPIA,5219,Tecnologico,0917P01,Práticas integrativas
+MATEMÁTICA,36,Licenciatura,0114M01,Matemática formação de professor
+MATEMÁTICA,36,Bacharelado,0541M01,Matemática
+MATEMÁTICA - PROGRAMA DE FORMAÇÃO INICIAL DE PROFESSORES - PARA ATUAÇÃO NO ENSINO FUNDAMENTAL E MÉDIO,4848,Licenciatura,0114M01,Matemática formação de professor
+MATEMÁTICA APLICADA,3374,Bacharelado,0541M02,Matemática aplicada e computacional
+MATEMÁTICA APLICADA A NEGÓCIOS,4516,Bacharelado,0541M02,Matemática aplicada e computacional
+MATEMÁTICA APLICADA E COMPUTAÇÃO CIENTÍFICA,5073,Bacharelado,0541M02,Matemática aplicada e computacional
+MATEMÁTICA APLICADA E COMPUTACIONAL,3682,Bacharelado,0541M02,Matemática aplicada e computacional
+MATEMÁTICA COMPUTACIONAL,3917,Bacharelado,0541M02,Matemática aplicada e computacional
+MATEMÁTICA INDUSTRIAL,4039,Bacharelado,0541M02,Matemática aplicada e computacional
+MATEMÁTICA PURA E APLICADA,5539,Bacharelado,0541M02,Matemática aplicada e computacional
+MATERIAIS,3327,Tecnologico,0722C02,Ciências dos materiais
+MATERIAL DE CONSTRUÇÃO,178,Tecnologico,0732M01,Material de construção
+MECÂNICA - MODALIDADE PROCESSOS DE PRODUÇÃO,5417,Tecnologico,0715M02,Mecânica de precisão
+MECÂNICA - MODALIDADE PROJETOS,5418,Tecnologico,0715M02,Mecânica de precisão
+MECÂNICA AUTOMOBILÍSTICA,4895,Tecnologico,0716S01,Sistemas automotivos
+MECÂNICA DE PRECISÃO,252,Tecnologico,0715M02,Mecânica de precisão
+MECÂNICA: PROCESSOS DE SOLDAGEM,4411,Tecnologico,0715S01,Soldagem
+MECANIZAÇÃO EM AGRICULTURA DE PRECISÃO,4412,Tecnologico,0811E01,Engenharia agrícola
+MECATRÔNICA AUTOMOTIVA,5379,Tecnologico,0716S01,Sistemas automotivos
+MECATRÔNICA INDUSTRIAL,194,Tecnologico,0714M01,Mecatrônica industrial
+MEDIAÇÃO,5041,Tecnologico,0421M01,Mediação
+"MEDIAÇÃO, CONCILIAÇÃO E ARBITRAGEM",5545,Tecnologico,0421M01,Mediação
+MEDICINA,37,Bacharelado,0912M01,Medicina
+MEDICINA VETERINÁRIA,38,Bacharelado,0841M01,Medicina veterinária
+MEIO AMBIENTE,2320,Tecnologico,0712G01,Gestão ambiental
+MEIO AMBIENTE E RECURSOS HÍDRICOS,3592,Tecnologico,0712G01,Gestão ambiental
+MERCADO FINANCEIRO E DE CAPITAIS,5578,Tecnologico,0412G01,Gestão financeira
+METEOROLOGIA,57,Bacharelado,0532M01,Meteorologia
+MICROELETRÔNICA,5103,Tecnologico,0714E01,Eletrônica industrial
+MÍDIAS DIGITAIS,5222,Bacharelado,0211P05,Produção multimídia
+MÍDIAS DIGITAIS,5222,Tecnologico,0211P05,Produção multimídia
+MÍDIAS SOCIAIS DIGITAIS,4946,Tecnologico,0211P05,Produção multimídia
+MÍDIAS SOCIAIS E DIGITAIS,5084,Tecnologico,0211P05,Produção multimídia
+MINERAÇÃO,3593,Tecnologico,0724M01,Mineração
+MINISTÉRIO PASTORAL,5336,Tecnologico,0221T01,Teologia
+MODA,75,Bacharelado,0212M01,Moda
+MODA,75,Tecnologico,0212M01,Moda
+"MODA, DESIGN E ESTILISMO",2753,Bacharelado,0212M01,Moda
+MUSEOLOGIA,39,Bacharelado,0322M01,Museologia
+MÚSICA,40,Bacharelado,0215M01,Música
+MÚSICA,40,Licenciatura,0114M02,Música formação de professor
+MÚSICA - BANDOLIM,4145,Bacharelado,0215M01,Música
+MÚSICA - CANTO,3969,Bacharelado,0215M01,Música
+MúSICA - CANTO,4211,Bacharelado,0215M01,Música
+MúSICA - CANTO,4211,Licenciatura,0114M02,Música formação de professor
+MÚSICA - CAVAQUINHO,4737,Bacharelado,0215M01,Música
+MúSICA - CIêNCIAS MUSICAIS,4601,Bacharelado,0215M01,Música
+MÚSICA - CLARINETA,3770,Bacharelado,0215M01,Música
+MÚSICA - CLARINETE,3970,Bacharelado,0215M01,Música
+MÚSICA - COMPOSIÇÃO,3971,Bacharelado,0215M01,Música
+MÚSICA - COMPOSIÇÃO E REGÊNCIA,3972,Bacharelado,0215M01,Música
+MÚSICA - CONTRABAIXO,3973,Bacharelado,0215M01,Música
+MÚSICA - CORDAS,3974,Bacharelado,0215M01,Música
+MÚSICA - CORDAS DEDILHADAS,5476,Bacharelado,0215M01,Música
+MÚSICA - CORDAS FRICCIONADAS,5751,Bacharelado,0215M01,Música
+MÚSICA - CRAVO,3975,Bacharelado,0215M01,Música
+MÚSICA - EDUCAÇÃO MUSICAL,4261,Licenciatura,0114M02,Música formação de professor
+MÚSICA - EDUCAÇÃO MUSICAL ESCOLAR,5005,Licenciatura,0114M02,Música formação de professor
+MÚSICA - FAGOTE,3976,Bacharelado,0215M01,Música
+MÚSICA - FLAUTA,3977,Bacharelado,0215M01,Música
+MÚSICA - FLAUTA TRANSVERSAL,4309,Bacharelado,0215M01,Música
+MÚSICA - HARPA,3979,Bacharelado,0215M01,Música
+MúSICA - INSTRUMENTO,4298,Bacharelado,0215M01,Música
+MÚSICA - INSTRUMENTO DE PERCUSSÃO,4336,Bacharelado,0215M01,Música
+MúSICA - INSTRUMENTO MUSICAL,4603,Bacharelado,0215M01,Música
+MúSICA - INSTRUMENTO MUSICAL,4603,Licenciatura,0114M02,Música formação de professor
+MÚSICA - INSTRUMENTOS,5475,Bacharelado,0215M01,Música
+MÚSICA - MÚSICA POPULAR BRASILEIRA,4667,Bacharelado,0215M01,Música
+MÚSICA - MÚSICA POPULAR BRASILEIRA,4667,Licenciatura,0114M02,Música formação de professor
+MÚSICA - MUSICOTERAPIA,4391,Bacharelado,0215M01,Música
+MÚSICA - OBOÉ,3980,Bacharelado,0215M01,Música
+MÚSICA - ÓRGÃO,3981,Bacharelado,0215M01,Música
+MÚSICA - PERCUSSÃO,3982,Bacharelado,0215M01,Música
+MÚSICA - PIANO,3983,Bacharelado,0215M01,Música
+MÚSICA - PRODUÇÃO MUSICAL,5356,Bacharelado,0215M01,Música
+MÚSICA - REGÊNCIA,3984,Bacharelado,0215M01,Música
+MÚSICA - REGÊNCIA CORAL,4036,Bacharelado,0215M01,Música
+MÚSICA - REGÊNCIA DE BANDA,4146,Bacharelado,0215M01,Música
+MÚSICA - REGÊNCIA ORQUESTRAL,4034,Bacharelado,0215M01,Música
+MÚSICA - SAXOFONE,3985,Bacharelado,0215M01,Música
+MÚSICA - SOPROS,3986,Bacharelado,0215M01,Música
+MÚSICA - TECLADO,3987,Bacharelado,0215M01,Música
+MÚSICA - TROMBONE,3988,Bacharelado,0215M01,Música
+MÚSICA - TROMPA,3989,Bacharelado,0215M01,Música
+MÚSICA - TROMPETE,3990,Bacharelado,0215M01,Música
+MÚSICA - TUBA,3991,Bacharelado,0215M01,Música
+MÚSICA - VIOLA,3992,Bacharelado,0215M01,Música
+MÚSICA - VIOLA CAIPIRA,5402,Bacharelado,0215M01,Música
+MÚSICA - VIOLÃO,4313,Bacharelado,0215M01,Música
+MÚSICA - VIOLINO,4314,Bacharelado,0215M01,Música
+MúSICA - VIOLINO E VIOLA,4712,Bacharelado,0215M01,Música
+MÚSICA - VIOLONCELO,4315,Bacharelado,0215M01,Música
+MÚSICA E TECNOLOGIA,5004,Bacharelado,0215M01,Música
+MÚSICA MILITAR,5511,Tecnologico,1031C01,Ciências militares
+MÚSICA POPULAR,2771,Bacharelado,0215M01,Música
+MÚSICA POPULAR - CANTO POPULAR,5702,Bacharelado,0215M01,Música
+MÚSICA POPULAR - INSTRUMENTO MUSICAL,5701,Bacharelado,0215M01,Música
+MÚSICA POPULAR - PRODUÇÃO MUSICAL,5703,Bacharelado,0215M01,Música
+MúSICA POPULAR - SAXOFONE,4377,Bacharelado,0215M01,Música
+MUSICOTERAPIA,3909,Bacharelado,0917M01,Musicoterapia
+NANOTECNOLOGIA,4185,Bacharelado,0711E04,Engenharia de nanotecnologia
+NATUROLOGIA,3937,Bacharelado,0917P01,Práticas integrativas
+NATUROLOGIA APLICADA,3938,Bacharelado,0917P01,Práticas integrativas
+NEGÓCIOS,2529,Bacharelado,0413A01,Administração
+NEGÓCIOS,2529,Tecnologico,0413A01,Administração
+NEGÓCIOS DA MODA,4987,Bacharelado,0413G05,Gestão de negócios
+NEGÓCIOS DIGITAIS,5358,Tecnologico,0413G05,Gestão de negócios
+NEGÓCIOS DIGITAIS,5358,Bacharelado,0413G05,Gestão de negócios
+NEGÓCIOS IMOBILIÁRIOS,169,Tecnologico,0416N01,Negócios imobiliários
+NEGÓCIOS INTERNACIONAIS,2526,Bacharelado,0413G06,Gestão de negócios internacionais
+NEUROCIêNCIA,4566,Bacharelado,0588P01,"Programas interdisciplinares abrangendo ciências naturais, matemática e estatística"
+NEUROCIÊNCIAS,1211,Bacharelado,0388P01,"Programas interdisciplinares abrangendo ciências sociais, comunicação e informação"
+NUTRIÇÃO,41,Bacharelado,0915N01,Nutrição
+NUTRIÇÃO E METABOLISMO,4523,Bacharelado,0915N01,Nutrição
+OBSTETRÍCIA,4081,Bacharelado,0913E01,Enfermagem
+OCEANOGRAFIA,58,Bacharelado,0532O01,Oceanografia
+OCEANOLOGIA,4029,Bacharelado,0532O01,Oceanografia
+ODONTOLOGIA,42,Bacharelado,0911O01,Odontologia
+OFTÁLMICA,233,Tecnologico,0914O01,Oftálmica
+ONTOPSICOLOGIA,4587,Bacharelado,0388P01,"Programas interdisciplinares abrangendo ciências sociais, comunicação e informação"
+ÓPTICA E OPTOMETRIA,4051,Tecnologico,0914O02,Optometria
+ÓPTICA E OPTOMETRIA,4051,Bacharelado,0914O02,Optometria
+ORGANIZAÇÃO DE SERVIÇOS JUDICIÁRIOS,3045,Tecnologico,0421S01,Serviços jurídicos e cartoriais
+"ÓRTESES, PRÓTESES E REABILITAÇÃO",5805,Tecnologico,0914P01,Prótese e órtese
+PAISAGISMO,4938,Tecnologico,0731A02,Arquitetura e urbanismo
+PAISAGISMO,4938,Bacharelado,0731A02,Arquitetura e urbanismo
+PAPEL E CELULOSE,195,Tecnologico,0722P01,Papel e celulose
+PEDAGOGIA,43,Licenciatura,0113P01,Pedagogia
+PEDAGOGIA,43,Bacharelado,0113P01,Pedagogia
+PEDAGOGIA - ANOS INICIAIS DO ENSINO FUNDAMENTAL,5697,Licenciatura,0113P01,Pedagogia
+PEDAGOGIA - DOCENCIA DA EDUCAçãO INFANTIL/ADMINISTRAçãO EDUCACIONAL,4390,Licenciatura,0113P01,Pedagogia
+PEDAGOGIA - EDUCAçãO DO CAMPO,4564,Licenciatura,0113E01,Educação do campo formação de professor
+PEDAGOGIA - EDUCAÇÃO ESCOLAR QUILOMBOLA,5938,Licenciatura,0113E05,Educação quilombola formação de professor
+PEDAGOGIA - EDUCAÇÃO INFANTIL E ANOS INICIAIS DO ENSINO FUNDAMENTAL,4724,Licenciatura,0113P01,Pedagogia
+PEDAGOGIA - MOVIMENTOS SOCIAIS DO CAMPO,4554,Licenciatura,0113E01,Educação do campo formação de professor
+PEDAGOGIA BILÍNGUE,4954,Licenciatura,0113E04,Educação bilíngue de surdos formação de professor
+PEDAGOGIA BILINGUE - LIBRAS/PORTUGUÊS,5068,Licenciatura,0113E04,Educação bilíngue de surdos formação de professor
+PEDAGOGIA BILÍNGUE: LIBRAS/LÍNGUA PORTUGUESA,5896,Licenciatura,0113E04,Educação bilíngue de surdos formação de professor
+PEDAGOGIA DA TERRA,3000,Licenciatura,0113E01,Educação do campo formação de professor
+PEDAGOGIA E EDUCAÇÃO PROFISSIONAL E TECNOLÓGICA,5670,Licenciatura,0113P01,Pedagogia
+PEDAGOGIA EM EDUCAÇÃO PROFISSIONAL E TECNOLÓGICA,5342,Licenciatura,0113P01,Pedagogia
+PEDAGOGIA INTERCULTURAL,5718,Licenciatura,0113E03,Educação indígena formação de professor
+PEDAGOGIA INTERCULTURAL INDíGENA,4644,Licenciatura,0113E03,Educação indígena formação de professor
+PEDAGOGIA QUILOMBOLA,5893,Licenciatura,0113E05,Educação quilombola formação de professor
+PETRÓLEO E GÁS,196,Tecnologico,0724P01,Petróleo e gás
+PILOTAGEM PROFISSIONAL DE AERONAVES,180,Tecnologico,1041C01,Ciências aeronáuticas
+PINTURA,2390,Bacharelado,0213A02,Artes plásticas
+PLANEJAMENTO TERRITORIAL,4808,Bacharelado,0388P01,"Programas interdisciplinares abrangendo ciências sociais, comunicação e informação"
+PODOLOGIA,3617,Bacharelado,0915P01,Podologia
+PODOLOGIA,3617,Tecnologico,0915P01,Podologia
+POLÍMEROS,197,Tecnologico,0722P02,Polímeros
+POLÍTICA E GESTÃO CULTURAL,5111,Tecnologico,0211P03,Produção cultural
+POLÍTICAS E ESTRATÉGIAS PÚBLICAS,5338,Tecnologico,0413G12,Gestão pública
+POLÍTICAS PÚBLICAS,4258,Bacharelado,0312C01,Ciência política
+PRÁTICAS INTEGRATIVAS E COMPLEMENTARES,5324,Tecnologico,0917P01,Práticas integrativas
+PROCESSAMENTO DE DADOS,2244,Tecnologico,0613S01,Sistemas de informação
+PROCESSOS AMBIENTAIS,234,Tecnologico,0712G01,Gestão ambiental
+PROCESSOS CERVEJEIROS,5502,Tecnologico,0721P04,Produção de cerveja
+PROCESSOS ESCOLARES,4244,Tecnologico,0111P01,Processos escolares
+PROCESSOS GERENCIAIS,170,Tecnologico,0413G05,Gestão de negócios
+PROCESSOS INDUSTRIAIS,3621,Tecnologico,0413G01,Gestão da produção
+PROCESSOS METALÚRGICOS,200,Tecnologico,0715P01,Processos metalúrgicos
+PROCESSOS QUÍMICOS,199,Tecnologico,0531Q02,Química industrial e tecnológica
+PRODUÇÃO AGRÍCOLA,3626,Tecnologico,0811M01,Manejo da produção agrícola
+PRODUÇÃO AUDIOVISUAL,154,Tecnologico,0211P01,Produção audiovisual
+PRODUÇÃO CÊNICA,155,Tecnologico,0211P02,Produção cênica
+PRODUÇÃO CERVEJEIRA,5271,Tecnologico,0721P04,Produção de cerveja
+PRODUÇÃO CULTURAL,237,Tecnologico,0211P03,Produção cultural
+PRODUÇÃO CULTURAL,2229,Bacharelado,0211P03,Produção cultural
+PRODUÇÃO DE CACAU E CHOCOLATE,5000,Tecnologico,0811A02,Agroindústria
+PRODUÇÃO DE CACHAÇA,201,Tecnologico,0721P02,Produção de cachaça
+PRODUÇÃO DE CERVEJA,5275,Tecnologico,0721P04,Produção de cerveja
+PRODUÇÃO DE CONTEÚDO DIGITAL,5562,Tecnologico,0414M01,Marketing
+PRODUÇÃO DE CONTEÚDOS DIGITAIS,5454,Tecnologico,0211P05,Produção multimídia
+PRODUÇÃO DE FÁRMACOS,4059,Tecnologico,0916F01,Farmácia
+PRODUÇÃO DE GRÃOS,144,Tecnologico,0811M01,Manejo da produção agrícola
+PRODUÇÃO DE PETRÓLEO E GÁS,3339,Tecnologico,0724P01,Petróleo e gás
+PRODUÇÃO DE PLÁSTICOS,3629,Tecnologico,0722P02,Polímeros
+PRODUÇÃO DE VESTUÁRIO,202,Tecnologico,0723P01,Produção de vestuário
+PRODUÇÃO E POLÍTICA CULTURAL,4605,Bacharelado,0211P03,Produção cultural
+PRODUÇÃO EM MÍDIA AUDIOVISUAL,2464,Bacharelado,0211C01,Cinema e audiovisual
+PRODUÇÃO FONOGRÁFICA,156,Tecnologico,0211P04,Produção fonográfica
+PRODUÇÃO FONOGRÁFICA - PRODUÇÃO MUSICAL,5743,Tecnologico,0211P04,Produção fonográfica
+PRODUÇÃO GRÁFICA,203,Tecnologico,0725P01,Produção gráfica
+PRODUÇÃO INDUSTRIAL,2520,Tecnologico,0413G01,Gestão da produção
+PRODUÇÃO JOALHEIRA,204,Tecnologico,0722P03,Produção joalheira
+PRODUÇÃO LEITEIRA,4672,Tecnologico,0811Z01,Zootecnia
+PRODUÇÃO MOVELEIRA,205,Tecnologico,0722P04,Produção moveleira
+PRODUÇÃO MULTIMÍDIA,157,Tecnologico,0211P05,Produção multimídia
+PRODUÇÃO MULTIMÍDIA EM REALIDADE AUMENTADA,5434,Tecnologico,0211P05,Produção multimídia
+PRODUÇÃO MUSICAL,5112,Tecnologico,0211P04,Produção fonográfica
+PRODUÇÃO PESQUEIRA,143,Tecnologico,0831P01,Produção pesqueira
+PRODUÇÃO PUBLICITÁRIA,158,Tecnologico,0414P01,Publicidade e propaganda
+PRODUÇÃO SUCROALCOOLEIRA,206,Tecnologico,0721P03,Produção sucroalcooleira
+PRODUÇÃO TÊXTIL,207,Tecnologico,0723P02,Produção têxtil
+PROGRAMA ESPECIAL DE FORMAÇÃO DOCENTE EM ARTES,4994,Licenciatura,0114A01,Artes formação de professor
+PROGRAMA ESPECIAL DE FORMAÇÃO DOCENTE EM MATEMÁTICA,4947,Licenciatura,0114M01,Matemática formação de professor
+PROGRAMA ESPECIAL DE FORMAÇÃO DOCENTE EM SOCIOLOGIA,4887,Licenciatura,0114C03,Ciências sociais formação de professor
+PROGRAMA ESPECIAL DE FORMAÇÃO PEDAGÓGICA DE DOCENTES PARA A EDUCAÇÃO PROFISSIONAL,5469,Licenciatura,0114E06,Ensino profissionalizante em área específica formação de professor
+PROJETO DE ESTRUTURAS AERONÁUTICAS,4884,Tecnologico,0716E02,Engenharia aeronáutica
+PROJETOS MECÂNICOS,4413,Tecnologico,0715M02,Mecânica de precisão
+PROPAGANDA E MARKETING,2313,Bacharelado,0414P01,Publicidade e propaganda
+PSICOLOGIA,44,Bacharelado,0313P01,Psicologia
+PSICOLOGIA,44,Licenciatura,0114P01,Psicologia formação de professor
+PSICOLOGIA - PSICÓLOGO,5598,Bacharelado,0313P01,Psicologia
+PSICOMOTRICIDADE,3928,Bacharelado,0313P01,Psicologia
+PSICOMOTRICIDADE E LUDICIDADE NA EDUCAÇÃO INFANTIL,5458,Tecnologico,0188P01,Programas interdisciplinares abrangendo educação
+PSICOPEDAGOGIA,2847,Bacharelado,0111P02,Psicopedagogia
+PSICOPEDAGOGIA,2847,Licenciatura,0114E06,Ensino profissionalizante em área específica formação de professor
+PUBLICIDADE E PROPAGANDA,2445,Bacharelado,0414P01,Publicidade e propaganda
+PUBLICIDADE E PROPAGANDA - MARKETING,5698,Bacharelado,0414P01,Publicidade e propaganda
+QUÍMICA,45,Licenciatura,0114Q01,Química formação de professor
+QUÍMICA,45,Bacharelado,0531Q01,Química
+QUÍMICA,45,Licenciatura,0114Q01,Química formação de professor
+QUÍMICA - ATRIBUIÇÔES TECNOLÓGICAS,5394,Bacharelado,0531Q02,Química industrial e tecnológica
+QUíMICA - QUíMICA FORENSE,4640,Bacharelado,0531Q01,Química
+QUÍMICA AMBIENTAL,3608,Bacharelado,0531Q02,Química industrial e tecnológica
+QUÍMICA DE ALIMENTOS,2343,Bacharelado,0531Q02,Química industrial e tecnológica
+QUÍMICA DO PETRÓLEO,4027,Bacharelado,0531Q02,Química industrial e tecnológica
+QUÍMICA INDUSTRIAL,2250,Bacharelado,0531Q02,Química industrial e tecnológica
+QUÍMICA MEDICINAL,4956,Bacharelado,0531Q01,Química
+QUÍMICA TECNOLÓGICA,3806,Bacharelado,0531Q02,Química industrial e tecnológica
+QUÍMICA TECNOLÓGICA E INDUSTRIAL,4255,Bacharelado,0531Q02,Química industrial e tecnológica
+QUIROPRAXIA,3996,Bacharelado,0917P01,Práticas integrativas
+QUIROPRAXIA,3996,Tecnologico,0917P01,Práticas integrativas
+RADIALISMO,2448,Bacharelado,0321R01,"Rádio, TV e internet"
+RÁDIO E TV,5694,Bacharelado,0321R01,"Rádio, TV e internet"
+"RÁDIO, TV E INTERNET",3949,Bacharelado,0321R01,"Rádio, TV e internet"
+RADIOLOGIA,229,Tecnologico,0914R01,Radiologia
+"RECRUTAMENTO, SELEÇÃO E DESENVOLVIMENTO DE PESSOAS",5456,Tecnologico,0313P01,Psicologia
+RECURSOS HUMANOS,2491,Tecnologico,0413G07,Gestão de pessoas
+REDES DE COMPUTADORES,216,Tecnologico,0612R01,Redes de computadores
+REDES DE COMPUTADORES,216,Bacharelado,0612R01,Redes de computadores
+REDES DE TELECOMUNICAÇÕES,217,Tecnologico,0714R01,Redes de telecomunicações
+REFRIGERAÇÃO E CLIMATIZAÇÃO,3607,Tecnologico,0713R01,Refrigeração e climatização
+"REFRIGERAÇÃO, VENTILAÇÃO E AR CONDICIONADO",4931,Tecnologico,0713R01,Refrigeração e climatização
+RELAÇÕES ECONÔMICAS INTERNACIONAIS,3807,Bacharelado,0312R01,Relações internacionais
+RELAÇÕES INTERNACIONAIS,69,Bacharelado,0312R01,Relações internacionais
+RELAÇÕES INTERNACIONAIS E INTEGRAÇÃO,3904,Bacharelado,0312R01,Relações internacionais
+RELAÇÕES PÚBLICAS,2449,Bacharelado,0414R01,Relações públicas
+REPRESENTAÇÃO COMERCIAL,3646,Tecnologico,0416G01,Gestão comercial
+ROCHAS ORNAMENTAIS,208,Tecnologico,0724R01,Rochas ornamentais
+SANEAMENTO AMBIENTAL,230,Tecnologico,0712S01,Saneamento ambiental
+SAÚDE COLETIVA,1466,Bacharelado,0918S01,Saúde coletiva
+SAÚDE MILITAR,5664,Tecnologico,1031C01,Ciências militares
+SAÚDE PÚBLICA,3063,Bacharelado,0918S02,Saúde pública
+"SAÚDE:PROJETOS, MANUTENÇÃO E OPERAÇÃO DE APARELHOS MÉDICO- HOSPITALARES",3648,Tecnologico,0714S01,Sistemas biomédicos
+SECRETARIADO,171,Tecnologico,0415S01,Secretariado
+SECRETARIADO E ASSESSORIA INTERNACIONAL,5677,Tecnologico,0415S01,Secretariado
+SECRETARIADO EXECUTIVO,46,Bacharelado,0415S01,Secretariado
+SECRETARIADO EXECUTIVO,46,Tecnologico,0415S01,Secretariado
+SECRETARIADO EXECUTIVO - BILÍNGUE,2314,Bacharelado,0415S01,Secretariado
+SECRETARIADO EXECUTIVO BILINGUE - PORTUGUÊS/INGLÊS,5083,Bacharelado,0415S01,Secretariado
+SECRETARIADO EXECUTIVO TRILÍNGUE,2315,Bacharelado,0415S01,Secretariado
+SEGURANÇA ALIMENTAR,5288,Tecnologico,0721A01,Alimentos
+SEGURANÇA CONTRA INCÊNDIO EMERGÊNCIAS,5553,Bacharelado,1032S03,Segurança pública
+SEGURANÇA DA INFORMAÇÃO,218,Tecnologico,0612S01,Segurança da informação
+SEGURANÇA NO TRABALHO,231,Tecnologico,1022S01,Segurança no trabalho
+SEGURANÇA NO TRÂNSITO,4009,Tecnologico,1032S01,Segurança no trânsito
+SEGURANÇA PRIVADA,3631,Tecnologico,1032S02,Segurança privada
+SEGURANÇA PÚBLICA,3654,Bacharelado,1032S03,Segurança pública
+SEGURANÇA PÚBLICA,3654,Tecnologico,1032S03,Segurança pública
+SERVICE DESIGN,5328,Tecnologico,0688P01,Programas interdisciplinares abrangendo computação e Tecnologias da Informação e Comunicação (TIC)
+SERVIÇO SOCIAL,47,Bacharelado,0923S01,Serviço social
+SERVIÇO SOCIAL,47,Licenciatura,0114E06,Ensino profissionalizante em área específica formação de professor
+SERVIÇOS JUDICIAIS,5045,Tecnologico,0421S01,Serviços jurídicos e cartoriais
+SERVIÇOS JURÍDICOS,4792,Tecnologico,0421S01,Serviços jurídicos e cartoriais
+SERVIÇOS JURÍDICOS E NOTARIAIS,5069,Tecnologico,0421S01,Serviços jurídicos e cartoriais
+"SERVIÇOS JURÍDICOS, CARTORÁRIOS E NOTARIAIS",5151,Tecnologico,0421S01,Serviços jurídicos e cartoriais
+"SERVIÇOS JURÍDICOS, CARTORIAIS E NOTARIAIS",5639,Tecnologico,0421S01,Serviços jurídicos e cartoriais
+"SERVIÇOS JURÍDICOS, NOTARIAIS E DE REGISTRO",5321,Tecnologico,0421S01,Serviços jurídicos e cartoriais
+SERVIÇOS NOTARIAIS E JURÍDICOS,5108,Tecnologico,0421S01,Serviços jurídicos e cartoriais
+SERVIÇOS NOTARIAIS E REGISTRAIS,5355,Tecnologico,0421S01,Serviços jurídicos e cartoriais
+SERVIÇOS PENAIS,4013,Tecnologico,1032S04,Serviços penais
+SERVIÇOS PREVIDENCIÁRIOS,5406,Tecnologico,0413G08,Gestão de serviços
+SERVIÇOS REGISTRAIS E NOTARIAIS,5147,Tecnologico,0421S01,Serviços jurídicos e cartoriais
+SILVICULTURA,145,Tecnologico,0821S01,Silvicultura
+SISTEMAS AUTOMOTIVOS,3624,Tecnologico,0716S01,Sistemas automotivos
+SISTEMAS BIOMÉDICOS,232,Tecnologico,0714S01,Sistemas biomédicos
+SISTEMAS DE BANCO DE DADOS,2578,Tecnologico,0612B01,Banco de dados
+SISTEMAS DE COMPUTAÇÃO,2605,Tecnologico,0613S01,Sistemas de informação
+SISTEMAS DE ENERGIA,3134,Tecnologico,0713S01,Sistemas elétricos
+SISTEMAS DE INFORMAÇÃO,3755,Bacharelado,0613S01,Sistemas de informação
+SISTEMAS DE INFORMAÇÃO,4723,Tecnologico,0613S01,Sistemas de informação
+SISTEMAS DE TELECOMUNICAÇÕES,219,Tecnologico,0714S02,Sistemas de telecomunicações
+SISTEMAS E MÍDIAS DIGITAIS,4230,Bacharelado,0681C03,Criação digital
+SISTEMAS ELÉTRICOS,209,Tecnologico,0713S01,Sistemas elétricos
+SISTEMAS EMBARCADOS,4728,Tecnologico,0714S03,Sistemas embarcados
+SISTEMAS NAVAIS,4903,Tecnologico,0716S02,Sistemas de navegação fluvial
+SISTEMAS PARA INTERNET,220,Tecnologico,0613S02,Sistemas para internet
+SOCIOLOGIA,15,Licenciatura,0114C03,Ciências sociais formação de professor
+SOCIOLOGIA,15,Bacharelado,0312S01,Sociologia
+SOCIOLOGIA - PROGRAMA DE FORMAÇÃO INICIAL DE PROFESSORES,4785,Licenciatura,0114C03,Ciências sociais formação de professor
+SOCIOLOGIA E POLÍTICA,4986,Bacharelado,0312S01,Sociologia
+SOLDAGEM,4414,Tecnologico,0715S01,Soldagem
+"SOM, IMAGEM E MOVIMENTO",5179,Bacharelado,0211C01,Cinema e audiovisual
+STREAMING PROFISSIONAL,5331,Tecnologico,0488P01,"Programas interdisciplinares abrangendo negócios, administração e direito"
+SUPERIOR DO AUDIOVISUAL,4471,Bacharelado,0211C01,Cinema e audiovisual
+TEATRO,48,Licenciatura,0114T01,Teatro formação de professor
+TEATRO,48,Bacharelado,0215T01,Teatro
+TEATRO,5526,Tecnologico,0215T01,Teatro
+TÉCNICAS DE TELEMEDICINA,5609,Tecnologico,0681C02,Computação e Tecnologias da Informação e Comunicação (TIC) em biociências e saúde
+TÉCNICAS PARA TELEMEDICINA,5484,Tecnologico,0681C02,Computação e Tecnologias da Informação e Comunicação (TIC) em biociências e saúde
+TECNOLOGIA DA INFORMAÇÃO,2508,Tecnologico,0612G01,Gestão da tecnologia da informação
+TECNOLOGIA DA INFORMAÇÃO,5102,Bacharelado,0688P01,Programas interdisciplinares abrangendo computação e Tecnologias da Informação e Comunicação (TIC)
+TECNOLOGIA DE ALIMENTOS,5797,Tecnologico,0721A01,Alimentos
+TECNOLOGIA E DESIGN DE NEGÓCIOS,5441,Tecnologico,0688P01,Programas interdisciplinares abrangendo computação e Tecnologias da Informação e Comunicação (TIC)
+TECNOLOGIA ELETRÔNICA,3272,Tecnologico,0714E01,Eletrônica industrial
+TECNOLOGIA EM CONTROLE AMBIENTAL,3676,Tecnologico,0712G01,Gestão ambiental
+TECNOLOGIA EM ENGENHARIA,5039,Tecnologico,0788P01,"Programas interdisciplinares abrangendo engenharia, produção e construção"
+TECNOLOGIA EM INTERNET DAS COISAS,5787,Tecnologico,0613I02,Internet das coisas
+TECNOLOGIA MECÂNICA,3671,Tecnologico,0715M02,Mecânica de precisão
+TECNOLOGIA TÊXTIL,3690,Tecnologico,0723P02,Produção têxtil
+TECNOLOGIAS DA INFORMAÇÃO E COMUNICAÇÃO,3097,Bacharelado,0688P01,Programas interdisciplinares abrangendo computação e Tecnologias da Informação e Comunicação (TIC)
+TECNOLOGIAS DA INFORMAÇÃO E COMUNICAÇÃO,3097,Tecnologico,0612G01,Gestão da tecnologia da informação
+TECNOLOGIAS DIGITAIS,3604,Bacharelado,0688P01,Programas interdisciplinares abrangendo computação e Tecnologias da Informação e Comunicação (TIC)
+TECNOLOGIAS EDUCACIONAIS,5380,Tecnologico,0688P01,Programas interdisciplinares abrangendo computação e Tecnologias da Informação e Comunicação (TIC)
+TECNóLOGO EM METALURGIA,4642,Tecnologico,0715P01,Processos metalúrgicos
+TELEMÁTICA,221,Tecnologico,0714T01,Telemática
+TEOLOGIA,68,Bacharelado,0221T01,Teologia
+TEOLOGIA,68,Licenciatura,0114E07,Ensino religioso formação de professor
+TEOLOGIA PASTORAL,3714,Bacharelado,0221T01,Teologia
+TEOLOGIA: DOUTRINA CATÓLICA,5159,Bacharelado,0221T01,Teologia
+TEORIA DA DANÇA,4188,Bacharelado,0215D01,Dança
+"TEORIA, CRÍTICA E HISTÓRIA DA ARTE",4733,Bacharelado,0213H01,História da arte
+TERAPIA OCUPACIONAL,49,Bacharelado,0915T01,Terapia ocupacional
+TERAPIAS INTEGRATIVAS E COMPLEMENTARES,5316,Tecnologico,0917P01,Práticas integrativas
+TERAPIAS NATURAIS,5529,Tecnologico,0917P01,Práticas integrativas
+TêXTIL E MODA,4530,Bacharelado,0723P02,Produção têxtil
+TêXTIL E MODA,4530,Tecnologico,0723P02,Produção têxtil
+TOPOGRAFIA MILITAR,5666,Tecnologico,1031C01,Ciências militares
+TOXICOLOGIA AMBIENTAL,4222,Tecnologico,0512T01,Toxicologia
+TOXICOLOGIA ANALÍTICA,4234,Tecnologico,0512T01,Toxicologia
+TRADE DE INVESTIMENTOS,5473,Tecnologico,0412G01,Gestão financeira
+TRADUÇÃO,3528,Bacharelado,0231L22,Letras tradutor e intérprete
+TRADUÇÃO E INTERPRETAÇÃO,3601,Bacharelado,0231L22,Letras tradutor e intérprete
+TRADUÇÃO E INTERPRETAÇÃO - PORTUGUÊS/INGLÊS,5400,Bacharelado,0231L22,Letras tradutor e intérprete
+TRADUÇÃO E INTERPRETAÇÃO EM LÍNGUA BRASILEIRA DE SINAIS - LIBRAS/LÍNGUA PORTUGUESA,4927,Bacharelado,0231L19,Letras português língua brasileira de sinais
+TRADUTOR E INTÉRPRETE,3600,Bacharelado,0231L22,Letras tradutor e intérprete
+TRADUTOR EM INGLÊS,3058,Bacharelado,0231L22,Letras tradutor e intérprete
+TRÂNSITO,3664,Tecnologico,1032S01,Segurança no trânsito
+TRANSPORTE AÉREO,182,Tecnologico,1041T01,Transporte aéreo
+TRANSPORTE TERRESTRE,183,Tecnologico,1041T02,Transporte terrestre
+TRICOLOGIA E CIÊNCIA COSMÉTICA,5769,Tecnologico,1012E01,Estética e cosmética
+TURISMO,50,Bacharelado,1015T01,Turismo
+TURISMO,50,Tecnologico,1015T01,Turismo
+TURISMO,50,Licenciatura,0114E06,Ensino profissionalizante em área específica formação de professor
+TURISMO E HOTELARIA,2262,Bacharelado,1015T01,Turismo
+TURISMO E LAZER,3396,Bacharelado,1015T01,Turismo
+TURISMO E NEGÓCIOS,5254,Bacharelado,1015T01,Turismo
+TURISMO ECOLÓGICO,3402,Tecnologico,1015T01,Turismo
+TURISMO PATRIMONIAL E SOCIOAMBIENTAL,4914,Tecnologico,1015T01,Turismo
+URBANISMO,3394,Bacharelado,0731A02,Arquitetura e urbanismo
+VAREJO DIGITAL,5287,Tecnologico,0416G01,Gestão comercial
+VISAGISMO E TERAPIA CAPILAR,5610,Tecnologico,1012E01,Estética e cosmética
+VITICULTURA E ENOLOGIA,210,Tecnologico,0811V01,Viticultura e enologia
+WEB DESIGN,3389,Tecnologico,0613S02,Sistemas para internet
+ZOOTECNIA,51,Bacharelado,0811Z01,Zootecnia
+ZOOTECNIA,51,Tecnologico,0811Z01,Zootecnia

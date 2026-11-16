@@ -1,0 +1,2485 @@
+cod_area,area,nivel,sexo,cor,pessoas
+01,Educação,geral,total,total,3601124
+01,Educação,geral,total,branca,1923858
+01,Educação,geral,total,preta,316670
+01,Educação,geral,total,amarela,17759
+01,Educação,geral,total,parda,1328413
+01,Educação,geral,total,indigena,13794
+01,Educação,geral,homens,total,376719
+01,Educação,geral,homens,branca,173735
+01,Educação,geral,homens,preta,41279
+01,Educação,geral,homens,amarela,2535
+01,Educação,geral,homens,parda,154831
+01,Educação,geral,homens,indigena,4162
+01,Educação,geral,mulheres,total,3224405
+01,Educação,geral,mulheres,branca,1750123
+01,Educação,geral,mulheres,preta,275391
+01,Educação,geral,mulheres,amarela,15224
+01,Educação,geral,mulheres,parda,1173582
+01,Educação,geral,mulheres,indigena,9632
+011,Educação,especifica,total,total,3564975
+011,Educação,especifica,total,branca,1901869
+011,Educação,especifica,total,preta,313519
+011,Educação,especifica,total,amarela,17544
+011,Educação,especifica,total,parda,1317843
+011,Educação,especifica,total,indigena,13570
+011,Educação,especifica,homens,total,366686
+011,Educação,especifica,homens,branca,168211
+011,Educação,especifica,homens,preta,40133
+011,Educação,especifica,homens,amarela,2486
+011,Educação,especifica,homens,parda,151599
+011,Educação,especifica,homens,indigena,4081
+011,Educação,especifica,mulheres,total,3198289
+011,Educação,especifica,mulheres,branca,1733658
+011,Educação,especifica,mulheres,preta,273386
+011,Educação,especifica,mulheres,amarela,15058
+011,Educação,especifica,mulheres,parda,1166244
+011,Educação,especifica,mulheres,indigena,9489
+0111,Ciência da educação,detalhada,total,total,133309
+0111,Ciência da educação,detalhada,total,branca,71369
+0111,Ciência da educação,detalhada,total,preta,10857
+0111,Ciência da educação,detalhada,total,amarela,367
+0111,Ciência da educação,detalhada,total,parda,50247
+0111,Ciência da educação,detalhada,total,indigena,459
+0111,Ciência da educação,detalhada,homens,total,14011
+0111,Ciência da educação,detalhada,homens,branca,6952
+0111,Ciência da educação,detalhada,homens,preta,1357
+0111,Ciência da educação,detalhada,homens,amarela,46
+0111,Ciência da educação,detalhada,homens,parda,5547
+0111,Ciência da educação,detalhada,homens,indigena,108
+0111,Ciência da educação,detalhada,mulheres,total,119297
+0111,Ciência da educação,detalhada,mulheres,branca,64417
+0111,Ciência da educação,detalhada,mulheres,preta,9500
+0111,Ciência da educação,detalhada,mulheres,amarela,320
+0111,Ciência da educação,detalhada,mulheres,parda,44700
+0111,Ciência da educação,detalhada,mulheres,indigena,350
+0112,Formação de professores de educação infantil,detalhada,total,total,19207
+0112,Formação de professores de educação infantil,detalhada,total,branca,9753
+0112,Formação de professores de educação infantil,detalhada,total,preta,1780
+0112,Formação de professores de educação infantil,detalhada,total,amarela,45
+0112,Formação de professores de educação infantil,detalhada,total,parda,7510
+0112,Formação de professores de educação infantil,detalhada,total,indigena,119
+0112,Formação de professores de educação infantil,detalhada,homens,total,588
+0112,Formação de professores de educação infantil,detalhada,homens,branca,251
+0112,Formação de professores de educação infantil,detalhada,homens,preta,91
+0112,Formação de professores de educação infantil,detalhada,homens,amarela,6
+0112,Formação de professores de educação infantil,detalhada,homens,parda,236
+0112,Formação de professores de educação infantil,detalhada,homens,indigena,5
+0112,Formação de professores de educação infantil,detalhada,mulheres,total,18619
+0112,Formação de professores de educação infantil,detalhada,mulheres,branca,9502
+0112,Formação de professores de educação infantil,detalhada,mulheres,preta,1689
+0112,Formação de professores de educação infantil,detalhada,mulheres,amarela,40
+0112,Formação de professores de educação infantil,detalhada,mulheres,parda,7274
+0112,Formação de professores de educação infantil,detalhada,mulheres,indigena,114
+0113,Formação de professores sem áreas específicas,detalhada,total,total,3108277
+0113,Formação de professores sem áreas específicas,detalhada,total,branca,1640654
+0113,Formação de professores sem áreas específicas,detalhada,total,preta,276647
+0113,Formação de professores sem áreas específicas,detalhada,total,amarela,12790
+0113,Formação de professores sem áreas específicas,detalhada,total,parda,1165759
+0113,Formação de professores sem áreas específicas,detalhada,total,indigena,11881
+0113,Formação de professores sem áreas específicas,detalhada,homens,total,222975
+0113,Formação de professores sem áreas específicas,detalhada,homens,branca,91867
+0113,Formação de professores sem áreas específicas,detalhada,homens,preta,25896
+0113,Formação de professores sem áreas específicas,detalhada,homens,amarela,872
+0113,Formação de professores sem áreas específicas,detalhada,homens,parda,100935
+0113,Formação de professores sem áreas específicas,detalhada,homens,indigena,3297
+0113,Formação de professores sem áreas específicas,detalhada,mulheres,total,2885302
+0113,Formação de professores sem áreas específicas,detalhada,mulheres,branca,1548787
+0113,Formação de professores sem áreas específicas,detalhada,mulheres,preta,250751
+0113,Formação de professores sem áreas específicas,detalhada,mulheres,amarela,11918
+0113,Formação de professores sem áreas específicas,detalhada,mulheres,parda,1064824
+0113,Formação de professores sem áreas específicas,detalhada,mulheres,indigena,8584
+0114,Formação de professores em áreas específicas (exceto Letras),detalhada,total,total,292953
+0114,Formação de professores em áreas específicas (exceto Letras),detalhada,total,branca,173550
+0114,Formação de professores em áreas específicas (exceto Letras),detalhada,total,preta,23271
+0114,Formação de professores em áreas específicas (exceto Letras),detalhada,total,amarela,4182
+0114,Formação de professores em áreas específicas (exceto Letras),detalhada,total,parda,90778
+0114,Formação de professores em áreas específicas (exceto Letras),detalhada,total,indigena,1096
+0114,Formação de professores em áreas específicas (exceto Letras),detalhada,homens,total,127021
+0114,Formação de professores em áreas específicas (exceto Letras),detalhada,homens,branca,68199
+0114,Formação de professores em áreas específicas (exceto Letras),detalhada,homens,preta,12540
+0114,Formação de professores em áreas específicas (exceto Letras),detalhada,homens,amarela,1513
+0114,Formação de professores em áreas específicas (exceto Letras),detalhada,homens,parda,44043
+0114,Formação de professores em áreas específicas (exceto Letras),detalhada,homens,indigena,657
+0114,Formação de professores em áreas específicas (exceto Letras),detalhada,mulheres,total,165931
+0114,Formação de professores em áreas específicas (exceto Letras),detalhada,mulheres,branca,105351
+0114,Formação de professores em áreas específicas (exceto Letras),detalhada,mulheres,preta,10730
+0114,Formação de professores em áreas específicas (exceto Letras),detalhada,mulheres,amarela,2669
+0114,Formação de professores em áreas específicas (exceto Letras),detalhada,mulheres,parda,46735
+0114,Formação de professores em áreas específicas (exceto Letras),detalhada,mulheres,indigena,440
+0115,Formação de professores de letras,detalhada,total,total,11230
+0115,Formação de professores de letras,detalhada,total,branca,6543
+0115,Formação de professores de letras,detalhada,total,preta,963
+0115,Formação de professores de letras,detalhada,total,amarela,160
+0115,Formação de professores de letras,detalhada,total,parda,3549
+0115,Formação de professores de letras,detalhada,total,indigena,15
+0115,Formação de professores de letras,detalhada,homens,total,2090
+0115,Formação de professores de letras,detalhada,homens,branca,942
+0115,Formação de professores de letras,detalhada,homens,preta,248
+0115,Formação de professores de letras,detalhada,homens,amarela,48
+0115,Formação de professores de letras,detalhada,homens,parda,837
+0115,Formação de professores de letras,detalhada,homens,indigena,14
+0115,Formação de professores de letras,detalhada,mulheres,total,9139
+0115,Formação de professores de letras,detalhada,mulheres,branca,5600
+0115,Formação de professores de letras,detalhada,mulheres,preta,715
+0115,Formação de professores de letras,detalhada,mulheres,amarela,112
+0115,Formação de professores de letras,detalhada,mulheres,parda,2711
+0115,Formação de professores de letras,detalhada,mulheres,indigena,1
+018,Programas interdisciplinares e cursos gerais abrangendo educação,especifica,total,total,36149
+018,Programas interdisciplinares e cursos gerais abrangendo educação,especifica,total,branca,21989
+018,Programas interdisciplinares e cursos gerais abrangendo educação,especifica,total,preta,3151
+018,Programas interdisciplinares e cursos gerais abrangendo educação,especifica,total,amarela,215
+018,Programas interdisciplinares e cursos gerais abrangendo educação,especifica,total,parda,10570
+018,Programas interdisciplinares e cursos gerais abrangendo educação,especifica,total,indigena,224
+018,Programas interdisciplinares e cursos gerais abrangendo educação,especifica,homens,total,10033
+018,Programas interdisciplinares e cursos gerais abrangendo educação,especifica,homens,branca,5524
+018,Programas interdisciplinares e cursos gerais abrangendo educação,especifica,homens,preta,1146
+018,Programas interdisciplinares e cursos gerais abrangendo educação,especifica,homens,amarela,49
+018,Programas interdisciplinares e cursos gerais abrangendo educação,especifica,homens,parda,3232
+018,Programas interdisciplinares e cursos gerais abrangendo educação,especifica,homens,indigena,81
+018,Programas interdisciplinares e cursos gerais abrangendo educação,especifica,mulheres,total,26117
+018,Programas interdisciplinares e cursos gerais abrangendo educação,especifica,mulheres,branca,16465
+018,Programas interdisciplinares e cursos gerais abrangendo educação,especifica,mulheres,preta,2005
+018,Programas interdisciplinares e cursos gerais abrangendo educação,especifica,mulheres,amarela,165
+018,Programas interdisciplinares e cursos gerais abrangendo educação,especifica,mulheres,parda,7338
+018,Programas interdisciplinares e cursos gerais abrangendo educação,especifica,mulheres,indigena,143
+0188,Programas interdisciplinares  e cursos gerais abrangendo educação,detalhada,total,total,36149
+0188,Programas interdisciplinares  e cursos gerais abrangendo educação,detalhada,total,branca,21989
+0188,Programas interdisciplinares  e cursos gerais abrangendo educação,detalhada,total,preta,3151
+0188,Programas interdisciplinares  e cursos gerais abrangendo educação,detalhada,total,amarela,215
+0188,Programas interdisciplinares  e cursos gerais abrangendo educação,detalhada,total,parda,10570
+0188,Programas interdisciplinares  e cursos gerais abrangendo educação,detalhada,total,indigena,224
+0188,Programas interdisciplinares  e cursos gerais abrangendo educação,detalhada,homens,total,10033
+0188,Programas interdisciplinares  e cursos gerais abrangendo educação,detalhada,homens,branca,5524
+0188,Programas interdisciplinares  e cursos gerais abrangendo educação,detalhada,homens,preta,1146
+0188,Programas interdisciplinares  e cursos gerais abrangendo educação,detalhada,homens,amarela,49
+0188,Programas interdisciplinares  e cursos gerais abrangendo educação,detalhada,homens,parda,3232
+0188,Programas interdisciplinares  e cursos gerais abrangendo educação,detalhada,homens,indigena,81
+0188,Programas interdisciplinares  e cursos gerais abrangendo educação,detalhada,mulheres,total,26117
+0188,Programas interdisciplinares  e cursos gerais abrangendo educação,detalhada,mulheres,branca,16465
+0188,Programas interdisciplinares  e cursos gerais abrangendo educação,detalhada,mulheres,preta,2005
+0188,Programas interdisciplinares  e cursos gerais abrangendo educação,detalhada,mulheres,amarela,165
+0188,Programas interdisciplinares  e cursos gerais abrangendo educação,detalhada,mulheres,parda,7338
+0188,Programas interdisciplinares  e cursos gerais abrangendo educação,detalhada,mulheres,indigena,143
+02,Artes e humanidades,geral,total,total,1921753
+02,Artes e humanidades,geral,total,branca,1155426
+02,Artes e humanidades,geral,total,preta,164319
+02,Artes e humanidades,geral,total,amarela,19877
+02,Artes e humanidades,geral,total,parda,575109
+02,Artes e humanidades,geral,total,indigena,6810
+02,Artes e humanidades,geral,homens,total,623697
+02,Artes e humanidades,geral,homens,branca,345809
+02,Artes e humanidades,geral,homens,preta,66439
+02,Artes e humanidades,geral,homens,amarela,5260
+02,Artes e humanidades,geral,homens,parda,203133
+02,Artes e humanidades,geral,homens,indigena,3031
+02,Artes e humanidades,geral,mulheres,total,1298057
+02,Artes e humanidades,geral,mulheres,branca,809617
+02,Artes e humanidades,geral,mulheres,preta,97880
+02,Artes e humanidades,geral,mulheres,amarela,14617
+02,Artes e humanidades,geral,mulheres,parda,371976
+02,Artes e humanidades,geral,mulheres,indigena,3779
+021,Artes,especifica,total,total,471688
+021,Artes,especifica,total,branca,327929
+021,Artes,especifica,total,preta,32732
+021,Artes,especifica,total,amarela,9375
+021,Artes,especifica,total,parda,100512
+021,Artes,especifica,total,indigena,1097
+021,Artes,especifica,homens,total,184028
+021,Artes,especifica,homens,branca,120007
+021,Artes,especifica,homens,preta,16543
+021,Artes,especifica,homens,amarela,3215
+021,Artes,especifica,homens,parda,43801
+021,Artes,especifica,homens,indigena,462
+021,Artes,especifica,mulheres,total,287660
+021,Artes,especifica,mulheres,branca,207922
+021,Artes,especifica,mulheres,preta,16189
+021,Artes,especifica,mulheres,amarela,6160
+021,Artes,especifica,mulheres,parda,56711
+021,Artes,especifica,mulheres,indigena,635
+0211,"Produção audiovisual, de mídia e cultural",detalhada,total,total,93976
+0211,"Produção audiovisual, de mídia e cultural",detalhada,total,branca,63209
+0211,"Produção audiovisual, de mídia e cultural",detalhada,total,preta,7543
+0211,"Produção audiovisual, de mídia e cultural",detalhada,total,amarela,2037
+0211,"Produção audiovisual, de mídia e cultural",detalhada,total,parda,20992
+0211,"Produção audiovisual, de mídia e cultural",detalhada,total,indigena,194
+0211,"Produção audiovisual, de mídia e cultural",detalhada,homens,total,54272
+0211,"Produção audiovisual, de mídia e cultural",detalhada,homens,branca,35295
+0211,"Produção audiovisual, de mídia e cultural",detalhada,homens,preta,4630
+0211,"Produção audiovisual, de mídia e cultural",detalhada,homens,amarela,1001
+0211,"Produção audiovisual, de mídia e cultural",detalhada,homens,parda,13263
+0211,"Produção audiovisual, de mídia e cultural",detalhada,homens,indigena,83
+0211,"Produção audiovisual, de mídia e cultural",detalhada,mulheres,total,39704
+0211,"Produção audiovisual, de mídia e cultural",detalhada,mulheres,branca,27915
+0211,"Produção audiovisual, de mídia e cultural",detalhada,mulheres,preta,2914
+0211,"Produção audiovisual, de mídia e cultural",detalhada,mulheres,amarela,1036
+0211,"Produção audiovisual, de mídia e cultural",detalhada,mulheres,parda,7729
+0211,"Produção audiovisual, de mídia e cultural",detalhada,mulheres,indigena,111
+0212,"Moda, design de interiores e desenho industrial",detalhada,total,total,194102
+0212,"Moda, design de interiores e desenho industrial",detalhada,total,branca,138240
+0212,"Moda, design de interiores e desenho industrial",detalhada,total,preta,11006
+0212,"Moda, design de interiores e desenho industrial",detalhada,total,amarela,4911
+0212,"Moda, design de interiores e desenho industrial",detalhada,total,parda,39669
+0212,"Moda, design de interiores e desenho industrial",detalhada,total,indigena,241
+0212,"Moda, design de interiores e desenho industrial",detalhada,homens,total,61093
+0212,"Moda, design de interiores e desenho industrial",detalhada,homens,branca,42380
+0212,"Moda, design de interiores e desenho industrial",detalhada,homens,preta,4336
+0212,"Moda, design de interiores e desenho industrial",detalhada,homens,amarela,1516
+0212,"Moda, design de interiores e desenho industrial",detalhada,homens,parda,12732
+0212,"Moda, design de interiores e desenho industrial",detalhada,homens,indigena,131
+0212,"Moda, design de interiores e desenho industrial",detalhada,mulheres,total,133008
+0212,"Moda, design de interiores e desenho industrial",detalhada,mulheres,branca,95861
+0212,"Moda, design de interiores e desenho industrial",detalhada,mulheres,preta,6670
+0212,"Moda, design de interiores e desenho industrial",detalhada,mulheres,amarela,3395
+0212,"Moda, design de interiores e desenho industrial",detalhada,mulheres,parda,26938
+0212,"Moda, design de interiores e desenho industrial",detalhada,mulheres,indigena,110
+0213,Belas artes,detalhada,total,total,102968
+0213,Belas artes,detalhada,total,branca,74180
+0213,Belas artes,detalhada,total,preta,6178
+0213,Belas artes,detalhada,total,amarela,1625
+0213,Belas artes,detalhada,total,parda,20624
+0213,Belas artes,detalhada,total,indigena,360
+0213,Belas artes,detalhada,homens,total,24523
+0213,Belas artes,detalhada,homens,branca,15728
+0213,Belas artes,detalhada,homens,preta,2146
+0213,Belas artes,detalhada,homens,amarela,320
+0213,Belas artes,detalhada,homens,parda,6211
+0213,Belas artes,detalhada,homens,indigena,118
+0213,Belas artes,detalhada,mulheres,total,78445
+0213,Belas artes,detalhada,mulheres,branca,58452
+0213,Belas artes,detalhada,mulheres,preta,4032
+0213,Belas artes,detalhada,mulheres,amarela,1305
+0213,Belas artes,detalhada,mulheres,parda,14414
+0213,Belas artes,detalhada,mulheres,indigena,242
+0214,Artesanato,detalhada,total,total,692
+0214,Artesanato,detalhada,total,branca,459
+0214,Artesanato,detalhada,total,preta,19
+0214,Artesanato,detalhada,total,amarela,60
+0214,Artesanato,detalhada,total,parda,155
+0214,Artesanato,detalhada,total,indigena,0
+0214,Artesanato,detalhada,homens,total,220
+0214,Artesanato,detalhada,homens,branca,166
+0214,Artesanato,detalhada,homens,preta,9
+0214,Artesanato,detalhada,homens,amarela,0
+0214,Artesanato,detalhada,homens,parda,45
+0214,Artesanato,detalhada,homens,indigena,0
+0214,Artesanato,detalhada,mulheres,total,472
+0214,Artesanato,detalhada,mulheres,branca,293
+0214,Artesanato,detalhada,mulheres,preta,10
+0214,Artesanato,detalhada,mulheres,amarela,60
+0214,Artesanato,detalhada,mulheres,parda,109
+0214,Artesanato,detalhada,mulheres,indigena,0
+0215,Música e artes cênicas,detalhada,total,total,79950
+0215,Música e artes cênicas,detalhada,total,branca,51840
+0215,Música e artes cênicas,detalhada,total,preta,7986
+0215,Música e artes cênicas,detalhada,total,amarela,742
+0215,Música e artes cênicas,detalhada,total,parda,19071
+0215,Música e artes cênicas,detalhada,total,indigena,302
+0215,Música e artes cênicas,detalhada,homens,total,43920
+0215,Música e artes cênicas,detalhada,homens,branca,26439
+0215,Música e artes cênicas,detalhada,homens,preta,5423
+0215,Música e artes cênicas,detalhada,homens,amarela,378
+0215,Música e artes cênicas,detalhada,homens,parda,11550
+0215,Música e artes cênicas,detalhada,homens,indigena,129
+0215,Música e artes cênicas,detalhada,mulheres,total,36030
+0215,Música e artes cênicas,detalhada,mulheres,branca,25401
+0215,Música e artes cênicas,detalhada,mulheres,preta,2563
+0215,Música e artes cênicas,detalhada,mulheres,amarela,363
+0215,Música e artes cênicas,detalhada,mulheres,parda,7521
+0215,Música e artes cênicas,detalhada,mulheres,indigena,172
+022,Humanidades (exceto línguas),especifica,total,total,562153
+022,Humanidades (exceto línguas),especifica,total,branca,300221
+022,Humanidades (exceto línguas),especifica,total,preta,59261
+022,Humanidades (exceto línguas),especifica,total,amarela,2422
+022,Humanidades (exceto línguas),especifica,total,parda,197801
+022,Humanidades (exceto línguas),especifica,total,indigena,2437
+022,Humanidades (exceto línguas),especifica,homens,total,285833
+022,Humanidades (exceto línguas),especifica,homens,branca,147248
+022,Humanidades (exceto línguas),especifica,homens,preta,32750
+022,Humanidades (exceto línguas),especifica,homens,amarela,1039
+022,Humanidades (exceto línguas),especifica,homens,parda,103199
+022,Humanidades (exceto línguas),especifica,homens,indigena,1597
+022,Humanidades (exceto línguas),especifica,mulheres,total,276320
+022,Humanidades (exceto línguas),especifica,mulheres,branca,152973
+022,Humanidades (exceto línguas),especifica,mulheres,preta,26511
+022,Humanidades (exceto línguas),especifica,mulheres,amarela,1383
+022,Humanidades (exceto línguas),especifica,mulheres,parda,94602
+022,Humanidades (exceto línguas),especifica,mulheres,indigena,840
+0221,Religião e teologia,detalhada,total,total,155003
+0221,Religião e teologia,detalhada,total,branca,74670
+0221,Religião e teologia,detalhada,total,preta,17125
+0221,Religião e teologia,detalhada,total,amarela,807
+0221,Religião e teologia,detalhada,total,parda,61626
+0221,Religião e teologia,detalhada,total,indigena,776
+0221,Religião e teologia,detalhada,homens,total,110868
+0221,Religião e teologia,detalhada,homens,branca,53091
+0221,Religião e teologia,detalhada,homens,preta,12577
+0221,Religião e teologia,detalhada,homens,amarela,528
+0221,Religião e teologia,detalhada,homens,parda,44079
+0221,Religião e teologia,detalhada,homens,indigena,594
+0221,Religião e teologia,detalhada,mulheres,total,44135
+0221,Religião e teologia,detalhada,mulheres,branca,21579
+0221,Religião e teologia,detalhada,mulheres,preta,4548
+0221,Religião e teologia,detalhada,mulheres,amarela,279
+0221,Religião e teologia,detalhada,mulheres,parda,17547
+0221,Religião e teologia,detalhada,mulheres,indigena,182
+0222,História e arqueologia,detalhada,total,total,320221
+0222,História e arqueologia,detalhada,total,branca,174072
+0222,História e arqueologia,detalhada,total,preta,33904
+0222,História e arqueologia,detalhada,total,amarela,1090
+0222,História e arqueologia,detalhada,total,parda,109734
+0222,História e arqueologia,detalhada,total,indigena,1409
+0222,História e arqueologia,detalhada,homens,total,123322
+0222,História e arqueologia,detalhada,homens,branca,64041
+0222,História e arqueologia,detalhada,homens,preta,14776
+0222,História e arqueologia,detalhada,homens,amarela,379
+0222,História e arqueologia,detalhada,homens,parda,43318
+0222,História e arqueologia,detalhada,homens,indigena,807
+0222,História e arqueologia,detalhada,mulheres,total,196899
+0222,História e arqueologia,detalhada,mulheres,branca,110031
+0222,História e arqueologia,detalhada,mulheres,preta,19128
+0222,História e arqueologia,detalhada,mulheres,amarela,711
+0222,História e arqueologia,detalhada,mulheres,parda,66417
+0222,História e arqueologia,detalhada,mulheres,indigena,601
+0223,Filosofia e ética,detalhada,total,total,86929
+0223,Filosofia e ética,detalhada,total,branca,51479
+0223,Filosofia e ética,detalhada,total,preta,8232
+0223,Filosofia e ética,detalhada,total,amarela,525
+0223,Filosofia e ética,detalhada,total,parda,26441
+0223,Filosofia e ética,detalhada,total,indigena,252
+0223,Filosofia e ética,detalhada,homens,total,51643
+0223,Filosofia e ética,detalhada,homens,branca,30115
+0223,Filosofia e ética,detalhada,homens,preta,5397
+0223,Filosofia e ética,detalhada,homens,amarela,133
+0223,Filosofia e ética,detalhada,homens,parda,15802
+0223,Filosofia e ética,detalhada,homens,indigena,196
+0223,Filosofia e ética,detalhada,mulheres,total,35286
+0223,Filosofia e ética,detalhada,mulheres,branca,21363
+0223,Filosofia e ética,detalhada,mulheres,preta,2835
+0223,Filosofia e ética,detalhada,mulheres,amarela,392
+0223,Filosofia e ética,detalhada,mulheres,parda,10639
+0223,Filosofia e ética,detalhada,mulheres,indigena,56
+023,Línguas ,especifica,total,total,887873
+023,Línguas ,especifica,total,branca,527264
+023,Línguas ,especifica,total,preta,72317
+023,Línguas ,especifica,total,amarela,8080
+023,Línguas ,especifica,total,parda,276777
+023,Línguas ,especifica,total,indigena,3276
+023,Línguas ,especifica,homens,total,153808
+023,Línguas ,especifica,homens,branca,78554
+023,Línguas ,especifica,homens,preta,17137
+023,Línguas ,especifica,homens,amarela,1005
+023,Línguas ,especifica,homens,parda,56115
+023,Línguas ,especifica,homens,indigena,972
+023,Línguas ,especifica,mulheres,total,734064
+023,Línguas ,especifica,mulheres,branca,448710
+023,Línguas ,especifica,mulheres,preta,55180
+023,Línguas ,especifica,mulheres,amarela,7074
+023,Línguas ,especifica,mulheres,parda,220663
+023,Línguas ,especifica,mulheres,indigena,2304
+0231,Letras,detalhada,total,total,887873
+0231,Letras,detalhada,total,branca,527264
+0231,Letras,detalhada,total,preta,72317
+0231,Letras,detalhada,total,amarela,8080
+0231,Letras,detalhada,total,parda,276777
+0231,Letras,detalhada,total,indigena,3276
+0231,Letras,detalhada,homens,total,153808
+0231,Letras,detalhada,homens,branca,78554
+0231,Letras,detalhada,homens,preta,17137
+0231,Letras,detalhada,homens,amarela,1005
+0231,Letras,detalhada,homens,parda,56115
+0231,Letras,detalhada,homens,indigena,972
+0231,Letras,detalhada,mulheres,total,734064
+0231,Letras,detalhada,mulheres,branca,448710
+0231,Letras,detalhada,mulheres,preta,55180
+0231,Letras,detalhada,mulheres,amarela,7074
+0231,Letras,detalhada,mulheres,parda,220663
+0231,Letras,detalhada,mulheres,indigena,2304
+028,Programas interdisciplinares e cursos gerais abrangendo artes e humanidades,especifica,total,total,39
+028,Programas interdisciplinares e cursos gerais abrangendo artes e humanidades,especifica,total,branca,12
+028,Programas interdisciplinares e cursos gerais abrangendo artes e humanidades,especifica,total,preta,8
+028,Programas interdisciplinares e cursos gerais abrangendo artes e humanidades,especifica,total,amarela,0
+028,Programas interdisciplinares e cursos gerais abrangendo artes e humanidades,especifica,total,parda,19
+028,Programas interdisciplinares e cursos gerais abrangendo artes e humanidades,especifica,total,indigena,0
+028,Programas interdisciplinares e cursos gerais abrangendo artes e humanidades,especifica,homens,total,27
+028,Programas interdisciplinares e cursos gerais abrangendo artes e humanidades,especifica,homens,branca,0
+028,Programas interdisciplinares e cursos gerais abrangendo artes e humanidades,especifica,homens,preta,8
+028,Programas interdisciplinares e cursos gerais abrangendo artes e humanidades,especifica,homens,amarela,0
+028,Programas interdisciplinares e cursos gerais abrangendo artes e humanidades,especifica,homens,parda,19
+028,Programas interdisciplinares e cursos gerais abrangendo artes e humanidades,especifica,homens,indigena,0
+028,Programas interdisciplinares e cursos gerais abrangendo artes e humanidades,especifica,mulheres,total,12
+028,Programas interdisciplinares e cursos gerais abrangendo artes e humanidades,especifica,mulheres,branca,12
+028,Programas interdisciplinares e cursos gerais abrangendo artes e humanidades,especifica,mulheres,preta,0
+028,Programas interdisciplinares e cursos gerais abrangendo artes e humanidades,especifica,mulheres,amarela,0
+028,Programas interdisciplinares e cursos gerais abrangendo artes e humanidades,especifica,mulheres,parda,0
+028,Programas interdisciplinares e cursos gerais abrangendo artes e humanidades,especifica,mulheres,indigena,0
+0288,Programas interdisciplinares e cursos gerais abrangendo artes e humanidades,detalhada,total,total,39
+0288,Programas interdisciplinares e cursos gerais abrangendo artes e humanidades,detalhada,total,branca,12
+0288,Programas interdisciplinares e cursos gerais abrangendo artes e humanidades,detalhada,total,preta,8
+0288,Programas interdisciplinares e cursos gerais abrangendo artes e humanidades,detalhada,total,amarela,0
+0288,Programas interdisciplinares e cursos gerais abrangendo artes e humanidades,detalhada,total,parda,19
+0288,Programas interdisciplinares e cursos gerais abrangendo artes e humanidades,detalhada,total,indigena,0
+0288,Programas interdisciplinares e cursos gerais abrangendo artes e humanidades,detalhada,homens,total,27
+0288,Programas interdisciplinares e cursos gerais abrangendo artes e humanidades,detalhada,homens,branca,0
+0288,Programas interdisciplinares e cursos gerais abrangendo artes e humanidades,detalhada,homens,preta,8
+0288,Programas interdisciplinares e cursos gerais abrangendo artes e humanidades,detalhada,homens,amarela,0
+0288,Programas interdisciplinares e cursos gerais abrangendo artes e humanidades,detalhada,homens,parda,19
+0288,Programas interdisciplinares e cursos gerais abrangendo artes e humanidades,detalhada,homens,indigena,0
+0288,Programas interdisciplinares e cursos gerais abrangendo artes e humanidades,detalhada,mulheres,total,12
+0288,Programas interdisciplinares e cursos gerais abrangendo artes e humanidades,detalhada,mulheres,branca,12
+0288,Programas interdisciplinares e cursos gerais abrangendo artes e humanidades,detalhada,mulheres,preta,0
+0288,Programas interdisciplinares e cursos gerais abrangendo artes e humanidades,detalhada,mulheres,amarela,0
+0288,Programas interdisciplinares e cursos gerais abrangendo artes e humanidades,detalhada,mulheres,parda,0
+0288,Programas interdisciplinares e cursos gerais abrangendo artes e humanidades,detalhada,mulheres,indigena,0
+03,"Ciências sociais, comunicação e informação",geral,total,total,1754239
+03,"Ciências sociais, comunicação e informação",geral,total,branca,1188047
+03,"Ciências sociais, comunicação e informação",geral,total,preta,118069
+03,"Ciências sociais, comunicação e informação",geral,total,amarela,20504
+03,"Ciências sociais, comunicação e informação",geral,total,parda,423020
+03,"Ciências sociais, comunicação e informação",geral,total,indigena,4035
+03,"Ciências sociais, comunicação e informação",geral,homens,total,615324
+03,"Ciências sociais, comunicação e informação",geral,homens,branca,410363
+03,"Ciências sociais, comunicação e informação",geral,homens,preta,44415
+03,"Ciências sociais, comunicação e informação",geral,homens,amarela,8162
+03,"Ciências sociais, comunicação e informação",geral,homens,parda,150537
+03,"Ciências sociais, comunicação e informação",geral,homens,indigena,1751
+03,"Ciências sociais, comunicação e informação",geral,mulheres,total,1138915
+03,"Ciências sociais, comunicação e informação",geral,mulheres,branca,777684
+03,"Ciências sociais, comunicação e informação",geral,mulheres,preta,73654
+03,"Ciências sociais, comunicação e informação",geral,mulheres,amarela,12342
+03,"Ciências sociais, comunicação e informação",geral,mulheres,parda,272483
+03,"Ciências sociais, comunicação e informação",geral,mulheres,indigena,2284
+031,Ciências sociais e comportamentais,especifica,total,total,1329041
+031,Ciências sociais e comportamentais,especifica,total,branca,893915
+031,Ciências sociais e comportamentais,especifica,total,preta,86058
+031,Ciências sociais e comportamentais,especifica,total,amarela,16076
+031,Ciências sociais e comportamentais,especifica,total,parda,329365
+031,Ciências sociais e comportamentais,especifica,total,indigena,3170
+031,Ciências sociais e comportamentais,especifica,homens,total,450702
+031,Ciências sociais e comportamentais,especifica,homens,branca,299877
+031,Ciências sociais e comportamentais,especifica,homens,preta,30736
+031,Ciências sociais e comportamentais,especifica,homens,amarela,6444
+031,Ciências sociais e comportamentais,especifica,homens,parda,112205
+031,Ciências sociais e comportamentais,especifica,homens,indigena,1365
+031,Ciências sociais e comportamentais,especifica,mulheres,total,878340
+031,Ciências sociais e comportamentais,especifica,mulheres,branca,594038
+031,Ciências sociais e comportamentais,especifica,mulheres,preta,55322
+031,Ciências sociais e comportamentais,especifica,mulheres,amarela,9632
+031,Ciências sociais e comportamentais,especifica,mulheres,parda,217160
+031,Ciências sociais e comportamentais,especifica,mulheres,indigena,1804
+0311,Economia,detalhada,total,total,322813
+0311,Economia,detalhada,total,branca,242630
+0311,Economia,detalhada,total,preta,12736
+0311,Economia,detalhada,total,amarela,7563
+0311,Economia,detalhada,total,parda,59430
+0311,Economia,detalhada,total,indigena,318
+0311,Economia,detalhada,homens,total,202722
+0311,Economia,detalhada,homens,branca,154327
+0311,Economia,detalhada,homens,preta,7647
+0311,Economia,detalhada,homens,amarela,4952
+0311,Economia,detalhada,homens,parda,35494
+0311,Economia,detalhada,homens,indigena,238
+0311,Economia,detalhada,mulheres,total,120091
+0311,Economia,detalhada,mulheres,branca,88303
+0311,Economia,detalhada,mulheres,preta,5088
+0311,Economia,detalhada,mulheres,amarela,2612
+0311,Economia,detalhada,mulheres,parda,23936
+0311,Economia,detalhada,mulheres,indigena,80
+0312,Ciências sociais e políticas,detalhada,total,total,408498
+0312,Ciências sociais e políticas,detalhada,total,branca,241922
+0312,Ciências sociais e políticas,detalhada,total,preta,34567
+0312,Ciências sociais e políticas,detalhada,total,amarela,3344
+0312,Ciências sociais e políticas,detalhada,total,parda,126631
+0312,Ciências sociais e políticas,detalhada,total,indigena,1970
+0312,Ciências sociais e políticas,detalhada,homens,total,156546
+0312,Ciências sociais e políticas,detalhada,homens,branca,88716
+0312,Ciências sociais e políticas,detalhada,homens,preta,14598
+0312,Ciências sociais e políticas,detalhada,homens,amarela,886
+0312,Ciências sociais e políticas,detalhada,homens,parda,51388
+0312,Ciências sociais e políticas,detalhada,homens,indigena,958
+0312,Ciências sociais e políticas,detalhada,mulheres,total,251952
+0312,Ciências sociais e políticas,detalhada,mulheres,branca,153206
+0312,Ciências sociais e políticas,detalhada,mulheres,preta,19969
+0312,Ciências sociais e políticas,detalhada,mulheres,amarela,2458
+0312,Ciências sociais e políticas,detalhada,mulheres,parda,75243
+0312,Ciências sociais e políticas,detalhada,mulheres,indigena,1012
+0313,Psicologia,detalhada,total,total,597731
+0313,Psicologia,detalhada,total,branca,409363
+0313,Psicologia,detalhada,total,preta,38755
+0313,Psicologia,detalhada,total,amarela,5169
+0313,Psicologia,detalhada,total,parda,143305
+0313,Psicologia,detalhada,total,indigena,881
+0313,Psicologia,detalhada,homens,total,91434
+0313,Psicologia,detalhada,homens,branca,56834
+0313,Psicologia,detalhada,homens,preta,8491
+0313,Psicologia,detalhada,homens,amarela,607
+0313,Psicologia,detalhada,homens,parda,25323
+0313,Psicologia,detalhada,homens,indigena,169
+0313,Psicologia,detalhada,mulheres,total,506297
+0313,Psicologia,detalhada,mulheres,branca,352529
+0313,Psicologia,detalhada,mulheres,preta,30264
+0313,Psicologia,detalhada,mulheres,amarela,4563
+0313,Psicologia,detalhada,mulheres,parda,117982
+0313,Psicologia,detalhada,mulheres,indigena,713
+032,Comunicação e informação ,especifica,total,total,408572
+032,Comunicação e informação ,especifica,total,branca,284837
+032,Comunicação e informação ,especifica,total,preta,30289
+032,Comunicação e informação ,especifica,total,amarela,4276
+032,Comunicação e informação ,especifica,total,parda,88428
+032,Comunicação e informação ,especifica,total,indigena,635
+032,Comunicação e informação ,especifica,homens,total,158418
+032,Comunicação e informação ,especifica,homens,branca,107085
+032,Comunicação e informação ,especifica,homens,preta,12922
+032,Comunicação e informação ,especifica,homens,amarela,1686
+032,Comunicação e informação ,especifica,homens,parda,36441
+032,Comunicação e informação ,especifica,homens,indigena,261
+032,Comunicação e informação ,especifica,mulheres,total,250153
+032,Comunicação e informação ,especifica,mulheres,branca,177753
+032,Comunicação e informação ,especifica,mulheres,preta,17367
+032,Comunicação e informação ,especifica,mulheres,amarela,2590
+032,Comunicação e informação ,especifica,mulheres,parda,51987
+032,Comunicação e informação ,especifica,mulheres,indigena,373
+0321,Comunicação e reportagem,detalhada,total,total,347008
+0321,Comunicação e reportagem,detalhada,total,branca,246868
+0321,Comunicação e reportagem,detalhada,total,preta,24526
+0321,Comunicação e reportagem,detalhada,total,amarela,3440
+0321,Comunicação e reportagem,detalhada,total,parda,71509
+0321,Comunicação e reportagem,detalhada,total,indigena,579
+0321,Comunicação e reportagem,detalhada,homens,total,141755
+0321,Comunicação e reportagem,detalhada,homens,branca,97683
+0321,Comunicação e reportagem,detalhada,homens,preta,11132
+0321,Comunicação e reportagem,detalhada,homens,amarela,1461
+0321,Comunicação e reportagem,detalhada,homens,parda,31235
+0321,Comunicação e reportagem,detalhada,homens,indigena,221
+0321,Comunicação e reportagem,detalhada,mulheres,total,205253
+0321,Comunicação e reportagem,detalhada,mulheres,branca,149185
+0321,Comunicação e reportagem,detalhada,mulheres,preta,13394
+0321,Comunicação e reportagem,detalhada,mulheres,amarela,1979
+0321,Comunicação e reportagem,detalhada,mulheres,parda,40274
+0321,Comunicação e reportagem,detalhada,mulheres,indigena,358
+0322,Ciência da informação e museologia,detalhada,total,total,61564
+0322,Ciência da informação e museologia,detalhada,total,branca,37969
+0322,Ciência da informação e museologia,detalhada,total,preta,5763
+0322,Ciência da informação e museologia,detalhada,total,amarela,836
+0322,Ciência da informação e museologia,detalhada,total,parda,16919
+0322,Ciência da informação e museologia,detalhada,total,indigena,56
+0322,Ciência da informação e museologia,detalhada,homens,total,16664
+0322,Ciência da informação e museologia,detalhada,homens,branca,9402
+0322,Ciência da informação e museologia,detalhada,homens,preta,1790
+0322,Ciência da informação e museologia,detalhada,homens,amarela,224
+0322,Ciência da informação e museologia,detalhada,homens,parda,5206
+0322,Ciência da informação e museologia,detalhada,homens,indigena,41
+0322,Ciência da informação e museologia,detalhada,mulheres,total,44900
+0322,Ciência da informação e museologia,detalhada,mulheres,branca,28567
+0322,Ciência da informação e museologia,detalhada,mulheres,preta,3973
+0322,Ciência da informação e museologia,detalhada,mulheres,amarela,611
+0322,Ciência da informação e museologia,detalhada,mulheres,parda,11713
+0322,Ciência da informação e museologia,detalhada,mulheres,indigena,16
+038,"Programas interdisciplinares e cursos gerais abrangendo ciências sociais, comunicação e informação",especifica,total,total,16626
+038,"Programas interdisciplinares e cursos gerais abrangendo ciências sociais, comunicação e informação",especifica,total,branca,9295
+038,"Programas interdisciplinares e cursos gerais abrangendo ciências sociais, comunicação e informação",especifica,total,preta,1722
+038,"Programas interdisciplinares e cursos gerais abrangendo ciências sociais, comunicação e informação",especifica,total,amarela,152
+038,"Programas interdisciplinares e cursos gerais abrangendo ciências sociais, comunicação e informação",especifica,total,parda,5226
+038,"Programas interdisciplinares e cursos gerais abrangendo ciências sociais, comunicação e informação",especifica,total,indigena,231
+038,"Programas interdisciplinares e cursos gerais abrangendo ciências sociais, comunicação e informação",especifica,homens,total,6204
+038,"Programas interdisciplinares e cursos gerais abrangendo ciências sociais, comunicação e informação",especifica,homens,branca,3402
+038,"Programas interdisciplinares e cursos gerais abrangendo ciências sociais, comunicação e informação",especifica,homens,preta,756
+038,"Programas interdisciplinares e cursos gerais abrangendo ciências sociais, comunicação e informação",especifica,homens,amarela,32
+038,"Programas interdisciplinares e cursos gerais abrangendo ciências sociais, comunicação e informação",especifica,homens,parda,1890
+038,"Programas interdisciplinares e cursos gerais abrangendo ciências sociais, comunicação e informação",especifica,homens,indigena,124
+038,"Programas interdisciplinares e cursos gerais abrangendo ciências sociais, comunicação e informação",especifica,mulheres,total,10421
+038,"Programas interdisciplinares e cursos gerais abrangendo ciências sociais, comunicação e informação",especifica,mulheres,branca,5893
+038,"Programas interdisciplinares e cursos gerais abrangendo ciências sociais, comunicação e informação",especifica,mulheres,preta,966
+038,"Programas interdisciplinares e cursos gerais abrangendo ciências sociais, comunicação e informação",especifica,mulheres,amarela,120
+038,"Programas interdisciplinares e cursos gerais abrangendo ciências sociais, comunicação e informação",especifica,mulheres,parda,3336
+038,"Programas interdisciplinares e cursos gerais abrangendo ciências sociais, comunicação e informação",especifica,mulheres,indigena,106
+0388,"Programas interdisciplinares e cursos gerais abrangendo ciências sociais, comunicação e informação",detalhada,total,total,16626
+0388,"Programas interdisciplinares e cursos gerais abrangendo ciências sociais, comunicação e informação",detalhada,total,branca,9295
+0388,"Programas interdisciplinares e cursos gerais abrangendo ciências sociais, comunicação e informação",detalhada,total,preta,1722
+0388,"Programas interdisciplinares e cursos gerais abrangendo ciências sociais, comunicação e informação",detalhada,total,amarela,152
+0388,"Programas interdisciplinares e cursos gerais abrangendo ciências sociais, comunicação e informação",detalhada,total,parda,5226
+0388,"Programas interdisciplinares e cursos gerais abrangendo ciências sociais, comunicação e informação",detalhada,total,indigena,231
+0388,"Programas interdisciplinares e cursos gerais abrangendo ciências sociais, comunicação e informação",detalhada,homens,total,6204
+0388,"Programas interdisciplinares e cursos gerais abrangendo ciências sociais, comunicação e informação",detalhada,homens,branca,3402
+0388,"Programas interdisciplinares e cursos gerais abrangendo ciências sociais, comunicação e informação",detalhada,homens,preta,756
+0388,"Programas interdisciplinares e cursos gerais abrangendo ciências sociais, comunicação e informação",detalhada,homens,amarela,32
+0388,"Programas interdisciplinares e cursos gerais abrangendo ciências sociais, comunicação e informação",detalhada,homens,parda,1890
+0388,"Programas interdisciplinares e cursos gerais abrangendo ciências sociais, comunicação e informação",detalhada,homens,indigena,124
+0388,"Programas interdisciplinares e cursos gerais abrangendo ciências sociais, comunicação e informação",detalhada,mulheres,total,10421
+0388,"Programas interdisciplinares e cursos gerais abrangendo ciências sociais, comunicação e informação",detalhada,mulheres,branca,5893
+0388,"Programas interdisciplinares e cursos gerais abrangendo ciências sociais, comunicação e informação",detalhada,mulheres,preta,966
+0388,"Programas interdisciplinares e cursos gerais abrangendo ciências sociais, comunicação e informação",detalhada,mulheres,amarela,120
+0388,"Programas interdisciplinares e cursos gerais abrangendo ciências sociais, comunicação e informação",detalhada,mulheres,parda,3336
+0388,"Programas interdisciplinares e cursos gerais abrangendo ciências sociais, comunicação e informação",detalhada,mulheres,indigena,106
+04,"Negócios, administração e direito",geral,total,total,8408722
+04,"Negócios, administração e direito",geral,total,branca,5463880
+04,"Negócios, administração e direito",geral,total,preta,539767
+04,"Negócios, administração e direito",geral,total,amarela,87749
+04,"Negócios, administração e direito",geral,total,parda,2305581
+04,"Negócios, administração e direito",geral,total,indigena,9807
+04,"Negócios, administração e direito",geral,homens,total,4005988
+04,"Negócios, administração e direito",geral,homens,branca,2613260
+04,"Negócios, administração e direito",geral,homens,preta,263067
+04,"Negócios, administração e direito",geral,homens,amarela,43903
+04,"Negócios, administração e direito",geral,homens,parda,1080321
+04,"Negócios, administração e direito",geral,homens,indigena,4444
+04,"Negócios, administração e direito",geral,mulheres,total,4402734
+04,"Negócios, administração e direito",geral,mulheres,branca,2850620
+04,"Negócios, administração e direito",geral,mulheres,preta,276700
+04,"Negócios, administração e direito",geral,mulheres,amarela,43846
+04,"Negócios, administração e direito",geral,mulheres,parda,1225260
+04,"Negócios, administração e direito",geral,mulheres,indigena,5362
+041,Negócios e administração,especifica,total,total,5939414
+041,Negócios e administração,especifica,total,branca,3778697
+041,Negócios e administração,especifica,total,preta,401489
+041,Negócios e administração,especifica,total,amarela,67111
+041,Negócios e administração,especifica,total,parda,1683767
+041,Negócios e administração,especifica,total,indigena,6907
+041,Negócios e administração,especifica,homens,total,2799139
+041,Negócios e administração,especifica,homens,branca,1806165
+041,Negócios e administração,especifica,homens,preta,189544
+041,Negócios e administração,especifica,homens,amarela,33983
+041,Negócios e administração,especifica,homens,parda,765768
+041,Negócios e administração,especifica,homens,indigena,2925
+041,Negócios e administração,especifica,mulheres,total,3140275
+041,Negócios e administração,especifica,mulheres,branca,1972532
+041,Negócios e administração,especifica,mulheres,preta,211945
+041,Negócios e administração,especifica,mulheres,amarela,33128
+041,Negócios e administração,especifica,mulheres,parda,917999
+041,Negócios e administração,especifica,mulheres,indigena,3982
+0411,Contabilidade e tributação,detalhada,total,total,1143621
+0411,Contabilidade e tributação,detalhada,total,branca,701960
+0411,Contabilidade e tributação,detalhada,total,preta,74204
+0411,Contabilidade e tributação,detalhada,total,amarela,14145
+0411,Contabilidade e tributação,detalhada,total,parda,351667
+0411,Contabilidade e tributação,detalhada,total,indigena,1300
+0411,Contabilidade e tributação,detalhada,homens,total,540736
+0411,Contabilidade e tributação,detalhada,homens,branca,332845
+0411,Contabilidade e tributação,detalhada,homens,preta,36306
+0411,Contabilidade e tributação,detalhada,homens,amarela,6501
+0411,Contabilidade e tributação,detalhada,homens,parda,164304
+0411,Contabilidade e tributação,detalhada,homens,indigena,582
+0411,Contabilidade e tributação,detalhada,mulheres,total,602885
+0411,Contabilidade e tributação,detalhada,mulheres,branca,369115
+0411,Contabilidade e tributação,detalhada,mulheres,preta,37898
+0411,Contabilidade e tributação,detalhada,mulheres,amarela,7644
+0411,Contabilidade e tributação,detalhada,mulheres,parda,187362
+0411,Contabilidade e tributação,detalhada,mulheres,indigena,717
+0412,"Finanças, bancos e seguros",detalhada,total,total,112742
+0412,"Finanças, bancos e seguros",detalhada,total,branca,72465
+0412,"Finanças, bancos e seguros",detalhada,total,preta,7936
+0412,"Finanças, bancos e seguros",detalhada,total,amarela,1085
+0412,"Finanças, bancos e seguros",detalhada,total,parda,31141
+0412,"Finanças, bancos e seguros",detalhada,total,indigena,115
+0412,"Finanças, bancos e seguros",detalhada,homens,total,50190
+0412,"Finanças, bancos e seguros",detalhada,homens,branca,32381
+0412,"Finanças, bancos e seguros",detalhada,homens,preta,3584
+0412,"Finanças, bancos e seguros",detalhada,homens,amarela,584
+0412,"Finanças, bancos e seguros",detalhada,homens,parda,13603
+0412,"Finanças, bancos e seguros",detalhada,homens,indigena,39
+0412,"Finanças, bancos e seguros",detalhada,mulheres,total,62551
+0412,"Finanças, bancos e seguros",detalhada,mulheres,branca,40084
+0412,"Finanças, bancos e seguros",detalhada,mulheres,preta,4352
+0412,"Finanças, bancos e seguros",detalhada,mulheres,amarela,501
+0412,"Finanças, bancos e seguros",detalhada,mulheres,parda,17538
+0412,"Finanças, bancos e seguros",detalhada,mulheres,indigena,76
+0413,Gestão e administração,detalhada,total,total,4073666
+0413,Gestão e administração,detalhada,total,branca,2578873
+0413,Gestão e administração,detalhada,total,preta,280250
+0413,Gestão e administração,detalhada,total,amarela,44376
+0413,Gestão e administração,detalhada,total,parda,1164622
+0413,Gestão e administração,detalhada,total,indigena,4640
+0413,Gestão e administração,detalhada,homens,total,1942613
+0413,Gestão e administração,detalhada,homens,branca,1257396
+0413,Gestão e administração,detalhada,homens,preta,131144
+0413,Gestão e administração,detalhada,homens,amarela,23793
+0413,Gestão e administração,detalhada,homens,parda,527911
+0413,Gestão e administração,detalhada,homens,indigena,1897
+0413,Gestão e administração,detalhada,mulheres,total,2131053
+0413,Gestão e administração,detalhada,mulheres,branca,1321476
+0413,Gestão e administração,detalhada,mulheres,preta,149105
+0413,Gestão e administração,detalhada,mulheres,amarela,20582
+0413,Gestão e administração,detalhada,mulheres,parda,636711
+0413,Gestão e administração,detalhada,mulheres,indigena,2743
+0414,Marketing e propaganda,detalhada,total,total,472494
+0414,Marketing e propaganda,detalhada,total,branca,340010
+0414,Marketing e propaganda,detalhada,total,preta,29667
+0414,Marketing e propaganda,detalhada,total,amarela,6327
+0414,Marketing e propaganda,detalhada,total,parda,95818
+0414,Marketing e propaganda,detalhada,total,indigena,536
+0414,Marketing e propaganda,detalhada,homens,total,216202
+0414,Marketing e propaganda,detalhada,homens,branca,152815
+0414,Marketing e propaganda,detalhada,homens,preta,15323
+0414,Marketing e propaganda,detalhada,homens,amarela,2809
+0414,Marketing e propaganda,detalhada,homens,parda,44943
+0414,Marketing e propaganda,detalhada,homens,indigena,249
+0414,Marketing e propaganda,detalhada,mulheres,total,256292
+0414,Marketing e propaganda,detalhada,mulheres,branca,187195
+0414,Marketing e propaganda,detalhada,mulheres,preta,14343
+0414,Marketing e propaganda,detalhada,mulheres,amarela,3518
+0414,Marketing e propaganda,detalhada,mulheres,parda,50875
+0414,Marketing e propaganda,detalhada,mulheres,indigena,287
+0415,Secretariado e trabalhos de escritório,detalhada,total,total,53816
+0415,Secretariado e trabalhos de escritório,detalhada,total,branca,34036
+0415,Secretariado e trabalhos de escritório,detalhada,total,preta,3806
+0415,Secretariado e trabalhos de escritório,detalhada,total,amarela,610
+0415,Secretariado e trabalhos de escritório,detalhada,total,parda,15206
+0415,Secretariado e trabalhos de escritório,detalhada,total,indigena,105
+0415,Secretariado e trabalhos de escritório,detalhada,homens,total,2885
+0415,Secretariado e trabalhos de escritório,detalhada,homens,branca,1449
+0415,Secretariado e trabalhos de escritório,detalhada,homens,preta,213
+0415,Secretariado e trabalhos de escritório,detalhada,homens,amarela,0
+0415,Secretariado e trabalhos de escritório,detalhada,homens,parda,1173
+0415,Secretariado e trabalhos de escritório,detalhada,homens,indigena,31
+0415,Secretariado e trabalhos de escritório,detalhada,mulheres,total,50931
+0415,Secretariado e trabalhos de escritório,detalhada,mulheres,branca,32587
+0415,Secretariado e trabalhos de escritório,detalhada,mulheres,preta,3592
+0415,Secretariado e trabalhos de escritório,detalhada,mulheres,amarela,610
+0415,Secretariado e trabalhos de escritório,detalhada,mulheres,parda,14033
+0415,Secretariado e trabalhos de escritório,detalhada,mulheres,indigena,74
+0416,Gestão comercial,detalhada,total,total,83075
+0416,Gestão comercial,detalhada,total,branca,51354
+0416,Gestão comercial,detalhada,total,preta,5628
+0416,Gestão comercial,detalhada,total,amarela,569
+0416,Gestão comercial,detalhada,total,parda,25314
+0416,Gestão comercial,detalhada,total,indigena,211
+0416,Gestão comercial,detalhada,homens,total,46511
+0416,Gestão comercial,detalhada,homens,branca,29280
+0416,Gestão comercial,detalhada,homens,preta,2973
+0416,Gestão comercial,detalhada,homens,amarela,297
+0416,Gestão comercial,detalhada,homens,parda,13834
+0416,Gestão comercial,detalhada,homens,indigena,127
+0416,Gestão comercial,detalhada,mulheres,total,36564
+0416,Gestão comercial,detalhada,mulheres,branca,22074
+0416,Gestão comercial,detalhada,mulheres,preta,2654
+0416,Gestão comercial,detalhada,mulheres,amarela,271
+0416,Gestão comercial,detalhada,mulheres,parda,11480
+0416,Gestão comercial,detalhada,mulheres,indigena,85
+042,Direito,especifica,total,total,2467521
+042,Direito,especifica,total,branca,1683825
+042,Direito,especifica,total,preta,138191
+042,Direito,especifica,total,amarela,20638
+042,Direito,especifica,total,parda,621473
+042,Direito,especifica,total,indigena,2900
+042,Direito,especifica,homens,total,1205788
+042,Direito,especifica,homens,branca,806302
+042,Direito,especifica,homens,preta,73447
+042,Direito,especifica,homens,amarela,9920
+042,Direito,especifica,homens,parda,314362
+042,Direito,especifica,homens,indigena,1520
+042,Direito,especifica,mulheres,total,1261733
+042,Direito,especifica,mulheres,branca,877523
+042,Direito,especifica,mulheres,preta,64745
+042,Direito,especifica,mulheres,amarela,10718
+042,Direito,especifica,mulheres,parda,307112
+042,Direito,especifica,mulheres,indigena,1380
+0421,Direito,detalhada,total,total,2467521
+0421,Direito,detalhada,total,branca,1683825
+0421,Direito,detalhada,total,preta,138191
+0421,Direito,detalhada,total,amarela,20638
+0421,Direito,detalhada,total,parda,621473
+0421,Direito,detalhada,total,indigena,2900
+0421,Direito,detalhada,homens,total,1205788
+0421,Direito,detalhada,homens,branca,806302
+0421,Direito,detalhada,homens,preta,73447
+0421,Direito,detalhada,homens,amarela,9920
+0421,Direito,detalhada,homens,parda,314362
+0421,Direito,detalhada,homens,indigena,1520
+0421,Direito,detalhada,mulheres,total,1261733
+0421,Direito,detalhada,mulheres,branca,877523
+0421,Direito,detalhada,mulheres,preta,64745
+0421,Direito,detalhada,mulheres,amarela,10718
+0421,Direito,detalhada,mulheres,parda,307112
+0421,Direito,detalhada,mulheres,indigena,1380
+048,"Programas interdisciplinares e cursos gerais abrangendo negócios, administração e direito",especifica,total,total,1786
+048,"Programas interdisciplinares e cursos gerais abrangendo negócios, administração e direito",especifica,total,branca,1358
+048,"Programas interdisciplinares e cursos gerais abrangendo negócios, administração e direito",especifica,total,preta,87
+048,"Programas interdisciplinares e cursos gerais abrangendo negócios, administração e direito",especifica,total,amarela,0
+048,"Programas interdisciplinares e cursos gerais abrangendo negócios, administração e direito",especifica,total,parda,341
+048,"Programas interdisciplinares e cursos gerais abrangendo negócios, administração e direito",especifica,total,indigena,0
+048,"Programas interdisciplinares e cursos gerais abrangendo negócios, administração e direito",especifica,homens,total,1061
+048,"Programas interdisciplinares e cursos gerais abrangendo negócios, administração e direito",especifica,homens,branca,793
+048,"Programas interdisciplinares e cursos gerais abrangendo negócios, administração e direito",especifica,homens,preta,77
+048,"Programas interdisciplinares e cursos gerais abrangendo negócios, administração e direito",especifica,homens,amarela,0
+048,"Programas interdisciplinares e cursos gerais abrangendo negócios, administração e direito",especifica,homens,parda,191
+048,"Programas interdisciplinares e cursos gerais abrangendo negócios, administração e direito",especifica,homens,indigena,0
+048,"Programas interdisciplinares e cursos gerais abrangendo negócios, administração e direito",especifica,mulheres,total,725
+048,"Programas interdisciplinares e cursos gerais abrangendo negócios, administração e direito",especifica,mulheres,branca,566
+048,"Programas interdisciplinares e cursos gerais abrangendo negócios, administração e direito",especifica,mulheres,preta,10
+048,"Programas interdisciplinares e cursos gerais abrangendo negócios, administração e direito",especifica,mulheres,amarela,0
+048,"Programas interdisciplinares e cursos gerais abrangendo negócios, administração e direito",especifica,mulheres,parda,150
+048,"Programas interdisciplinares e cursos gerais abrangendo negócios, administração e direito",especifica,mulheres,indigena,0
+0488,"Programas interdisciplinares e cursos gerais abrangendo negócios, administração e direito",detalhada,total,total,1786
+0488,"Programas interdisciplinares e cursos gerais abrangendo negócios, administração e direito",detalhada,total,branca,1358
+0488,"Programas interdisciplinares e cursos gerais abrangendo negócios, administração e direito",detalhada,total,preta,87
+0488,"Programas interdisciplinares e cursos gerais abrangendo negócios, administração e direito",detalhada,total,amarela,0
+0488,"Programas interdisciplinares e cursos gerais abrangendo negócios, administração e direito",detalhada,total,parda,341
+0488,"Programas interdisciplinares e cursos gerais abrangendo negócios, administração e direito",detalhada,total,indigena,0
+0488,"Programas interdisciplinares e cursos gerais abrangendo negócios, administração e direito",detalhada,homens,total,1061
+0488,"Programas interdisciplinares e cursos gerais abrangendo negócios, administração e direito",detalhada,homens,branca,793
+0488,"Programas interdisciplinares e cursos gerais abrangendo negócios, administração e direito",detalhada,homens,preta,77
+0488,"Programas interdisciplinares e cursos gerais abrangendo negócios, administração e direito",detalhada,homens,amarela,0
+0488,"Programas interdisciplinares e cursos gerais abrangendo negócios, administração e direito",detalhada,homens,parda,191
+0488,"Programas interdisciplinares e cursos gerais abrangendo negócios, administração e direito",detalhada,homens,indigena,0
+0488,"Programas interdisciplinares e cursos gerais abrangendo negócios, administração e direito",detalhada,mulheres,total,725
+0488,"Programas interdisciplinares e cursos gerais abrangendo negócios, administração e direito",detalhada,mulheres,branca,566
+0488,"Programas interdisciplinares e cursos gerais abrangendo negócios, administração e direito",detalhada,mulheres,preta,10
+0488,"Programas interdisciplinares e cursos gerais abrangendo negócios, administração e direito",detalhada,mulheres,amarela,0
+0488,"Programas interdisciplinares e cursos gerais abrangendo negócios, administração e direito",detalhada,mulheres,parda,150
+0488,"Programas interdisciplinares e cursos gerais abrangendo negócios, administração e direito",detalhada,mulheres,indigena,0
+05,"Ciências naturais, matemática e estatística",geral,total,total,960347
+05,"Ciências naturais, matemática e estatística",geral,total,branca,585872
+05,"Ciências naturais, matemática e estatística",geral,total,preta,67588
+05,"Ciências naturais, matemática e estatística",geral,total,amarela,14142
+05,"Ciências naturais, matemática e estatística",geral,total,parda,290069
+05,"Ciências naturais, matemática e estatística",geral,total,indigena,2443
+05,"Ciências naturais, matemática e estatística",geral,homens,total,403590
+05,"Ciências naturais, matemática e estatística",geral,homens,branca,234878
+05,"Ciências naturais, matemática e estatística",geral,homens,preta,31684
+05,"Ciências naturais, matemática e estatística",geral,homens,amarela,5296
+05,"Ciências naturais, matemática e estatística",geral,homens,parda,130370
+05,"Ciências naturais, matemática e estatística",geral,homens,indigena,1244
+05,"Ciências naturais, matemática e estatística",geral,mulheres,total,556757
+05,"Ciências naturais, matemática e estatística",geral,mulheres,branca,350994
+05,"Ciências naturais, matemática e estatística",geral,mulheres,preta,35904
+05,"Ciências naturais, matemática e estatística",geral,mulheres,amarela,8845
+05,"Ciências naturais, matemática e estatística",geral,mulheres,parda,159699
+05,"Ciências naturais, matemática e estatística",geral,mulheres,indigena,1199
+051,Ciências biológicas e correlatas,especifica,total,total,430402
+051,Ciências biológicas e correlatas,especifica,total,branca,263096
+051,Ciências biológicas e correlatas,especifica,total,preta,29096
+051,Ciências biológicas e correlatas,especifica,total,amarela,5142
+051,Ciências biológicas e correlatas,especifica,total,parda,131924
+051,Ciências biológicas e correlatas,especifica,total,indigena,1071
+051,Ciências biológicas e correlatas,especifica,homens,total,126607
+051,Ciências biológicas e correlatas,especifica,homens,branca,75000
+051,Ciências biológicas e correlatas,especifica,homens,preta,9217
+051,Ciências biológicas e correlatas,especifica,homens,amarela,1348
+051,Ciências biológicas e correlatas,especifica,homens,parda,40644
+051,Ciências biológicas e correlatas,especifica,homens,indigena,379
+051,Ciências biológicas e correlatas,especifica,mulheres,total,303795
+051,Ciências biológicas e correlatas,especifica,mulheres,branca,188096
+051,Ciências biológicas e correlatas,especifica,mulheres,preta,19879
+051,Ciências biológicas e correlatas,especifica,mulheres,amarela,3794
+051,Ciências biológicas e correlatas,especifica,mulheres,parda,91280
+051,Ciências biológicas e correlatas,especifica,mulheres,indigena,692
+0511,Biologia,detalhada,total,total,411516
+0511,Biologia,detalhada,total,branca,250330
+0511,Biologia,detalhada,total,preta,28038
+0511,Biologia,detalhada,total,amarela,4691
+0511,Biologia,detalhada,total,parda,127320
+0511,Biologia,detalhada,total,indigena,1063
+0511,Biologia,detalhada,homens,total,117814
+0511,Biologia,detalhada,homens,branca,69151
+0511,Biologia,detalhada,homens,preta,8824
+0511,Biologia,detalhada,homens,amarela,1116
+0511,Biologia,detalhada,homens,parda,38332
+0511,Biologia,detalhada,homens,indigena,371
+0511,Biologia,detalhada,mulheres,total,293702
+0511,Biologia,detalhada,mulheres,branca,181179
+0511,Biologia,detalhada,mulheres,preta,19214
+0511,Biologia,detalhada,mulheres,amarela,3575
+0511,Biologia,detalhada,mulheres,parda,88988
+0511,Biologia,detalhada,mulheres,indigena,692
+0512,Bioquímica e biotecnologia,detalhada,total,total,18887
+0512,Bioquímica e biotecnologia,detalhada,total,branca,12766
+0512,Bioquímica e biotecnologia,detalhada,total,preta,1057
+0512,Bioquímica e biotecnologia,detalhada,total,amarela,451
+0512,Bioquímica e biotecnologia,detalhada,total,parda,4604
+0512,Bioquímica e biotecnologia,detalhada,total,indigena,8
+0512,Bioquímica e biotecnologia,detalhada,homens,total,8793
+0512,Bioquímica e biotecnologia,detalhada,homens,branca,5849
+0512,Bioquímica e biotecnologia,detalhada,homens,preta,392
+0512,Bioquímica e biotecnologia,detalhada,homens,amarela,232
+0512,Bioquímica e biotecnologia,detalhada,homens,parda,2312
+0512,Bioquímica e biotecnologia,detalhada,homens,indigena,8
+0512,Bioquímica e biotecnologia,detalhada,mulheres,total,10093
+0512,Bioquímica e biotecnologia,detalhada,mulheres,branca,6918
+0512,Bioquímica e biotecnologia,detalhada,mulheres,preta,665
+0512,Bioquímica e biotecnologia,detalhada,mulheres,amarela,219
+0512,Bioquímica e biotecnologia,detalhada,mulheres,parda,2292
+0512,Bioquímica e biotecnologia,detalhada,mulheres,indigena,0
+052,Meio ambiente,especifica,total,total,9208
+052,Meio ambiente,especifica,total,branca,5616
+052,Meio ambiente,especifica,total,preta,647
+052,Meio ambiente,especifica,total,amarela,111
+052,Meio ambiente,especifica,total,parda,2764
+052,Meio ambiente,especifica,total,indigena,69
+052,Meio ambiente,especifica,homens,total,3784
+052,Meio ambiente,especifica,homens,branca,2296
+052,Meio ambiente,especifica,homens,preta,306
+052,Meio ambiente,especifica,homens,amarela,45
+052,Meio ambiente,especifica,homens,parda,1115
+052,Meio ambiente,especifica,homens,indigena,23
+052,Meio ambiente,especifica,mulheres,total,5423
+052,Meio ambiente,especifica,mulheres,branca,3321
+052,Meio ambiente,especifica,mulheres,preta,341
+052,Meio ambiente,especifica,mulheres,amarela,66
+052,Meio ambiente,especifica,mulheres,parda,1649
+052,Meio ambiente,especifica,mulheres,indigena,46
+0521,Ciências ambientais,detalhada,total,total,9208
+0521,Ciências ambientais,detalhada,total,branca,5616
+0521,Ciências ambientais,detalhada,total,preta,647
+0521,Ciências ambientais,detalhada,total,amarela,111
+0521,Ciências ambientais,detalhada,total,parda,2764
+0521,Ciências ambientais,detalhada,total,indigena,69
+0521,Ciências ambientais,detalhada,homens,total,3784
+0521,Ciências ambientais,detalhada,homens,branca,2296
+0521,Ciências ambientais,detalhada,homens,preta,306
+0521,Ciências ambientais,detalhada,homens,amarela,45
+0521,Ciências ambientais,detalhada,homens,parda,1115
+0521,Ciências ambientais,detalhada,homens,indigena,23
+0521,Ciências ambientais,detalhada,mulheres,total,5423
+0521,Ciências ambientais,detalhada,mulheres,branca,3321
+0521,Ciências ambientais,detalhada,mulheres,preta,341
+0521,Ciências ambientais,detalhada,mulheres,amarela,66
+0521,Ciências ambientais,detalhada,mulheres,parda,1649
+0521,Ciências ambientais,detalhada,mulheres,indigena,46
+053,Ciências físicas,especifica,total,total,240128
+053,Ciências físicas,especifica,total,branca,153202
+053,Ciências físicas,especifica,total,preta,16506
+053,Ciências físicas,especifica,total,amarela,4630
+053,Ciências físicas,especifica,total,parda,65452
+053,Ciências físicas,especifica,total,indigena,278
+053,Ciências físicas,especifica,homens,total,135929
+053,Ciências físicas,especifica,homens,branca,84651
+053,Ciências físicas,especifica,homens,preta,9982
+053,Ciências físicas,especifica,homens,amarela,2351
+053,Ciências físicas,especifica,homens,parda,38703
+053,Ciências físicas,especifica,homens,indigena,183
+053,Ciências físicas,especifica,mulheres,total,104199
+053,Ciências físicas,especifica,mulheres,branca,68551
+053,Ciências físicas,especifica,mulheres,preta,6524
+053,Ciências físicas,especifica,mulheres,amarela,2279
+053,Ciências físicas,especifica,mulheres,parda,26749
+053,Ciências físicas,especifica,mulheres,indigena,96
+0531,Química,detalhada,total,total,148457
+0531,Química,detalhada,total,branca,94544
+0531,Química,detalhada,total,preta,10366
+0531,Química,detalhada,total,amarela,2674
+0531,Química,detalhada,total,parda,40694
+0531,Química,detalhada,total,indigena,142
+0531,Química,detalhada,homens,total,74131
+0531,Química,detalhada,homens,branca,46198
+0531,Química,detalhada,homens,preta,5544
+0531,Química,detalhada,homens,amarela,1105
+0531,Química,detalhada,homens,parda,21134
+0531,Química,detalhada,homens,indigena,112
+0531,Química,detalhada,mulheres,total,74327
+0531,Química,detalhada,mulheres,branca,48345
+0531,Química,detalhada,mulheres,preta,4822
+0531,Química,detalhada,mulheres,amarela,1569
+0531,Química,detalhada,mulheres,parda,19560
+0531,Química,detalhada,mulheres,indigena,30
+0532,Ciências da terra,detalhada,total,total,35656
+0532,Ciências da terra,detalhada,total,branca,23705
+0532,Ciências da terra,detalhada,total,preta,2137
+0532,Ciências da terra,detalhada,total,amarela,683
+0532,Ciências da terra,detalhada,total,parda,9114
+0532,Ciências da terra,detalhada,total,indigena,16
+0532,Ciências da terra,detalhada,homens,total,23771
+0532,Ciências da terra,detalhada,homens,branca,15638
+0532,Ciências da terra,detalhada,homens,preta,1425
+0532,Ciências da terra,detalhada,homens,amarela,411
+0532,Ciências da terra,detalhada,homens,parda,6297
+0532,Ciências da terra,detalhada,homens,indigena,0
+0532,Ciências da terra,detalhada,mulheres,total,11885
+0532,Ciências da terra,detalhada,mulheres,branca,8067
+0532,Ciências da terra,detalhada,mulheres,preta,713
+0532,Ciências da terra,detalhada,mulheres,amarela,272
+0532,Ciências da terra,detalhada,mulheres,parda,2817
+0532,Ciências da terra,detalhada,mulheres,indigena,16
+0533,Física,detalhada,total,total,56015
+0533,Física,detalhada,total,branca,34954
+0533,Física,detalhada,total,preta,4002
+0533,Física,detalhada,total,amarela,1272
+0533,Física,detalhada,total,parda,15644
+0533,Física,detalhada,total,indigena,121
+0533,Física,detalhada,homens,total,38028
+0533,Física,detalhada,homens,branca,22815
+0533,Física,detalhada,homens,preta,3014
+0533,Física,detalhada,homens,amarela,834
+0533,Física,detalhada,homens,parda,11272
+0533,Física,detalhada,homens,indigena,71
+0533,Física,detalhada,mulheres,total,17987
+0533,Física,detalhada,mulheres,branca,12138
+0533,Física,detalhada,mulheres,preta,988
+0533,Física,detalhada,mulheres,amarela,438
+0533,Física,detalhada,mulheres,parda,4372
+0533,Física,detalhada,mulheres,indigena,50
+054,Matemática e estatística,especifica,total,total,260597
+054,Matemática e estatística,especifica,total,branca,152501
+054,Matemática e estatística,especifica,total,preta,19621
+054,Matemática e estatística,especifica,total,amarela,3884
+054,Matemática e estatística,especifica,total,parda,83749
+054,Matemática e estatística,especifica,total,indigena,742
+054,Matemática e estatística,especifica,homens,total,124742
+054,Matemática e estatística,especifica,homens,branca,66071
+054,Matemática e estatística,especifica,homens,preta,11045
+054,Matemática e estatística,especifica,homens,amarela,1303
+054,Matemática e estatística,especifica,homens,parda,45810
+054,Matemática e estatística,especifica,homens,indigena,475
+054,Matemática e estatística,especifica,mulheres,total,135855
+054,Matemática e estatística,especifica,mulheres,branca,86431
+054,Matemática e estatística,especifica,mulheres,preta,8576
+054,Matemática e estatística,especifica,mulheres,amarela,2581
+054,Matemática e estatística,especifica,mulheres,parda,37939
+054,Matemática e estatística,especifica,mulheres,indigena,267
+0541,Matemática,detalhada,total,total,239285
+0541,Matemática,detalhada,total,branca,138268
+0541,Matemática,detalhada,total,preta,18065
+0541,Matemática,detalhada,total,amarela,3305
+0541,Matemática,detalhada,total,parda,78805
+0541,Matemática,detalhada,total,indigena,742
+0541,Matemática,detalhada,homens,total,113523
+0541,Matemática,detalhada,homens,branca,58869
+0541,Matemática,detalhada,homens,preta,10169
+0541,Matemática,detalhada,homens,amarela,974
+0541,Matemática,detalhada,homens,parda,42998
+0541,Matemática,detalhada,homens,indigena,475
+0541,Matemática,detalhada,mulheres,total,125761
+0541,Matemática,detalhada,mulheres,branca,79399
+0541,Matemática,detalhada,mulheres,preta,7896
+0541,Matemática,detalhada,mulheres,amarela,2331
+0541,Matemática,detalhada,mulheres,parda,35807
+0541,Matemática,detalhada,mulheres,indigena,267
+0542,Estatística,detalhada,total,total,21312
+0542,Estatística,detalhada,total,branca,14233
+0542,Estatística,detalhada,total,preta,1556
+0542,Estatística,detalhada,total,amarela,579
+0542,Estatística,detalhada,total,parda,4944
+0542,Estatística,detalhada,total,indigena,0
+0542,Estatística,detalhada,homens,total,11219
+0542,Estatística,detalhada,homens,branca,7202
+0542,Estatística,detalhada,homens,preta,876
+0542,Estatística,detalhada,homens,amarela,329
+0542,Estatística,detalhada,homens,parda,2812
+0542,Estatística,detalhada,homens,indigena,0
+0542,Estatística,detalhada,mulheres,total,10094
+0542,Estatística,detalhada,mulheres,branca,7031
+0542,Estatística,detalhada,mulheres,preta,680
+0542,Estatística,detalhada,mulheres,amarela,250
+0542,Estatística,detalhada,mulheres,parda,2132
+0542,Estatística,detalhada,mulheres,indigena,0
+058,"Programas interdisciplinares e cursos gerais abrangendo ciências naturais, matemática e estatística",especifica,total,total,20012
+058,"Programas interdisciplinares e cursos gerais abrangendo ciências naturais, matemática e estatística",especifica,total,branca,11456
+058,"Programas interdisciplinares e cursos gerais abrangendo ciências naturais, matemática e estatística",especifica,total,preta,1718
+058,"Programas interdisciplinares e cursos gerais abrangendo ciências naturais, matemática e estatística",especifica,total,amarela,375
+058,"Programas interdisciplinares e cursos gerais abrangendo ciências naturais, matemática e estatística",especifica,total,parda,6180
+058,"Programas interdisciplinares e cursos gerais abrangendo ciências naturais, matemática e estatística",especifica,total,indigena,283
+058,"Programas interdisciplinares e cursos gerais abrangendo ciências naturais, matemática e estatística",especifica,homens,total,12527
+058,"Programas interdisciplinares e cursos gerais abrangendo ciências naturais, matemática e estatística",especifica,homens,branca,6861
+058,"Programas interdisciplinares e cursos gerais abrangendo ciências naturais, matemática e estatística",especifica,homens,preta,1134
+058,"Programas interdisciplinares e cursos gerais abrangendo ciências naturais, matemática e estatística",especifica,homens,amarela,249
+058,"Programas interdisciplinares e cursos gerais abrangendo ciências naturais, matemática e estatística",especifica,homens,parda,4099
+058,"Programas interdisciplinares e cursos gerais abrangendo ciências naturais, matemática e estatística",especifica,homens,indigena,184
+058,"Programas interdisciplinares e cursos gerais abrangendo ciências naturais, matemática e estatística",especifica,mulheres,total,7484
+058,"Programas interdisciplinares e cursos gerais abrangendo ciências naturais, matemática e estatística",especifica,mulheres,branca,4595
+058,"Programas interdisciplinares e cursos gerais abrangendo ciências naturais, matemática e estatística",especifica,mulheres,preta,584
+058,"Programas interdisciplinares e cursos gerais abrangendo ciências naturais, matemática e estatística",especifica,mulheres,amarela,125
+058,"Programas interdisciplinares e cursos gerais abrangendo ciências naturais, matemática e estatística",especifica,mulheres,parda,2081
+058,"Programas interdisciplinares e cursos gerais abrangendo ciências naturais, matemática e estatística",especifica,mulheres,indigena,99
+0588,"Programas interdisciplinares e cursos gerais abrangendo ciências naturais, matemática e estatística",detalhada,total,total,20012
+0588,"Programas interdisciplinares e cursos gerais abrangendo ciências naturais, matemática e estatística",detalhada,total,branca,11456
+0588,"Programas interdisciplinares e cursos gerais abrangendo ciências naturais, matemática e estatística",detalhada,total,preta,1718
+0588,"Programas interdisciplinares e cursos gerais abrangendo ciências naturais, matemática e estatística",detalhada,total,amarela,375
+0588,"Programas interdisciplinares e cursos gerais abrangendo ciências naturais, matemática e estatística",detalhada,total,parda,6180
+0588,"Programas interdisciplinares e cursos gerais abrangendo ciências naturais, matemática e estatística",detalhada,total,indigena,283
+0588,"Programas interdisciplinares e cursos gerais abrangendo ciências naturais, matemática e estatística",detalhada,homens,total,12527
+0588,"Programas interdisciplinares e cursos gerais abrangendo ciências naturais, matemática e estatística",detalhada,homens,branca,6861
+0588,"Programas interdisciplinares e cursos gerais abrangendo ciências naturais, matemática e estatística",detalhada,homens,preta,1134
+0588,"Programas interdisciplinares e cursos gerais abrangendo ciências naturais, matemática e estatística",detalhada,homens,amarela,249
+0588,"Programas interdisciplinares e cursos gerais abrangendo ciências naturais, matemática e estatística",detalhada,homens,parda,4099
+0588,"Programas interdisciplinares e cursos gerais abrangendo ciências naturais, matemática e estatística",detalhada,homens,indigena,184
+0588,"Programas interdisciplinares e cursos gerais abrangendo ciências naturais, matemática e estatística",detalhada,mulheres,total,7484
+0588,"Programas interdisciplinares e cursos gerais abrangendo ciências naturais, matemática e estatística",detalhada,mulheres,branca,4595
+0588,"Programas interdisciplinares e cursos gerais abrangendo ciências naturais, matemática e estatística",detalhada,mulheres,preta,584
+0588,"Programas interdisciplinares e cursos gerais abrangendo ciências naturais, matemática e estatística",detalhada,mulheres,amarela,125
+0588,"Programas interdisciplinares e cursos gerais abrangendo ciências naturais, matemática e estatística",detalhada,mulheres,parda,2081
+0588,"Programas interdisciplinares e cursos gerais abrangendo ciências naturais, matemática e estatística",detalhada,mulheres,indigena,99
+06,Computação e Tecnologias da Informação e Comunicação (TIC),geral,total,total,817628
+06,Computação e Tecnologias da Informação e Comunicação (TIC),geral,total,branca,523514
+06,Computação e Tecnologias da Informação e Comunicação (TIC),geral,total,preta,55009
+06,Computação e Tecnologias da Informação e Comunicação (TIC),geral,total,amarela,16543
+06,Computação e Tecnologias da Informação e Comunicação (TIC),geral,total,parda,221394
+06,Computação e Tecnologias da Informação e Comunicação (TIC),geral,total,indigena,914
+06,Computação e Tecnologias da Informação e Comunicação (TIC),geral,homens,total,661696
+06,Computação e Tecnologias da Informação e Comunicação (TIC),geral,homens,branca,421556
+06,Computação e Tecnologias da Informação e Comunicação (TIC),geral,homens,preta,44906
+06,Computação e Tecnologias da Informação e Comunicação (TIC),geral,homens,amarela,11756
+06,Computação e Tecnologias da Informação e Comunicação (TIC),geral,homens,parda,182627
+06,Computação e Tecnologias da Informação e Comunicação (TIC),geral,homens,indigena,653
+06,Computação e Tecnologias da Informação e Comunicação (TIC),geral,mulheres,total,155932
+06,Computação e Tecnologias da Informação e Comunicação (TIC),geral,mulheres,branca,101958
+06,Computação e Tecnologias da Informação e Comunicação (TIC),geral,mulheres,preta,10103
+06,Computação e Tecnologias da Informação e Comunicação (TIC),geral,mulheres,amarela,4788
+06,Computação e Tecnologias da Informação e Comunicação (TIC),geral,mulheres,parda,38767
+06,Computação e Tecnologias da Informação e Comunicação (TIC),geral,mulheres,indigena,261
+061,Computação e Tecnologias da Informação e Comunicação (TIC),especifica,total,total,817202
+061,Computação e Tecnologias da Informação e Comunicação (TIC),especifica,total,branca,523242
+061,Computação e Tecnologias da Informação e Comunicação (TIC),especifica,total,preta,54966
+061,Computação e Tecnologias da Informação e Comunicação (TIC),especifica,total,amarela,16543
+061,Computação e Tecnologias da Informação e Comunicação (TIC),especifica,total,parda,221283
+061,Computação e Tecnologias da Informação e Comunicação (TIC),especifica,total,indigena,914
+061,Computação e Tecnologias da Informação e Comunicação (TIC),especifica,homens,total,661416
+061,Computação e Tecnologias da Informação e Comunicação (TIC),especifica,homens,branca,421394
+061,Computação e Tecnologias da Informação e Comunicação (TIC),especifica,homens,preta,44863
+061,Computação e Tecnologias da Informação e Comunicação (TIC),especifica,homens,amarela,11756
+061,Computação e Tecnologias da Informação e Comunicação (TIC),especifica,homens,parda,182551
+061,Computação e Tecnologias da Informação e Comunicação (TIC),especifica,homens,indigena,653
+061,Computação e Tecnologias da Informação e Comunicação (TIC),especifica,mulheres,total,155786
+061,Computação e Tecnologias da Informação e Comunicação (TIC),especifica,mulheres,branca,101848
+061,Computação e Tecnologias da Informação e Comunicação (TIC),especifica,mulheres,preta,10103
+061,Computação e Tecnologias da Informação e Comunicação (TIC),especifica,mulheres,amarela,4788
+061,Computação e Tecnologias da Informação e Comunicação (TIC),especifica,mulheres,parda,38731
+061,Computação e Tecnologias da Informação e Comunicação (TIC),especifica,mulheres,indigena,261
+0612,Infraestrutura e gestão de TIC,detalhada,total,total,152999
+0612,Infraestrutura e gestão de TIC,detalhada,total,branca,97515
+0612,Infraestrutura e gestão de TIC,detalhada,total,preta,11548
+0612,Infraestrutura e gestão de TIC,detalhada,total,amarela,2170
+0612,Infraestrutura e gestão de TIC,detalhada,total,parda,41497
+0612,Infraestrutura e gestão de TIC,detalhada,total,indigena,194
+0612,Infraestrutura e gestão de TIC,detalhada,homens,total,127856
+0612,Infraestrutura e gestão de TIC,detalhada,homens,branca,80908
+0612,Infraestrutura e gestão de TIC,detalhada,homens,preta,9951
+0612,Infraestrutura e gestão de TIC,detalhada,homens,amarela,1638
+0612,Infraestrutura e gestão de TIC,detalhada,homens,parda,35203
+0612,Infraestrutura e gestão de TIC,detalhada,homens,indigena,105
+0612,Infraestrutura e gestão de TIC,detalhada,mulheres,total,25143
+0612,Infraestrutura e gestão de TIC,detalhada,mulheres,branca,16607
+0612,Infraestrutura e gestão de TIC,detalhada,mulheres,preta,1597
+0612,Infraestrutura e gestão de TIC,detalhada,mulheres,amarela,532
+0612,Infraestrutura e gestão de TIC,detalhada,mulheres,parda,6293
+0612,Infraestrutura e gestão de TIC,detalhada,mulheres,indigena,89
+0613,Produção de software,detalhada,total,total,8053
+0613,Produção de software,detalhada,total,branca,5174
+0613,Produção de software,detalhada,total,preta,506
+0613,Produção de software,detalhada,total,amarela,103
+0613,Produção de software,detalhada,total,parda,2260
+0613,Produção de software,detalhada,total,indigena,9
+0613,Produção de software,detalhada,homens,total,6559
+0613,Produção de software,detalhada,homens,branca,4132
+0613,Produção de software,detalhada,homens,preta,408
+0613,Produção de software,detalhada,homens,amarela,87
+0613,Produção de software,detalhada,homens,parda,1923
+0613,Produção de software,detalhada,homens,indigena,9
+0613,Produção de software,detalhada,mulheres,total,1494
+0613,Produção de software,detalhada,mulheres,branca,1042
+0613,Produção de software,detalhada,mulheres,preta,98
+0613,Produção de software,detalhada,mulheres,amarela,17
+0613,Produção de software,detalhada,mulheres,parda,338
+0613,Produção de software,detalhada,mulheres,indigena,0
+0614,Ciência da computação,detalhada,total,total,274862
+0614,Ciência da computação,detalhada,total,branca,181592
+0614,Ciência da computação,detalhada,total,preta,15996
+0614,Ciência da computação,detalhada,total,amarela,6595
+0614,Ciência da computação,detalhada,total,parda,70302
+0614,Ciência da computação,detalhada,total,indigena,278
+0614,Ciência da computação,detalhada,homens,total,218805
+0614,Ciência da computação,detalhada,homens,branca,144787
+0614,Ciência da computação,detalhada,homens,preta,12412
+0614,Ciência da computação,detalhada,homens,amarela,4804
+0614,Ciência da computação,detalhada,homens,parda,56508
+0614,Ciência da computação,detalhada,homens,indigena,206
+0614,Ciência da computação,detalhada,mulheres,total,56057
+0614,Ciência da computação,detalhada,mulheres,branca,36805
+0614,Ciência da computação,detalhada,mulheres,preta,3585
+0614,Ciência da computação,detalhada,mulheres,amarela,1791
+0614,Ciência da computação,detalhada,mulheres,parda,13794
+0614,Ciência da computação,detalhada,mulheres,indigena,72
+0615,Gestão e desenvolvimento de sistemas de informação,detalhada,total,total,374765
+0615,Gestão e desenvolvimento de sistemas de informação,detalhada,total,branca,234698
+0615,Gestão e desenvolvimento de sistemas de informação,detalhada,total,preta,26477
+0615,Gestão e desenvolvimento de sistemas de informação,detalhada,total,amarela,7420
+0615,Gestão e desenvolvimento de sistemas de informação,detalhada,total,parda,105662
+0615,Gestão e desenvolvimento de sistemas de informação,detalhada,total,indigena,427
+0615,Gestão e desenvolvimento de sistemas de informação,detalhada,homens,total,303548
+0615,Gestão e desenvolvimento de sistemas de informação,detalhada,homens,branca,188573
+0615,Gestão e desenvolvimento de sistemas de informação,detalhada,homens,preta,21792
+0615,Gestão e desenvolvimento de sistemas de informação,detalhada,homens,amarela,5044
+0615,Gestão e desenvolvimento de sistemas de informação,detalhada,homens,parda,87747
+0615,Gestão e desenvolvimento de sistemas de informação,detalhada,homens,indigena,332
+0615,Gestão e desenvolvimento de sistemas de informação,detalhada,mulheres,total,71217
+0615,Gestão e desenvolvimento de sistemas de informação,detalhada,mulheres,branca,46124
+0615,Gestão e desenvolvimento de sistemas de informação,detalhada,mulheres,preta,4685
+0615,Gestão e desenvolvimento de sistemas de informação,detalhada,mulheres,amarela,2376
+0615,Gestão e desenvolvimento de sistemas de informação,detalhada,mulheres,parda,17915
+0615,Gestão e desenvolvimento de sistemas de informação,detalhada,mulheres,indigena,96
+0616,Desenvolvimento de sistemas que integram software e hardware,detalhada,total,total,0
+0616,Desenvolvimento de sistemas que integram software e hardware,detalhada,total,branca,0
+0616,Desenvolvimento de sistemas que integram software e hardware,detalhada,total,preta,0
+0616,Desenvolvimento de sistemas que integram software e hardware,detalhada,total,amarela,0
+0616,Desenvolvimento de sistemas que integram software e hardware,detalhada,total,parda,0
+0616,Desenvolvimento de sistemas que integram software e hardware,detalhada,total,indigena,0
+0616,Desenvolvimento de sistemas que integram software e hardware,detalhada,homens,total,0
+0616,Desenvolvimento de sistemas que integram software e hardware,detalhada,homens,branca,0
+0616,Desenvolvimento de sistemas que integram software e hardware,detalhada,homens,preta,0
+0616,Desenvolvimento de sistemas que integram software e hardware,detalhada,homens,amarela,0
+0616,Desenvolvimento de sistemas que integram software e hardware,detalhada,homens,parda,0
+0616,Desenvolvimento de sistemas que integram software e hardware,detalhada,homens,indigena,0
+0616,Desenvolvimento de sistemas que integram software e hardware,detalhada,mulheres,total,0
+0616,Desenvolvimento de sistemas que integram software e hardware,detalhada,mulheres,branca,0
+0616,Desenvolvimento de sistemas que integram software e hardware,detalhada,mulheres,preta,0
+0616,Desenvolvimento de sistemas que integram software e hardware,detalhada,mulheres,amarela,0
+0616,Desenvolvimento de sistemas que integram software e hardware,detalhada,mulheres,parda,0
+0616,Desenvolvimento de sistemas que integram software e hardware,detalhada,mulheres,indigena,0
+0617,Soluções computacionais para domínios específicos,detalhada,total,total,6524
+0617,Soluções computacionais para domínios específicos,detalhada,total,branca,4263
+0617,Soluções computacionais para domínios específicos,detalhada,total,preta,439
+0617,Soluções computacionais para domínios específicos,detalhada,total,amarela,255
+0617,Soluções computacionais para domínios específicos,detalhada,total,parda,1562
+0617,Soluções computacionais para domínios específicos,detalhada,total,indigena,5
+0617,Soluções computacionais para domínios específicos,detalhada,homens,total,4648
+0617,Soluções computacionais para domínios específicos,detalhada,homens,branca,2994
+0617,Soluções computacionais para domínios específicos,detalhada,homens,preta,300
+0617,Soluções computacionais para domínios específicos,detalhada,homens,amarela,184
+0617,Soluções computacionais para domínios específicos,detalhada,homens,parda,1170
+0617,Soluções computacionais para domínios específicos,detalhada,homens,indigena,0
+0617,Soluções computacionais para domínios específicos,detalhada,mulheres,total,1876
+0617,Soluções computacionais para domínios específicos,detalhada,mulheres,branca,1269
+0617,Soluções computacionais para domínios específicos,detalhada,mulheres,preta,138
+0617,Soluções computacionais para domínios específicos,detalhada,mulheres,amarela,72
+0617,Soluções computacionais para domínios específicos,detalhada,mulheres,parda,392
+0617,Soluções computacionais para domínios específicos,detalhada,mulheres,indigena,5
+068,Programas interdisciplinares e cursos gerais abrangendo computação e Tecnologias da Informação e Comunicação (TIC),especifica,total,total,426
+068,Programas interdisciplinares e cursos gerais abrangendo computação e Tecnologias da Informação e Comunicação (TIC),especifica,total,branca,272
+068,Programas interdisciplinares e cursos gerais abrangendo computação e Tecnologias da Informação e Comunicação (TIC),especifica,total,preta,43
+068,Programas interdisciplinares e cursos gerais abrangendo computação e Tecnologias da Informação e Comunicação (TIC),especifica,total,amarela,0
+068,Programas interdisciplinares e cursos gerais abrangendo computação e Tecnologias da Informação e Comunicação (TIC),especifica,total,parda,111
+068,Programas interdisciplinares e cursos gerais abrangendo computação e Tecnologias da Informação e Comunicação (TIC),especifica,total,indigena,0
+068,Programas interdisciplinares e cursos gerais abrangendo computação e Tecnologias da Informação e Comunicação (TIC),especifica,homens,total,280
+068,Programas interdisciplinares e cursos gerais abrangendo computação e Tecnologias da Informação e Comunicação (TIC),especifica,homens,branca,162
+068,Programas interdisciplinares e cursos gerais abrangendo computação e Tecnologias da Informação e Comunicação (TIC),especifica,homens,preta,43
+068,Programas interdisciplinares e cursos gerais abrangendo computação e Tecnologias da Informação e Comunicação (TIC),especifica,homens,amarela,0
+068,Programas interdisciplinares e cursos gerais abrangendo computação e Tecnologias da Informação e Comunicação (TIC),especifica,homens,parda,75
+068,Programas interdisciplinares e cursos gerais abrangendo computação e Tecnologias da Informação e Comunicação (TIC),especifica,homens,indigena,0
+068,Programas interdisciplinares e cursos gerais abrangendo computação e Tecnologias da Informação e Comunicação (TIC),especifica,mulheres,total,146
+068,Programas interdisciplinares e cursos gerais abrangendo computação e Tecnologias da Informação e Comunicação (TIC),especifica,mulheres,branca,110
+068,Programas interdisciplinares e cursos gerais abrangendo computação e Tecnologias da Informação e Comunicação (TIC),especifica,mulheres,preta,0
+068,Programas interdisciplinares e cursos gerais abrangendo computação e Tecnologias da Informação e Comunicação (TIC),especifica,mulheres,amarela,0
+068,Programas interdisciplinares e cursos gerais abrangendo computação e Tecnologias da Informação e Comunicação (TIC),especifica,mulheres,parda,36
+068,Programas interdisciplinares e cursos gerais abrangendo computação e Tecnologias da Informação e Comunicação (TIC),especifica,mulheres,indigena,0
+0688,Programas interdisciplinares e cursos gerais abrangendo computação e Tecnologias da Informação e Comunicação (TIC),detalhada,total,total,426
+0688,Programas interdisciplinares e cursos gerais abrangendo computação e Tecnologias da Informação e Comunicação (TIC),detalhada,total,branca,272
+0688,Programas interdisciplinares e cursos gerais abrangendo computação e Tecnologias da Informação e Comunicação (TIC),detalhada,total,preta,43
+0688,Programas interdisciplinares e cursos gerais abrangendo computação e Tecnologias da Informação e Comunicação (TIC),detalhada,total,amarela,0
+0688,Programas interdisciplinares e cursos gerais abrangendo computação e Tecnologias da Informação e Comunicação (TIC),detalhada,total,parda,111
+0688,Programas interdisciplinares e cursos gerais abrangendo computação e Tecnologias da Informação e Comunicação (TIC),detalhada,total,indigena,0
+0688,Programas interdisciplinares e cursos gerais abrangendo computação e Tecnologias da Informação e Comunicação (TIC),detalhada,homens,total,280
+0688,Programas interdisciplinares e cursos gerais abrangendo computação e Tecnologias da Informação e Comunicação (TIC),detalhada,homens,branca,162
+0688,Programas interdisciplinares e cursos gerais abrangendo computação e Tecnologias da Informação e Comunicação (TIC),detalhada,homens,preta,43
+0688,Programas interdisciplinares e cursos gerais abrangendo computação e Tecnologias da Informação e Comunicação (TIC),detalhada,homens,amarela,0
+0688,Programas interdisciplinares e cursos gerais abrangendo computação e Tecnologias da Informação e Comunicação (TIC),detalhada,homens,parda,75
+0688,Programas interdisciplinares e cursos gerais abrangendo computação e Tecnologias da Informação e Comunicação (TIC),detalhada,homens,indigena,0
+0688,Programas interdisciplinares e cursos gerais abrangendo computação e Tecnologias da Informação e Comunicação (TIC),detalhada,mulheres,total,146
+0688,Programas interdisciplinares e cursos gerais abrangendo computação e Tecnologias da Informação e Comunicação (TIC),detalhada,mulheres,branca,110
+0688,Programas interdisciplinares e cursos gerais abrangendo computação e Tecnologias da Informação e Comunicação (TIC),detalhada,mulheres,preta,0
+0688,Programas interdisciplinares e cursos gerais abrangendo computação e Tecnologias da Informação e Comunicação (TIC),detalhada,mulheres,amarela,0
+0688,Programas interdisciplinares e cursos gerais abrangendo computação e Tecnologias da Informação e Comunicação (TIC),detalhada,mulheres,parda,36
+0688,Programas interdisciplinares e cursos gerais abrangendo computação e Tecnologias da Informação e Comunicação (TIC),detalhada,mulheres,indigena,0
+07,"Engenharia, produção e construção",geral,total,total,2371066
+07,"Engenharia, produção e construção",geral,total,branca,1616078
+07,"Engenharia, produção e construção",geral,total,preta,126771
+07,"Engenharia, produção e construção",geral,total,amarela,48238
+07,"Engenharia, produção e construção",geral,total,parda,577004
+07,"Engenharia, produção e construção",geral,total,indigena,2302
+07,"Engenharia, produção e construção",geral,homens,total,1685136
+07,"Engenharia, produção e construção",geral,homens,branca,1144724
+07,"Engenharia, produção e construção",geral,homens,preta,92816
+07,"Engenharia, produção e construção",geral,homens,amarela,36000
+07,"Engenharia, produção e construção",geral,homens,parda,409407
+07,"Engenharia, produção e construção",geral,homens,indigena,1689
+07,"Engenharia, produção e construção",geral,mulheres,total,685930
+07,"Engenharia, produção e construção",geral,mulheres,branca,471354
+07,"Engenharia, produção e construção",geral,mulheres,preta,33955
+07,"Engenharia, produção e construção",geral,mulheres,amarela,12238
+07,"Engenharia, produção e construção",geral,mulheres,parda,167597
+07,"Engenharia, produção e construção",geral,mulheres,indigena,614
+071,Engenharia e profissões correlatas,especifica,total,total,1006265
+071,Engenharia e profissões correlatas,especifica,total,branca,675507
+071,Engenharia e profissões correlatas,especifica,total,preta,60168
+071,Engenharia e profissões correlatas,especifica,total,amarela,23474
+071,Engenharia e profissões correlatas,especifica,total,parda,245608
+071,Engenharia e profissões correlatas,especifica,total,indigena,1197
+071,Engenharia e profissões correlatas,especifica,homens,total,814975
+071,Engenharia e profissões correlatas,especifica,homens,branca,550715
+071,Engenharia e profissões correlatas,especifica,homens,preta,48340
+071,Engenharia e profissões correlatas,especifica,homens,amarela,19589
+071,Engenharia e profissões correlatas,especifica,homens,parda,195148
+071,Engenharia e profissões correlatas,especifica,homens,indigena,952
+071,Engenharia e profissões correlatas,especifica,mulheres,total,191291
+071,Engenharia e profissões correlatas,especifica,mulheres,branca,124793
+071,Engenharia e profissões correlatas,especifica,mulheres,preta,11828
+071,Engenharia e profissões correlatas,especifica,mulheres,amarela,3885
+071,Engenharia e profissões correlatas,especifica,mulheres,parda,50461
+071,Engenharia e profissões correlatas,especifica,mulheres,indigena,245
+0711,Engenharia química e de processos,detalhada,total,total,88988
+0711,Engenharia química e de processos,detalhada,total,branca,66818
+0711,Engenharia química e de processos,detalhada,total,preta,3664
+0711,Engenharia química e de processos,detalhada,total,amarela,2556
+0711,Engenharia química e de processos,detalhada,total,parda,15863
+0711,Engenharia química e de processos,detalhada,total,indigena,41
+0711,Engenharia química e de processos,detalhada,homens,total,48818
+0711,Engenharia química e de processos,detalhada,homens,branca,36553
+0711,Engenharia química e de processos,detalhada,homens,preta,2072
+0711,Engenharia química e de processos,detalhada,homens,amarela,1196
+0711,Engenharia química e de processos,detalhada,homens,parda,8957
+0711,Engenharia química e de processos,detalhada,homens,indigena,41
+0711,Engenharia química e de processos,detalhada,mulheres,total,40170
+0711,Engenharia química e de processos,detalhada,mulheres,branca,30265
+0711,Engenharia química e de processos,detalhada,mulheres,preta,1593
+0711,Engenharia química e de processos,detalhada,mulheres,amarela,1360
+0711,Engenharia química e de processos,detalhada,mulheres,parda,6906
+0711,Engenharia química e de processos,detalhada,mulheres,indigena,0
+0712,Tecnologia de proteção ambiental,detalhada,total,total,158631
+0712,Tecnologia de proteção ambiental,detalhada,total,branca,92931
+0712,Tecnologia de proteção ambiental,detalhada,total,preta,12292
+0712,Tecnologia de proteção ambiental,detalhada,total,amarela,1718
+0712,Tecnologia de proteção ambiental,detalhada,total,parda,51190
+0712,Tecnologia de proteção ambiental,detalhada,total,indigena,456
+0712,Tecnologia de proteção ambiental,detalhada,homens,total,85853
+0712,Tecnologia de proteção ambiental,detalhada,homens,branca,49993
+0712,Tecnologia de proteção ambiental,detalhada,homens,preta,6799
+0712,Tecnologia de proteção ambiental,detalhada,homens,amarela,1016
+0712,Tecnologia de proteção ambiental,detalhada,homens,parda,27729
+0712,Tecnologia de proteção ambiental,detalhada,homens,indigena,272
+0712,Tecnologia de proteção ambiental,detalhada,mulheres,total,72778
+0712,Tecnologia de proteção ambiental,detalhada,mulheres,branca,42938
+0712,Tecnologia de proteção ambiental,detalhada,mulheres,preta,5493
+0712,Tecnologia de proteção ambiental,detalhada,mulheres,amarela,702
+0712,Tecnologia de proteção ambiental,detalhada,mulheres,parda,23461
+0712,Tecnologia de proteção ambiental,detalhada,mulheres,indigena,184
+0713,Eletricidade e energia,detalhada,total,total,242638
+0713,Eletricidade e energia,detalhada,total,branca,158926
+0713,Eletricidade e energia,detalhada,total,preta,16604
+0713,Eletricidade e energia,detalhada,total,amarela,6669
+0713,Eletricidade e energia,detalhada,total,parda,60164
+0713,Eletricidade e energia,detalhada,total,indigena,226
+0713,Eletricidade e energia,detalhada,homens,total,219915
+0713,Eletricidade e energia,detalhada,homens,branca,143866
+0713,Eletricidade e energia,detalhada,homens,preta,14961
+0713,Eletricidade e energia,detalhada,homens,amarela,6251
+0713,Eletricidade e energia,detalhada,homens,parda,54571
+0713,Eletricidade e energia,detalhada,homens,indigena,217
+0713,Eletricidade e energia,detalhada,mulheres,total,22723
+0713,Eletricidade e energia,detalhada,mulheres,branca,15061
+0713,Eletricidade e energia,detalhada,mulheres,preta,1642
+0713,Eletricidade e energia,detalhada,mulheres,amarela,418
+0713,Eletricidade e energia,detalhada,mulheres,parda,5593
+0713,Eletricidade e energia,detalhada,mulheres,indigena,9
+0714,Eletrônica e automação,detalhada,total,total,201424
+0714,Eletrônica e automação,detalhada,total,branca,137396
+0714,Eletrônica e automação,detalhada,total,preta,10676
+0714,Eletrônica e automação,detalhada,total,amarela,5151
+0714,Eletrônica e automação,detalhada,total,parda,47819
+0714,Eletrônica e automação,detalhada,total,indigena,252
+0714,Eletrônica e automação,detalhada,homens,total,169722
+0714,Eletrônica e automação,detalhada,homens,branca,116340
+0714,Eletrônica e automação,detalhada,homens,preta,8904
+0714,Eletrônica e automação,detalhada,homens,amarela,4344
+0714,Eletrônica e automação,detalhada,homens,parda,39813
+0714,Eletrônica e automação,detalhada,homens,indigena,214
+0714,Eletrônica e automação,detalhada,mulheres,total,31702
+0714,Eletrônica e automação,detalhada,mulheres,branca,21057
+0714,Eletrônica e automação,detalhada,mulheres,preta,1773
+0714,Eletrônica e automação,detalhada,mulheres,amarela,807
+0714,Eletrônica e automação,detalhada,mulheres,parda,8006
+0714,Eletrônica e automação,detalhada,mulheres,indigena,37
+0715,Engenharia mecânica e metalurgia,detalhada,total,total,291135
+0715,Engenharia mecânica e metalurgia,detalhada,total,branca,203648
+0715,Engenharia mecânica e metalurgia,detalhada,total,preta,15832
+0715,Engenharia mecânica e metalurgia,detalhada,total,amarela,6902
+0715,Engenharia mecânica e metalurgia,detalhada,total,parda,64530
+0715,Engenharia mecânica e metalurgia,detalhada,total,indigena,183
+0715,Engenharia mecânica e metalurgia,detalhada,homens,total,269667
+0715,Engenharia mecânica e metalurgia,detalhada,homens,branca,189857
+0715,Engenharia mecânica e metalurgia,detalhada,homens,preta,14669
+0715,Engenharia mecânica e metalurgia,detalhada,homens,amarela,6340
+0715,Engenharia mecânica e metalurgia,detalhada,homens,parda,58598
+0715,Engenharia mecânica e metalurgia,detalhada,homens,indigena,173
+0715,Engenharia mecânica e metalurgia,detalhada,mulheres,total,21468
+0715,Engenharia mecânica e metalurgia,detalhada,mulheres,branca,13791
+0715,Engenharia mecânica e metalurgia,detalhada,mulheres,preta,1163
+0715,Engenharia mecânica e metalurgia,detalhada,mulheres,amarela,563
+0715,Engenharia mecânica e metalurgia,detalhada,mulheres,parda,5931
+0715,Engenharia mecânica e metalurgia,detalhada,mulheres,indigena,10
+0716,"Veículos a motor, construção naval, aeronáutica, ferroviária e metroviária",detalhada,total,total,23448
+0716,"Veículos a motor, construção naval, aeronáutica, ferroviária e metroviária",detalhada,total,branca,15788
+0716,"Veículos a motor, construção naval, aeronáutica, ferroviária e metroviária",detalhada,total,preta,1100
+0716,"Veículos a motor, construção naval, aeronáutica, ferroviária e metroviária",detalhada,total,amarela,478
+0716,"Veículos a motor, construção naval, aeronáutica, ferroviária e metroviária",detalhada,total,parda,6042
+0716,"Veículos a motor, construção naval, aeronáutica, ferroviária e metroviária",detalhada,total,indigena,40
+0716,"Veículos a motor, construção naval, aeronáutica, ferroviária e metroviária",detalhada,homens,total,20999
+0716,"Veículos a motor, construção naval, aeronáutica, ferroviária e metroviária",detalhada,homens,branca,14106
+0716,"Veículos a motor, construção naval, aeronáutica, ferroviária e metroviária",detalhada,homens,preta,936
+0716,"Veículos a motor, construção naval, aeronáutica, ferroviária e metroviária",detalhada,homens,amarela,442
+0716,"Veículos a motor, construção naval, aeronáutica, ferroviária e metroviária",detalhada,homens,parda,5479
+0716,"Veículos a motor, construção naval, aeronáutica, ferroviária e metroviária",detalhada,homens,indigena,35
+0716,"Veículos a motor, construção naval, aeronáutica, ferroviária e metroviária",detalhada,mulheres,total,2449
+0716,"Veículos a motor, construção naval, aeronáutica, ferroviária e metroviária",detalhada,mulheres,branca,1682
+0716,"Veículos a motor, construção naval, aeronáutica, ferroviária e metroviária",detalhada,mulheres,preta,164
+0716,"Veículos a motor, construção naval, aeronáutica, ferroviária e metroviária",detalhada,mulheres,amarela,36
+0716,"Veículos a motor, construção naval, aeronáutica, ferroviária e metroviária",detalhada,mulheres,parda,563
+0716,"Veículos a motor, construção naval, aeronáutica, ferroviária e metroviária",detalhada,mulheres,indigena,5
+072,Produção e processamento,especifica,total,total,320206
+072,Produção e processamento,especifica,total,branca,213668
+072,Produção e processamento,especifica,total,preta,19052
+072,Produção e processamento,especifica,total,amarela,5353
+072,Produção e processamento,especifica,total,parda,81886
+072,Produção e processamento,especifica,total,indigena,210
+072,Produção e processamento,especifica,homens,total,201387
+072,Produção e processamento,especifica,homens,branca,135299
+072,Produção e processamento,especifica,homens,preta,12248
+072,Produção e processamento,especifica,homens,amarela,3180
+072,Produção e processamento,especifica,homens,parda,50521
+072,Produção e processamento,especifica,homens,indigena,103
+072,Produção e processamento,especifica,mulheres,total,118819
+072,Produção e processamento,especifica,mulheres,branca,78369
+072,Produção e processamento,especifica,mulheres,preta,6804
+072,Produção e processamento,especifica,mulheres,amarela,2173
+072,Produção e processamento,especifica,mulheres,parda,31366
+072,Produção e processamento,especifica,mulheres,indigena,107
+0721,Processamento de alimentos,detalhada,total,total,43687
+0721,Processamento de alimentos,detalhada,total,branca,29438
+0721,Processamento de alimentos,detalhada,total,preta,2331
+0721,Processamento de alimentos,detalhada,total,amarela,1230
+0721,Processamento de alimentos,detalhada,total,parda,10606
+0721,Processamento de alimentos,detalhada,total,indigena,77
+0721,Processamento de alimentos,detalhada,homens,total,11124
+0721,Processamento de alimentos,detalhada,homens,branca,7563
+0721,Processamento de alimentos,detalhada,homens,preta,628
+0721,Processamento de alimentos,detalhada,homens,amarela,265
+0721,Processamento de alimentos,detalhada,homens,parda,2622
+0721,Processamento de alimentos,detalhada,homens,indigena,40
+0721,Processamento de alimentos,detalhada,mulheres,total,32564
+0721,Processamento de alimentos,detalhada,mulheres,branca,21875
+0721,Processamento de alimentos,detalhada,mulheres,preta,1703
+0721,Processamento de alimentos,detalhada,mulheres,amarela,964
+0721,Processamento de alimentos,detalhada,mulheres,parda,7984
+0721,Processamento de alimentos,detalhada,mulheres,indigena,37
+0722,Materiais,detalhada,total,total,11976
+0722,Materiais,detalhada,total,branca,9049
+0722,Materiais,detalhada,total,preta,377
+0722,Materiais,detalhada,total,amarela,299
+0722,Materiais,detalhada,total,parda,2251
+0722,Materiais,detalhada,total,indigena,0
+0722,Materiais,detalhada,homens,total,7826
+0722,Materiais,detalhada,homens,branca,5812
+0722,Materiais,detalhada,homens,preta,305
+0722,Materiais,detalhada,homens,amarela,192
+0722,Materiais,detalhada,homens,parda,1517
+0722,Materiais,detalhada,homens,indigena,0
+0722,Materiais,detalhada,mulheres,total,4150
+0722,Materiais,detalhada,mulheres,branca,3238
+0722,Materiais,detalhada,mulheres,preta,72
+0722,Materiais,detalhada,mulheres,amarela,106
+0722,Materiais,detalhada,mulheres,parda,734
+0722,Materiais,detalhada,mulheres,indigena,0
+0723,"Têxteis (vestuário, calçados e couro)",detalhada,total,total,2584
+0723,"Têxteis (vestuário, calçados e couro)",detalhada,total,branca,2027
+0723,"Têxteis (vestuário, calçados e couro)",detalhada,total,preta,61
+0723,"Têxteis (vestuário, calçados e couro)",detalhada,total,amarela,133
+0723,"Têxteis (vestuário, calçados e couro)",detalhada,total,parda,362
+0723,"Têxteis (vestuário, calçados e couro)",detalhada,total,indigena,0
+0723,"Têxteis (vestuário, calçados e couro)",detalhada,homens,total,1445
+0723,"Têxteis (vestuário, calçados e couro)",detalhada,homens,branca,1181
+0723,"Têxteis (vestuário, calçados e couro)",detalhada,homens,preta,40
+0723,"Têxteis (vestuário, calçados e couro)",detalhada,homens,amarela,55
+0723,"Têxteis (vestuário, calçados e couro)",detalhada,homens,parda,169
+0723,"Têxteis (vestuário, calçados e couro)",detalhada,homens,indigena,0
+0723,"Têxteis (vestuário, calçados e couro)",detalhada,mulheres,total,1138
+0723,"Têxteis (vestuário, calçados e couro)",detalhada,mulheres,branca,846
+0723,"Têxteis (vestuário, calçados e couro)",detalhada,mulheres,preta,21
+0723,"Têxteis (vestuário, calçados e couro)",detalhada,mulheres,amarela,79
+0723,"Têxteis (vestuário, calçados e couro)",detalhada,mulheres,parda,193
+0723,"Têxteis (vestuário, calçados e couro)",detalhada,mulheres,indigena,0
+0724,Mineração e extração,detalhada,total,total,23925
+0724,Mineração e extração,detalhada,total,branca,12954
+0724,Mineração e extração,detalhada,total,preta,2129
+0724,Mineração e extração,detalhada,total,amarela,117
+0724,Mineração e extração,detalhada,total,parda,8677
+0724,Mineração e extração,detalhada,total,indigena,49
+0724,Mineração e extração,detalhada,homens,total,16707
+0724,Mineração e extração,detalhada,homens,branca,9287
+0724,Mineração e extração,detalhada,homens,preta,1558
+0724,Mineração e extração,detalhada,homens,amarela,108
+0724,Mineração e extração,detalhada,homens,parda,5731
+0724,Mineração e extração,detalhada,homens,indigena,23
+0724,Mineração e extração,detalhada,mulheres,total,7218
+0724,Mineração e extração,detalhada,mulheres,branca,3667
+0724,Mineração e extração,detalhada,mulheres,preta,571
+0724,Mineração e extração,detalhada,mulheres,amarela,10
+0724,Mineração e extração,detalhada,mulheres,parda,2946
+0724,Mineração e extração,detalhada,mulheres,indigena,25
+0725,Produção e processos de fabricação,detalhada,total,total,238034
+0725,Produção e processos de fabricação,detalhada,total,branca,160200
+0725,Produção e processos de fabricação,detalhada,total,preta,14155
+0725,Produção e processos de fabricação,detalhada,total,amarela,3574
+0725,Produção e processos de fabricação,detalhada,total,parda,59990
+0725,Produção e processos de fabricação,detalhada,total,indigena,84
+0725,Produção e processos de fabricação,detalhada,homens,total,164285
+0725,Produção e processos de fabricação,detalhada,homens,branca,111456
+0725,Produção e processos de fabricação,detalhada,homens,preta,9717
+0725,Produção e processos de fabricação,detalhada,homens,amarela,2560
+0725,Produção e processos de fabricação,detalhada,homens,parda,40481
+0725,Produção e processos de fabricação,detalhada,homens,indigena,39
+0725,Produção e processos de fabricação,detalhada,mulheres,total,73749
+0725,Produção e processos de fabricação,detalhada,mulheres,branca,48744
+0725,Produção e processos de fabricação,detalhada,mulheres,preta,4438
+0725,Produção e processos de fabricação,detalhada,mulheres,amarela,1014
+0725,Produção e processos de fabricação,detalhada,mulheres,parda,19509
+0725,Produção e processos de fabricação,detalhada,mulheres,indigena,45
+073,Arquitetura e construção,especifica,total,total,849000
+073,Arquitetura e construção,especifica,total,branca,586679
+073,Arquitetura e construção,especifica,total,preta,38914
+073,Arquitetura e construção,especifica,total,amarela,13571
+073,Arquitetura e construção,especifica,total,parda,208891
+073,Arquitetura e construção,especifica,total,indigena,734
+073,Arquitetura e construção,especifica,homens,total,509525
+073,Arquitetura e construção,especifica,homens,branca,343300
+073,Arquitetura e construção,especifica,homens,preta,25451
+073,Arquitetura e construção,especifica,homens,amarela,8122
+073,Arquitetura e construção,especifica,homens,parda,131972
+073,Arquitetura e construção,especifica,homens,indigena,535
+073,Arquitetura e construção,especifica,mulheres,total,339475
+073,Arquitetura e construção,especifica,mulheres,branca,243379
+073,Arquitetura e construção,especifica,mulheres,preta,13463
+073,Arquitetura e construção,especifica,mulheres,amarela,5449
+073,Arquitetura e construção,especifica,mulheres,parda,76919
+073,Arquitetura e construção,especifica,mulheres,indigena,198
+0731,Arquitetura e planejamento urbano,detalhada,total,total,330748
+0731,Arquitetura e planejamento urbano,detalhada,total,branca,242506
+0731,Arquitetura e planejamento urbano,detalhada,total,preta,12814
+0731,Arquitetura e planejamento urbano,detalhada,total,amarela,5565
+0731,Arquitetura e planejamento urbano,detalhada,total,parda,69540
+0731,Arquitetura e planejamento urbano,detalhada,total,indigena,233
+0731,Arquitetura e planejamento urbano,detalhada,homens,total,124738
+0731,Arquitetura e planejamento urbano,detalhada,homens,branca,86040
+0731,Arquitetura e planejamento urbano,detalhada,homens,preta,6145
+0731,Arquitetura e planejamento urbano,detalhada,homens,amarela,2050
+0731,Arquitetura e planejamento urbano,detalhada,homens,parda,30296
+0731,Arquitetura e planejamento urbano,detalhada,homens,indigena,159
+0731,Arquitetura e planejamento urbano,detalhada,mulheres,total,206010
+0731,Arquitetura e planejamento urbano,detalhada,mulheres,branca,156467
+0731,Arquitetura e planejamento urbano,detalhada,mulheres,preta,6669
+0731,Arquitetura e planejamento urbano,detalhada,mulheres,amarela,3515
+0731,Arquitetura e planejamento urbano,detalhada,mulheres,parda,39244
+0731,Arquitetura e planejamento urbano,detalhada,mulheres,indigena,74
+0732,Engenharia civil e construção,detalhada,total,total,518252
+0732,Engenharia civil e construção,detalhada,total,branca,344173
+0732,Engenharia civil e construção,detalhada,total,preta,26100
+0732,Engenharia civil e construção,detalhada,total,amarela,8006
+0732,Engenharia civil e construção,detalhada,total,parda,139351
+0732,Engenharia civil e construção,detalhada,total,indigena,501
+0732,Engenharia civil e construção,detalhada,homens,total,384786
+0732,Engenharia civil e construção,detalhada,homens,branca,257260
+0732,Engenharia civil e construção,detalhada,homens,preta,19306
+0732,Engenharia civil e construção,detalhada,homens,amarela,6072
+0732,Engenharia civil e construção,detalhada,homens,parda,101677
+0732,Engenharia civil e construção,detalhada,homens,indigena,376
+0732,Engenharia civil e construção,detalhada,mulheres,total,133466
+0732,Engenharia civil e construção,detalhada,mulheres,branca,86912
+0732,Engenharia civil e construção,detalhada,mulheres,preta,6794
+0732,Engenharia civil e construção,detalhada,mulheres,amarela,1934
+0732,Engenharia civil e construção,detalhada,mulheres,parda,37675
+0732,Engenharia civil e construção,detalhada,mulheres,indigena,125
+078,"Programas interdisciplinares e cursos gerais abrangendo engenharia, produção e construção",especifica,total,total,195595
+078,"Programas interdisciplinares e cursos gerais abrangendo engenharia, produção e construção",especifica,total,branca,140223
+078,"Programas interdisciplinares e cursos gerais abrangendo engenharia, produção e construção",especifica,total,preta,8636
+078,"Programas interdisciplinares e cursos gerais abrangendo engenharia, produção e construção",especifica,total,amarela,5840
+078,"Programas interdisciplinares e cursos gerais abrangendo engenharia, produção e construção",especifica,total,parda,40618
+078,"Programas interdisciplinares e cursos gerais abrangendo engenharia, produção e construção",especifica,total,indigena,161
+078,"Programas interdisciplinares e cursos gerais abrangendo engenharia, produção e construção",especifica,homens,total,159250
+078,"Programas interdisciplinares e cursos gerais abrangendo engenharia, produção e construção",especifica,homens,branca,115410
+078,"Programas interdisciplinares e cursos gerais abrangendo engenharia, produção e construção",especifica,homens,preta,6776
+078,"Programas interdisciplinares e cursos gerais abrangendo engenharia, produção e construção",especifica,homens,amarela,5108
+078,"Programas interdisciplinares e cursos gerais abrangendo engenharia, produção e construção",especifica,homens,parda,31766
+078,"Programas interdisciplinares e cursos gerais abrangendo engenharia, produção e construção",especifica,homens,indigena,99
+078,"Programas interdisciplinares e cursos gerais abrangendo engenharia, produção e construção",especifica,mulheres,total,36345
+078,"Programas interdisciplinares e cursos gerais abrangendo engenharia, produção e construção",especifica,mulheres,branca,24814
+078,"Programas interdisciplinares e cursos gerais abrangendo engenharia, produção e construção",especifica,mulheres,preta,1860
+078,"Programas interdisciplinares e cursos gerais abrangendo engenharia, produção e construção",especifica,mulheres,amarela,732
+078,"Programas interdisciplinares e cursos gerais abrangendo engenharia, produção e construção",especifica,mulheres,parda,8852
+078,"Programas interdisciplinares e cursos gerais abrangendo engenharia, produção e construção",especifica,mulheres,indigena,62
+0788,"Programas interdisciplinares e cursos gerais abrangendo engenharia, produção e construção",detalhada,total,total,195595
+0788,"Programas interdisciplinares e cursos gerais abrangendo engenharia, produção e construção",detalhada,total,branca,140223
+0788,"Programas interdisciplinares e cursos gerais abrangendo engenharia, produção e construção",detalhada,total,preta,8636
+0788,"Programas interdisciplinares e cursos gerais abrangendo engenharia, produção e construção",detalhada,total,amarela,5840
+0788,"Programas interdisciplinares e cursos gerais abrangendo engenharia, produção e construção",detalhada,total,parda,40618
+0788,"Programas interdisciplinares e cursos gerais abrangendo engenharia, produção e construção",detalhada,total,indigena,161
+0788,"Programas interdisciplinares e cursos gerais abrangendo engenharia, produção e construção",detalhada,homens,total,159250
+0788,"Programas interdisciplinares e cursos gerais abrangendo engenharia, produção e construção",detalhada,homens,branca,115410
+0788,"Programas interdisciplinares e cursos gerais abrangendo engenharia, produção e construção",detalhada,homens,preta,6776
+0788,"Programas interdisciplinares e cursos gerais abrangendo engenharia, produção e construção",detalhada,homens,amarela,5108
+0788,"Programas interdisciplinares e cursos gerais abrangendo engenharia, produção e construção",detalhada,homens,parda,31766
+0788,"Programas interdisciplinares e cursos gerais abrangendo engenharia, produção e construção",detalhada,homens,indigena,99
+0788,"Programas interdisciplinares e cursos gerais abrangendo engenharia, produção e construção",detalhada,mulheres,total,36345
+0788,"Programas interdisciplinares e cursos gerais abrangendo engenharia, produção e construção",detalhada,mulheres,branca,24814
+0788,"Programas interdisciplinares e cursos gerais abrangendo engenharia, produção e construção",detalhada,mulheres,preta,1860
+0788,"Programas interdisciplinares e cursos gerais abrangendo engenharia, produção e construção",detalhada,mulheres,amarela,732
+0788,"Programas interdisciplinares e cursos gerais abrangendo engenharia, produção e construção",detalhada,mulheres,parda,8852
+0788,"Programas interdisciplinares e cursos gerais abrangendo engenharia, produção e construção",detalhada,mulheres,indigena,62
+08,"Agricultura, silvicultura, pesca e veterinária",geral,total,total,536708
+08,"Agricultura, silvicultura, pesca e veterinária",geral,total,branca,371202
+08,"Agricultura, silvicultura, pesca e veterinária",geral,total,preta,22623
+08,"Agricultura, silvicultura, pesca e veterinária",geral,total,amarela,8650
+08,"Agricultura, silvicultura, pesca e veterinária",geral,total,parda,133185
+08,"Agricultura, silvicultura, pesca e veterinária",geral,total,indigena,908
+08,"Agricultura, silvicultura, pesca e veterinária",geral,homens,total,318452
+08,"Agricultura, silvicultura, pesca e veterinária",geral,homens,branca,224076
+08,"Agricultura, silvicultura, pesca e veterinária",geral,homens,preta,12282
+08,"Agricultura, silvicultura, pesca e veterinária",geral,homens,amarela,5648
+08,"Agricultura, silvicultura, pesca e veterinária",geral,homens,parda,75994
+08,"Agricultura, silvicultura, pesca e veterinária",geral,homens,indigena,453
+08,"Agricultura, silvicultura, pesca e veterinária",geral,mulheres,total,218256
+08,"Agricultura, silvicultura, pesca e veterinária",geral,mulheres,branca,147126
+08,"Agricultura, silvicultura, pesca e veterinária",geral,mulheres,preta,10341
+08,"Agricultura, silvicultura, pesca e veterinária",geral,mulheres,amarela,3002
+08,"Agricultura, silvicultura, pesca e veterinária",geral,mulheres,parda,57191
+08,"Agricultura, silvicultura, pesca e veterinária",geral,mulheres,indigena,455
+081,Agricultura,especifica,total,total,313488
+081,Agricultura,especifica,total,branca,211283
+081,Agricultura,especifica,total,preta,14381
+081,Agricultura,especifica,total,amarela,5464
+081,Agricultura,especifica,total,parda,81768
+081,Agricultura,especifica,total,indigena,525
+081,Agricultura,especifica,homens,total,215761
+081,Agricultura,especifica,homens,branca,151591
+081,Agricultura,especifica,homens,preta,8569
+081,Agricultura,especifica,homens,amarela,4332
+081,Agricultura,especifica,homens,parda,50963
+081,Agricultura,especifica,homens,indigena,306
+081,Agricultura,especifica,mulheres,total,97727
+081,Agricultura,especifica,mulheres,branca,59692
+081,Agricultura,especifica,mulheres,preta,5812
+081,Agricultura,especifica,mulheres,amarela,1132
+081,Agricultura,especifica,mulheres,parda,30805
+081,Agricultura,especifica,mulheres,indigena,219
+0811,"Produção agrícola, agropecuária e zootecnia",detalhada,total,total,313056
+0811,"Produção agrícola, agropecuária e zootecnia",detalhada,total,branca,210966
+0811,"Produção agrícola, agropecuária e zootecnia",detalhada,total,preta,14354
+0811,"Produção agrícola, agropecuária e zootecnia",detalhada,total,amarela,5464
+0811,"Produção agrícola, agropecuária e zootecnia",detalhada,total,parda,81680
+0811,"Produção agrícola, agropecuária e zootecnia",detalhada,total,indigena,525
+0811,"Produção agrícola, agropecuária e zootecnia",detalhada,homens,total,215518
+0811,"Produção agrícola, agropecuária e zootecnia",detalhada,homens,branca,151395
+0811,"Produção agrícola, agropecuária e zootecnia",detalhada,homens,preta,8541
+0811,"Produção agrícola, agropecuária e zootecnia",detalhada,homens,amarela,4332
+0811,"Produção agrícola, agropecuária e zootecnia",detalhada,homens,parda,50944
+0811,"Produção agrícola, agropecuária e zootecnia",detalhada,homens,indigena,306
+0811,"Produção agrícola, agropecuária e zootecnia",detalhada,mulheres,total,97538
+0811,"Produção agrícola, agropecuária e zootecnia",detalhada,mulheres,branca,59572
+0811,"Produção agrícola, agropecuária e zootecnia",detalhada,mulheres,preta,5812
+0811,"Produção agrícola, agropecuária e zootecnia",detalhada,mulheres,amarela,1132
+0811,"Produção agrícola, agropecuária e zootecnia",detalhada,mulheres,parda,30736
+0811,"Produção agrícola, agropecuária e zootecnia",detalhada,mulheres,indigena,219
+0812,Horticultura,detalhada,total,total,433
+0812,Horticultura,detalhada,total,branca,317
+0812,Horticultura,detalhada,total,preta,28
+0812,Horticultura,detalhada,total,amarela,0
+0812,Horticultura,detalhada,total,parda,88
+0812,Horticultura,detalhada,total,indigena,0
+0812,Horticultura,detalhada,homens,total,243
+0812,Horticultura,detalhada,homens,branca,196
+0812,Horticultura,detalhada,homens,preta,28
+0812,Horticultura,detalhada,homens,amarela,0
+0812,Horticultura,detalhada,homens,parda,19
+0812,Horticultura,detalhada,homens,indigena,0
+0812,Horticultura,detalhada,mulheres,total,190
+0812,Horticultura,detalhada,mulheres,branca,121
+0812,Horticultura,detalhada,mulheres,preta,0
+0812,Horticultura,detalhada,mulheres,amarela,0
+0812,Horticultura,detalhada,mulheres,parda,69
+0812,Horticultura,detalhada,mulheres,indigena,0
+082,Silvicultura,especifica,total,total,25684
+082,Silvicultura,especifica,total,branca,15937
+082,Silvicultura,especifica,total,preta,1524
+082,Silvicultura,especifica,total,amarela,298
+082,Silvicultura,especifica,total,parda,7815
+082,Silvicultura,especifica,total,indigena,109
+082,Silvicultura,especifica,homens,total,15649
+082,Silvicultura,especifica,homens,branca,10064
+082,Silvicultura,especifica,homens,preta,1001
+082,Silvicultura,especifica,homens,amarela,159
+082,Silvicultura,especifica,homens,parda,4347
+082,Silvicultura,especifica,homens,indigena,78
+082,Silvicultura,especifica,mulheres,total,10035
+082,Silvicultura,especifica,mulheres,branca,5873
+082,Silvicultura,especifica,mulheres,preta,523
+082,Silvicultura,especifica,mulheres,amarela,139
+082,Silvicultura,especifica,mulheres,parda,3468
+082,Silvicultura,especifica,mulheres,indigena,31
+0821,Silvicultura,detalhada,total,total,25684
+0821,Silvicultura,detalhada,total,branca,15937
+0821,Silvicultura,detalhada,total,preta,1524
+0821,Silvicultura,detalhada,total,amarela,298
+0821,Silvicultura,detalhada,total,parda,7815
+0821,Silvicultura,detalhada,total,indigena,109
+0821,Silvicultura,detalhada,homens,total,15649
+0821,Silvicultura,detalhada,homens,branca,10064
+0821,Silvicultura,detalhada,homens,preta,1001
+0821,Silvicultura,detalhada,homens,amarela,159
+0821,Silvicultura,detalhada,homens,parda,4347
+0821,Silvicultura,detalhada,homens,indigena,78
+0821,Silvicultura,detalhada,mulheres,total,10035
+0821,Silvicultura,detalhada,mulheres,branca,5873
+0821,Silvicultura,detalhada,mulheres,preta,523
+0821,Silvicultura,detalhada,mulheres,amarela,139
+0821,Silvicultura,detalhada,mulheres,parda,3468
+0821,Silvicultura,detalhada,mulheres,indigena,31
+083,Pesca,especifica,total,total,6577
+083,Pesca,especifica,total,branca,2862
+083,Pesca,especifica,total,preta,540
+083,Pesca,especifica,total,amarela,62
+083,Pesca,especifica,total,parda,3052
+083,Pesca,especifica,total,indigena,61
+083,Pesca,especifica,homens,total,3744
+083,Pesca,especifica,homens,branca,1648
+083,Pesca,especifica,homens,preta,245
+083,Pesca,especifica,homens,amarela,23
+083,Pesca,especifica,homens,parda,1792
+083,Pesca,especifica,homens,indigena,36
+083,Pesca,especifica,mulheres,total,2833
+083,Pesca,especifica,mulheres,branca,1214
+083,Pesca,especifica,mulheres,preta,295
+083,Pesca,especifica,mulheres,amarela,39
+083,Pesca,especifica,mulheres,parda,1260
+083,Pesca,especifica,mulheres,indigena,25
+0831,Pesca,detalhada,total,total,6577
+0831,Pesca,detalhada,total,branca,2862
+0831,Pesca,detalhada,total,preta,540
+0831,Pesca,detalhada,total,amarela,62
+0831,Pesca,detalhada,total,parda,3052
+0831,Pesca,detalhada,total,indigena,61
+0831,Pesca,detalhada,homens,total,3744
+0831,Pesca,detalhada,homens,branca,1648
+0831,Pesca,detalhada,homens,preta,245
+0831,Pesca,detalhada,homens,amarela,23
+0831,Pesca,detalhada,homens,parda,1792
+0831,Pesca,detalhada,homens,indigena,36
+0831,Pesca,detalhada,mulheres,total,2833
+0831,Pesca,detalhada,mulheres,branca,1214
+0831,Pesca,detalhada,mulheres,preta,295
+0831,Pesca,detalhada,mulheres,amarela,39
+0831,Pesca,detalhada,mulheres,parda,1260
+0831,Pesca,detalhada,mulheres,indigena,25
+084,Veterinária,especifica,total,total,190942
+084,Veterinária,especifica,total,branca,141109
+084,Veterinária,especifica,total,preta,6177
+084,Veterinária,especifica,total,amarela,2827
+084,Veterinária,especifica,total,parda,40543
+084,Veterinária,especifica,total,indigena,213
+084,Veterinária,especifica,homens,total,83281
+084,Veterinária,especifica,homens,branca,60762
+084,Veterinária,especifica,homens,preta,2466
+084,Veterinária,especifica,homens,amarela,1134
+084,Veterinária,especifica,homens,parda,18885
+084,Veterinária,especifica,homens,indigena,33
+084,Veterinária,especifica,mulheres,total,107661
+084,Veterinária,especifica,mulheres,branca,80347
+084,Veterinária,especifica,mulheres,preta,3711
+084,Veterinária,especifica,mulheres,amarela,1692
+084,Veterinária,especifica,mulheres,parda,21658
+084,Veterinária,especifica,mulheres,indigena,180
+0841,Veterinária,detalhada,total,total,190942
+0841,Veterinária,detalhada,total,branca,141109
+0841,Veterinária,detalhada,total,preta,6177
+0841,Veterinária,detalhada,total,amarela,2827
+0841,Veterinária,detalhada,total,parda,40543
+0841,Veterinária,detalhada,total,indigena,213
+0841,Veterinária,detalhada,homens,total,83281
+0841,Veterinária,detalhada,homens,branca,60762
+0841,Veterinária,detalhada,homens,preta,2466
+0841,Veterinária,detalhada,homens,amarela,1134
+0841,Veterinária,detalhada,homens,parda,18885
+0841,Veterinária,detalhada,homens,indigena,33
+0841,Veterinária,detalhada,mulheres,total,107661
+0841,Veterinária,detalhada,mulheres,branca,80347
+0841,Veterinária,detalhada,mulheres,preta,3711
+0841,Veterinária,detalhada,mulheres,amarela,1692
+0841,Veterinária,detalhada,mulheres,parda,21658
+0841,Veterinária,detalhada,mulheres,indigena,180
+088,"Programas interdisciplinares e cursos gerais abrangendo agricultura, silvicultura, pesca e veterinária",especifica,total,total,17
+088,"Programas interdisciplinares e cursos gerais abrangendo agricultura, silvicultura, pesca e veterinária",especifica,total,branca,10
+088,"Programas interdisciplinares e cursos gerais abrangendo agricultura, silvicultura, pesca e veterinária",especifica,total,preta,0
+088,"Programas interdisciplinares e cursos gerais abrangendo agricultura, silvicultura, pesca e veterinária",especifica,total,amarela,0
+088,"Programas interdisciplinares e cursos gerais abrangendo agricultura, silvicultura, pesca e veterinária",especifica,total,parda,7
+088,"Programas interdisciplinares e cursos gerais abrangendo agricultura, silvicultura, pesca e veterinária",especifica,total,indigena,0
+088,"Programas interdisciplinares e cursos gerais abrangendo agricultura, silvicultura, pesca e veterinária",especifica,homens,total,17
+088,"Programas interdisciplinares e cursos gerais abrangendo agricultura, silvicultura, pesca e veterinária",especifica,homens,branca,10
+088,"Programas interdisciplinares e cursos gerais abrangendo agricultura, silvicultura, pesca e veterinária",especifica,homens,preta,0
+088,"Programas interdisciplinares e cursos gerais abrangendo agricultura, silvicultura, pesca e veterinária",especifica,homens,amarela,0
+088,"Programas interdisciplinares e cursos gerais abrangendo agricultura, silvicultura, pesca e veterinária",especifica,homens,parda,7
+088,"Programas interdisciplinares e cursos gerais abrangendo agricultura, silvicultura, pesca e veterinária",especifica,homens,indigena,0
+088,"Programas interdisciplinares e cursos gerais abrangendo agricultura, silvicultura, pesca e veterinária",especifica,mulheres,total,0
+088,"Programas interdisciplinares e cursos gerais abrangendo agricultura, silvicultura, pesca e veterinária",especifica,mulheres,branca,0
+088,"Programas interdisciplinares e cursos gerais abrangendo agricultura, silvicultura, pesca e veterinária",especifica,mulheres,preta,0
+088,"Programas interdisciplinares e cursos gerais abrangendo agricultura, silvicultura, pesca e veterinária",especifica,mulheres,amarela,0
+088,"Programas interdisciplinares e cursos gerais abrangendo agricultura, silvicultura, pesca e veterinária",especifica,mulheres,parda,0
+088,"Programas interdisciplinares e cursos gerais abrangendo agricultura, silvicultura, pesca e veterinária",especifica,mulheres,indigena,0
+0888,"Programas interdisciplinares e cursos gerais abrangendo agricultura, silvicultura, pesca e veterinária",detalhada,total,total,17
+0888,"Programas interdisciplinares e cursos gerais abrangendo agricultura, silvicultura, pesca e veterinária",detalhada,total,branca,10
+0888,"Programas interdisciplinares e cursos gerais abrangendo agricultura, silvicultura, pesca e veterinária",detalhada,total,preta,0
+0888,"Programas interdisciplinares e cursos gerais abrangendo agricultura, silvicultura, pesca e veterinária",detalhada,total,amarela,0
+0888,"Programas interdisciplinares e cursos gerais abrangendo agricultura, silvicultura, pesca e veterinária",detalhada,total,parda,7
+0888,"Programas interdisciplinares e cursos gerais abrangendo agricultura, silvicultura, pesca e veterinária",detalhada,total,indigena,0
+0888,"Programas interdisciplinares e cursos gerais abrangendo agricultura, silvicultura, pesca e veterinária",detalhada,homens,total,17
+0888,"Programas interdisciplinares e cursos gerais abrangendo agricultura, silvicultura, pesca e veterinária",detalhada,homens,branca,10
+0888,"Programas interdisciplinares e cursos gerais abrangendo agricultura, silvicultura, pesca e veterinária",detalhada,homens,preta,0
+0888,"Programas interdisciplinares e cursos gerais abrangendo agricultura, silvicultura, pesca e veterinária",detalhada,homens,amarela,0
+0888,"Programas interdisciplinares e cursos gerais abrangendo agricultura, silvicultura, pesca e veterinária",detalhada,homens,parda,7
+0888,"Programas interdisciplinares e cursos gerais abrangendo agricultura, silvicultura, pesca e veterinária",detalhada,homens,indigena,0
+0888,"Programas interdisciplinares e cursos gerais abrangendo agricultura, silvicultura, pesca e veterinária",detalhada,mulheres,total,0
+0888,"Programas interdisciplinares e cursos gerais abrangendo agricultura, silvicultura, pesca e veterinária",detalhada,mulheres,branca,0
+0888,"Programas interdisciplinares e cursos gerais abrangendo agricultura, silvicultura, pesca e veterinária",detalhada,mulheres,preta,0
+0888,"Programas interdisciplinares e cursos gerais abrangendo agricultura, silvicultura, pesca e veterinária",detalhada,mulheres,amarela,0
+0888,"Programas interdisciplinares e cursos gerais abrangendo agricultura, silvicultura, pesca e veterinária",detalhada,mulheres,parda,0
+0888,"Programas interdisciplinares e cursos gerais abrangendo agricultura, silvicultura, pesca e veterinária",detalhada,mulheres,indigena,0
+09,Saúde e bem-estar,geral,total,total,4146840
+09,Saúde e bem-estar,geral,total,branca,2531810
+09,Saúde e bem-estar,geral,total,preta,304447
+09,Saúde e bem-estar,geral,total,amarela,54201
+09,Saúde e bem-estar,geral,total,parda,1247808
+09,Saúde e bem-estar,geral,total,indigena,7986
+09,Saúde e bem-estar,geral,homens,total,1223031
+09,Saúde e bem-estar,geral,homens,branca,749482
+09,Saúde e bem-estar,geral,homens,preta,94492
+09,Saúde e bem-estar,geral,homens,amarela,17508
+09,Saúde e bem-estar,geral,homens,parda,358881
+09,Saúde e bem-estar,geral,homens,indigena,2464
+09,Saúde e bem-estar,geral,mulheres,total,2923810
+09,Saúde e bem-estar,geral,mulheres,branca,1782328
+09,Saúde e bem-estar,geral,mulheres,preta,209955
+09,Saúde e bem-estar,geral,mulheres,amarela,36693
+09,Saúde e bem-estar,geral,mulheres,parda,888928
+09,Saúde e bem-estar,geral,mulheres,indigena,5523
+091,Saúde,especifica,total,total,3721458
+091,Saúde,especifica,total,branca,2323789
+091,Saúde,especifica,total,preta,256723
+091,Saúde,especifica,total,amarela,51499
+091,Saúde,especifica,total,parda,1082325
+091,Saúde,especifica,total,indigena,6675
+091,Saúde,especifica,homens,total,1181900
+091,Saúde,especifica,homens,branca,729273
+091,Saúde,especifica,homens,preta,89559
+091,Saúde,especifica,homens,amarela,17124
+091,Saúde,especifica,homens,parda,343421
+091,Saúde,especifica,homens,indigena,2318
+091,Saúde,especifica,mulheres,total,2539557
+091,Saúde,especifica,mulheres,branca,1594516
+091,Saúde,especifica,mulheres,preta,167163
+091,Saúde,especifica,mulheres,amarela,34375
+091,Saúde,especifica,mulheres,parda,738905
+091,Saúde,especifica,mulheres,indigena,4357
+0911,Odontologia,detalhada,total,total,379095
+0911,Odontologia,detalhada,total,branca,281864
+0911,Odontologia,detalhada,total,preta,10030
+0911,Odontologia,detalhada,total,amarela,10252
+0911,Odontologia,detalhada,total,parda,76271
+0911,Odontologia,detalhada,total,indigena,594
+0911,Odontologia,detalhada,homens,total,132843
+0911,Odontologia,detalhada,homens,branca,98396
+0911,Odontologia,detalhada,homens,preta,3802
+0911,Odontologia,detalhada,homens,amarela,4298
+0911,Odontologia,detalhada,homens,parda,26093
+0911,Odontologia,detalhada,homens,indigena,219
+0911,Odontologia,detalhada,mulheres,total,246252
+0911,Odontologia,detalhada,mulheres,branca,183467
+0911,Odontologia,detalhada,mulheres,preta,6228
+0911,Odontologia,detalhada,mulheres,amarela,5955
+0911,Odontologia,detalhada,mulheres,parda,50178
+0911,Odontologia,detalhada,mulheres,indigena,375
+0912,Medicina,detalhada,total,total,553538
+0912,Medicina,detalhada,total,branca,417845
+0912,Medicina,detalhada,total,preta,15584
+0912,Medicina,detalhada,total,amarela,13683
+0912,Medicina,detalhada,total,parda,105562
+0912,Medicina,detalhada,total,indigena,795
+0912,Medicina,detalhada,homens,total,277259
+0912,Medicina,detalhada,homens,branca,210439
+0912,Medicina,detalhada,homens,preta,7747
+0912,Medicina,detalhada,homens,amarela,7016
+0912,Medicina,detalhada,homens,parda,51619
+0912,Medicina,detalhada,homens,indigena,395
+0912,Medicina,detalhada,mulheres,total,276279
+0912,Medicina,detalhada,mulheres,branca,207406
+0912,Medicina,detalhada,mulheres,preta,7837
+0912,Medicina,detalhada,mulheres,amarela,6667
+0912,Medicina,detalhada,mulheres,parda,53943
+0912,Medicina,detalhada,mulheres,indigena,401
+0913,Enfermagem,detalhada,total,total,898464
+0913,Enfermagem,detalhada,total,branca,468984
+0913,Enfermagem,detalhada,total,preta,87509
+0913,Enfermagem,detalhada,total,amarela,6193
+0913,Enfermagem,detalhada,total,parda,333112
+0913,Enfermagem,detalhada,total,indigena,2510
+0913,Enfermagem,detalhada,homens,total,123264
+0913,Enfermagem,detalhada,homens,branca,58646
+0913,Enfermagem,detalhada,homens,preta,14428
+0913,Enfermagem,detalhada,homens,amarela,445
+0913,Enfermagem,detalhada,homens,parda,49123
+0913,Enfermagem,detalhada,homens,indigena,588
+0913,Enfermagem,detalhada,mulheres,total,775200
+0913,Enfermagem,detalhada,mulheres,branca,410339
+0913,Enfermagem,detalhada,mulheres,preta,73081
+0913,Enfermagem,detalhada,mulheres,amarela,5748
+0913,Enfermagem,detalhada,mulheres,parda,283988
+0913,Enfermagem,detalhada,mulheres,indigena,1922
+0914,Tecnologia de diagnóstico e tratamento médico,detalhada,total,total,165956
+0914,Tecnologia de diagnóstico e tratamento médico,detalhada,total,branca,94253
+0914,Tecnologia de diagnóstico e tratamento médico,detalhada,total,preta,13679
+0914,Tecnologia de diagnóstico e tratamento médico,detalhada,total,amarela,1549
+0914,Tecnologia de diagnóstico e tratamento médico,detalhada,total,parda,56216
+0914,Tecnologia de diagnóstico e tratamento médico,detalhada,total,indigena,245
+0914,Tecnologia de diagnóstico e tratamento médico,detalhada,homens,total,46311
+0914,Tecnologia de diagnóstico e tratamento médico,detalhada,homens,branca,23987
+0914,Tecnologia de diagnóstico e tratamento médico,detalhada,homens,preta,4495
+0914,Tecnologia de diagnóstico e tratamento médico,detalhada,homens,amarela,373
+0914,Tecnologia de diagnóstico e tratamento médico,detalhada,homens,parda,17352
+0914,Tecnologia de diagnóstico e tratamento médico,detalhada,homens,indigena,91
+0914,Tecnologia de diagnóstico e tratamento médico,detalhada,mulheres,total,119645
+0914,Tecnologia de diagnóstico e tratamento médico,detalhada,mulheres,branca,70266
+0914,Tecnologia de diagnóstico e tratamento médico,detalhada,mulheres,preta,9184
+0914,Tecnologia de diagnóstico e tratamento médico,detalhada,mulheres,amarela,1176
+0914,Tecnologia de diagnóstico e tratamento médico,detalhada,mulheres,parda,38864
+0914,Tecnologia de diagnóstico e tratamento médico,detalhada,mulheres,indigena,154
+0915,"Promoção, prevenção, terapia e reabilitação",detalhada,total,total,1370508
+0915,"Promoção, prevenção, terapia e reabilitação",detalhada,total,branca,830666
+0915,"Promoção, prevenção, terapia e reabilitação",detalhada,total,preta,110708
+0915,"Promoção, prevenção, terapia e reabilitação",detalhada,total,amarela,12130
+0915,"Promoção, prevenção, terapia e reabilitação",detalhada,total,parda,414863
+0915,"Promoção, prevenção, terapia e reabilitação",detalhada,total,indigena,2043
+0915,"Promoção, prevenção, terapia e reabilitação",detalhada,homens,total,502227
+0915,"Promoção, prevenção, terapia e reabilitação",detalhada,homens,branca,275740
+0915,"Promoção, prevenção, terapia e reabilitação",detalhada,homens,preta,53089
+0915,"Promoção, prevenção, terapia e reabilitação",detalhada,homens,amarela,3360
+0915,"Promoção, prevenção, terapia e reabilitação",detalhada,homens,parda,169037
+0915,"Promoção, prevenção, terapia e reabilitação",detalhada,homens,indigena,920
+0915,"Promoção, prevenção, terapia e reabilitação",detalhada,mulheres,total,868282
+0915,"Promoção, prevenção, terapia e reabilitação",detalhada,mulheres,branca,554926
+0915,"Promoção, prevenção, terapia e reabilitação",detalhada,mulheres,preta,57619
+0915,"Promoção, prevenção, terapia e reabilitação",detalhada,mulheres,amarela,8770
+0915,"Promoção, prevenção, terapia e reabilitação",detalhada,mulheres,parda,245826
+0915,"Promoção, prevenção, terapia e reabilitação",detalhada,mulheres,indigena,1123
+0916,Farmácia,detalhada,total,total,327441
+0916,Farmácia,detalhada,total,branca,214202
+0916,Farmácia,detalhada,total,preta,16971
+0916,Farmácia,detalhada,total,amarela,7055
+0916,Farmácia,detalhada,total,parda,88832
+0916,Farmácia,detalhada,total,indigena,359
+0916,Farmácia,detalhada,homens,total,94107
+0916,Farmácia,detalhada,homens,branca,58552
+0916,Farmácia,detalhada,homens,preta,5470
+0916,Farmácia,detalhada,homens,amarela,1447
+0916,Farmácia,detalhada,homens,parda,28537
+0916,Farmácia,detalhada,homens,indigena,100
+0916,Farmácia,detalhada,mulheres,total,233334
+0916,Farmácia,detalhada,mulheres,branca,155650
+0916,Farmácia,detalhada,mulheres,preta,11501
+0916,Farmácia,detalhada,mulheres,amarela,5608
+0916,Farmácia,detalhada,mulheres,parda,60295
+0916,Farmácia,detalhada,mulheres,indigena,259
+0917,Medicina e terapia tradicional e complementar,detalhada,total,total,13542
+0917,Medicina e terapia tradicional e complementar,detalhada,total,branca,8912
+0917,Medicina e terapia tradicional e complementar,detalhada,total,preta,928
+0917,Medicina e terapia tradicional e complementar,detalhada,total,amarela,445
+0917,Medicina e terapia tradicional e complementar,detalhada,total,parda,3208
+0917,Medicina e terapia tradicional e complementar,detalhada,total,indigena,48
+0917,Medicina e terapia tradicional e complementar,detalhada,homens,total,3215
+0917,Medicina e terapia tradicional e complementar,detalhada,homens,branca,2061
+0917,Medicina e terapia tradicional e complementar,detalhada,homens,preta,202
+0917,Medicina e terapia tradicional e complementar,detalhada,homens,amarela,174
+0917,Medicina e terapia tradicional e complementar,detalhada,homens,parda,779
+0917,Medicina e terapia tradicional e complementar,detalhada,homens,indigena,0
+0917,Medicina e terapia tradicional e complementar,detalhada,mulheres,total,10327
+0917,Medicina e terapia tradicional e complementar,detalhada,mulheres,branca,6851
+0917,Medicina e terapia tradicional e complementar,detalhada,mulheres,preta,726
+0917,Medicina e terapia tradicional e complementar,detalhada,mulheres,amarela,272
+0917,Medicina e terapia tradicional e complementar,detalhada,mulheres,parda,2429
+0917,Medicina e terapia tradicional e complementar,detalhada,mulheres,indigena,48
+0918,Saúde pública e saúde coletiva,detalhada,total,total,12914
+0918,Saúde pública e saúde coletiva,detalhada,total,branca,7062
+0918,Saúde pública e saúde coletiva,detalhada,total,preta,1313
+0918,Saúde pública e saúde coletiva,detalhada,total,amarela,191
+0918,Saúde pública e saúde coletiva,detalhada,total,parda,4262
+0918,Saúde pública e saúde coletiva,detalhada,total,indigena,80
+0918,Saúde pública e saúde coletiva,detalhada,homens,total,2675
+0918,Saúde pública e saúde coletiva,detalhada,homens,branca,1452
+0918,Saúde pública e saúde coletiva,detalhada,homens,preta,326
+0918,Saúde pública e saúde coletiva,detalhada,homens,amarela,11
+0918,Saúde pública e saúde coletiva,detalhada,homens,parda,881
+0918,Saúde pública e saúde coletiva,detalhada,homens,indigena,5
+0918,Saúde pública e saúde coletiva,detalhada,mulheres,total,10240
+0918,Saúde pública e saúde coletiva,detalhada,mulheres,branca,5610
+0918,Saúde pública e saúde coletiva,detalhada,mulheres,preta,987
+0918,Saúde pública e saúde coletiva,detalhada,mulheres,amarela,180
+0918,Saúde pública e saúde coletiva,detalhada,mulheres,parda,3382
+0918,Saúde pública e saúde coletiva,detalhada,mulheres,indigena,75
+092,Bem-estar,especifica,total,total,395589
+092,Bem-estar,especifica,total,branca,187335
+092,Bem-estar,especifica,total,preta,46234
+092,Bem-estar,especifica,total,amarela,2060
+092,Bem-estar,especifica,total,parda,158654
+092,Bem-estar,especifica,total,indigena,1190
+092,Bem-estar,especifica,homens,total,28057
+092,Bem-estar,especifica,homens,branca,10913
+092,Bem-estar,especifica,homens,preta,4234
+092,Bem-estar,especifica,homens,amarela,193
+092,Bem-estar,especifica,homens,parda,12637
+092,Bem-estar,especifica,homens,indigena,80
+092,Bem-estar,especifica,mulheres,total,367532
+092,Bem-estar,especifica,mulheres,branca,176422
+092,Bem-estar,especifica,mulheres,preta,42000
+092,Bem-estar,especifica,mulheres,amarela,1868
+092,Bem-estar,especifica,mulheres,parda,146017
+092,Bem-estar,especifica,mulheres,indigena,1110
+0921,Assistência a idosos e a deficientes,detalhada,total,total,6407
+0921,Assistência a idosos e a deficientes,detalhada,total,branca,3716
+0921,Assistência a idosos e a deficientes,detalhada,total,preta,474
+0921,Assistência a idosos e a deficientes,detalhada,total,amarela,65
+0921,Assistência a idosos e a deficientes,detalhada,total,parda,2151
+0921,Assistência a idosos e a deficientes,detalhada,total,indigena,0
+0921,Assistência a idosos e a deficientes,detalhada,homens,total,914
+0921,Assistência a idosos e a deficientes,detalhada,homens,branca,371
+0921,Assistência a idosos e a deficientes,detalhada,homens,preta,96
+0921,Assistência a idosos e a deficientes,detalhada,homens,amarela,36
+0921,Assistência a idosos e a deficientes,detalhada,homens,parda,410
+0921,Assistência a idosos e a deficientes,detalhada,homens,indigena,0
+0921,Assistência a idosos e a deficientes,detalhada,mulheres,total,5493
+0921,Assistência a idosos e a deficientes,detalhada,mulheres,branca,3344
+0921,Assistência a idosos e a deficientes,detalhada,mulheres,preta,378
+0921,Assistência a idosos e a deficientes,detalhada,mulheres,amarela,29
+0921,Assistência a idosos e a deficientes,detalhada,mulheres,parda,1742
+0921,Assistência a idosos e a deficientes,detalhada,mulheres,indigena,0
+0923,Serviço social,detalhada,total,total,389182
+0923,Serviço social,detalhada,total,branca,183619
+0923,Serviço social,detalhada,total,preta,45760
+0923,Serviço social,detalhada,total,amarela,1995
+0923,Serviço social,detalhada,total,parda,156503
+0923,Serviço social,detalhada,total,indigena,1190
+0923,Serviço social,detalhada,homens,total,27143
+0923,Serviço social,detalhada,homens,branca,10542
+0923,Serviço social,detalhada,homens,preta,4137
+0923,Serviço social,detalhada,homens,amarela,157
+0923,Serviço social,detalhada,homens,parda,12227
+0923,Serviço social,detalhada,homens,indigena,80
+0923,Serviço social,detalhada,mulheres,total,362039
+0923,Serviço social,detalhada,mulheres,branca,173077
+0923,Serviço social,detalhada,mulheres,preta,41622
+0923,Serviço social,detalhada,mulheres,amarela,1839
+0923,Serviço social,detalhada,mulheres,parda,144276
+0923,Serviço social,detalhada,mulheres,indigena,1110
+098,Programas interdisciplinares e cursos gerais abrangendo saúde e bem-estar,especifica,total,total,29794
+098,Programas interdisciplinares e cursos gerais abrangendo saúde e bem-estar,especifica,total,branca,20687
+098,Programas interdisciplinares e cursos gerais abrangendo saúde e bem-estar,especifica,total,preta,1490
+098,Programas interdisciplinares e cursos gerais abrangendo saúde e bem-estar,especifica,total,amarela,641
+098,Programas interdisciplinares e cursos gerais abrangendo saúde e bem-estar,especifica,total,parda,6829
+098,Programas interdisciplinares e cursos gerais abrangendo saúde e bem-estar,especifica,total,indigena,121
+098,Programas interdisciplinares e cursos gerais abrangendo saúde e bem-estar,especifica,homens,total,13074
+098,Programas interdisciplinares e cursos gerais abrangendo saúde e bem-estar,especifica,homens,branca,9296
+098,Programas interdisciplinares e cursos gerais abrangendo saúde e bem-estar,especifica,homens,preta,699
+098,Programas interdisciplinares e cursos gerais abrangendo saúde e bem-estar,especifica,homens,amarela,190
+098,Programas interdisciplinares e cursos gerais abrangendo saúde e bem-estar,especifica,homens,parda,2823
+098,Programas interdisciplinares e cursos gerais abrangendo saúde e bem-estar,especifica,homens,indigena,66
+098,Programas interdisciplinares e cursos gerais abrangendo saúde e bem-estar,especifica,mulheres,total,16720
+098,Programas interdisciplinares e cursos gerais abrangendo saúde e bem-estar,especifica,mulheres,branca,11391
+098,Programas interdisciplinares e cursos gerais abrangendo saúde e bem-estar,especifica,mulheres,preta,791
+098,Programas interdisciplinares e cursos gerais abrangendo saúde e bem-estar,especifica,mulheres,amarela,450
+098,Programas interdisciplinares e cursos gerais abrangendo saúde e bem-estar,especifica,mulheres,parda,4006
+098,Programas interdisciplinares e cursos gerais abrangendo saúde e bem-estar,especifica,mulheres,indigena,55
+0988,Programas interdisciplinares e cursos gerais abrangendo saúde e bem-estar,detalhada,total,total,29794
+0988,Programas interdisciplinares e cursos gerais abrangendo saúde e bem-estar,detalhada,total,branca,20687
+0988,Programas interdisciplinares e cursos gerais abrangendo saúde e bem-estar,detalhada,total,preta,1490
+0988,Programas interdisciplinares e cursos gerais abrangendo saúde e bem-estar,detalhada,total,amarela,641
+0988,Programas interdisciplinares e cursos gerais abrangendo saúde e bem-estar,detalhada,total,parda,6829
+0988,Programas interdisciplinares e cursos gerais abrangendo saúde e bem-estar,detalhada,total,indigena,121
+0988,Programas interdisciplinares e cursos gerais abrangendo saúde e bem-estar,detalhada,homens,total,13074
+0988,Programas interdisciplinares e cursos gerais abrangendo saúde e bem-estar,detalhada,homens,branca,9296
+0988,Programas interdisciplinares e cursos gerais abrangendo saúde e bem-estar,detalhada,homens,preta,699
+0988,Programas interdisciplinares e cursos gerais abrangendo saúde e bem-estar,detalhada,homens,amarela,190
+0988,Programas interdisciplinares e cursos gerais abrangendo saúde e bem-estar,detalhada,homens,parda,2823
+0988,Programas interdisciplinares e cursos gerais abrangendo saúde e bem-estar,detalhada,homens,indigena,66
+0988,Programas interdisciplinares e cursos gerais abrangendo saúde e bem-estar,detalhada,mulheres,total,16720
+0988,Programas interdisciplinares e cursos gerais abrangendo saúde e bem-estar,detalhada,mulheres,branca,11391
+0988,Programas interdisciplinares e cursos gerais abrangendo saúde e bem-estar,detalhada,mulheres,preta,791
+0988,Programas interdisciplinares e cursos gerais abrangendo saúde e bem-estar,detalhada,mulheres,amarela,450
+0988,Programas interdisciplinares e cursos gerais abrangendo saúde e bem-estar,detalhada,mulheres,parda,4006
+0988,Programas interdisciplinares e cursos gerais abrangendo saúde e bem-estar,detalhada,mulheres,indigena,55
+10,Serviços,geral,total,total,499370
+10,Serviços,geral,total,branca,287269
+10,Serviços,geral,total,preta,43081
+10,Serviços,geral,total,amarela,5882
+10,Serviços,geral,total,parda,161816
+10,Serviços,geral,total,indigena,1207
+10,Serviços,geral,homens,total,212433
+10,Serviços,geral,homens,branca,116347
+10,Serviços,geral,homens,preta,20233
+10,Serviços,geral,homens,amarela,2212
+10,Serviços,geral,homens,parda,73061
+10,Serviços,geral,homens,indigena,499
+10,Serviços,geral,mulheres,total,286938
+10,Serviços,geral,mulheres,branca,170922
+10,Serviços,geral,mulheres,preta,22849
+10,Serviços,geral,mulheres,amarela,3670
+10,Serviços,geral,mulheres,parda,88756
+10,Serviços,geral,mulheres,indigena,709
+101,Serviços pessoais,especifica,total,total,331743
+101,Serviços pessoais,especifica,total,branca,202978
+101,Serviços pessoais,especifica,total,preta,26436
+101,Serviços pessoais,especifica,total,amarela,5094
+101,Serviços pessoais,especifica,total,parda,96287
+101,Serviços pessoais,especifica,total,indigena,928
+101,Serviços pessoais,especifica,homens,total,78235
+101,Serviços pessoais,especifica,homens,branca,48173
+101,Serviços pessoais,especifica,homens,preta,7037
+101,Serviços pessoais,especifica,homens,amarela,1500
+101,Serviços pessoais,especifica,homens,parda,21255
+101,Serviços pessoais,especifica,homens,indigena,269
+101,Serviços pessoais,especifica,mulheres,total,253508
+101,Serviços pessoais,especifica,mulheres,branca,154805
+101,Serviços pessoais,especifica,mulheres,preta,19399
+101,Serviços pessoais,especifica,mulheres,amarela,3594
+101,Serviços pessoais,especifica,mulheres,parda,75031
+101,Serviços pessoais,especifica,mulheres,indigena,659
+1011,Serviços domésticos,detalhada,total,total,4108
+1011,Serviços domésticos,detalhada,total,branca,2842
+1011,Serviços domésticos,detalhada,total,preta,315
+1011,Serviços domésticos,detalhada,total,amarela,105
+1011,Serviços domésticos,detalhada,total,parda,835
+1011,Serviços domésticos,detalhada,total,indigena,10
+1011,Serviços domésticos,detalhada,homens,total,171
+1011,Serviços domésticos,detalhada,homens,branca,135
+1011,Serviços domésticos,detalhada,homens,preta,32
+1011,Serviços domésticos,detalhada,homens,amarela,0
+1011,Serviços domésticos,detalhada,homens,parda,4
+1011,Serviços domésticos,detalhada,homens,indigena,0
+1011,Serviços domésticos,detalhada,mulheres,total,3937
+1011,Serviços domésticos,detalhada,mulheres,branca,2708
+1011,Serviços domésticos,detalhada,mulheres,preta,284
+1011,Serviços domésticos,detalhada,mulheres,amarela,105
+1011,Serviços domésticos,detalhada,mulheres,parda,831
+1011,Serviços domésticos,detalhada,mulheres,indigena,10
+1012,Serviços de beleza,detalhada,total,total,96456
+1012,Serviços de beleza,detalhada,total,branca,55303
+1012,Serviços de beleza,detalhada,total,preta,7422
+1012,Serviços de beleza,detalhada,total,amarela,784
+1012,Serviços de beleza,detalhada,total,parda,32636
+1012,Serviços de beleza,detalhada,total,indigena,300
+1012,Serviços de beleza,detalhada,homens,total,2268
+1012,Serviços de beleza,detalhada,homens,branca,959
+1012,Serviços de beleza,detalhada,homens,preta,264
+1012,Serviços de beleza,detalhada,homens,amarela,11
+1012,Serviços de beleza,detalhada,homens,parda,1023
+1012,Serviços de beleza,detalhada,homens,indigena,10
+1012,Serviços de beleza,detalhada,mulheres,total,94188
+1012,Serviços de beleza,detalhada,mulheres,branca,54344
+1012,Serviços de beleza,detalhada,mulheres,preta,7158
+1012,Serviços de beleza,detalhada,mulheres,amarela,773
+1012,Serviços de beleza,detalhada,mulheres,parda,31613
+1012,Serviços de beleza,detalhada,mulheres,indigena,290
+1013,Serviços de alimentação,detalhada,total,total,81623
+1013,Serviços de alimentação,detalhada,total,branca,47142
+1013,Serviços de alimentação,detalhada,total,preta,7841
+1013,Serviços de alimentação,detalhada,total,amarela,1507
+1013,Serviços de alimentação,detalhada,total,parda,24922
+1013,Serviços de alimentação,detalhada,total,indigena,200
+1013,Serviços de alimentação,detalhada,homens,total,34562
+1013,Serviços de alimentação,detalhada,homens,branca,20147
+1013,Serviços de alimentação,detalhada,homens,preta,3340
+1013,Serviços de alimentação,detalhada,homens,amarela,814
+1013,Serviços de alimentação,detalhada,homens,parda,10160
+1013,Serviços de alimentação,detalhada,homens,indigena,101
+1013,Serviços de alimentação,detalhada,mulheres,total,47061
+1013,Serviços de alimentação,detalhada,mulheres,branca,26995
+1013,Serviços de alimentação,detalhada,mulheres,preta,4501
+1013,Serviços de alimentação,detalhada,mulheres,amarela,693
+1013,Serviços de alimentação,detalhada,mulheres,parda,14762
+1013,Serviços de alimentação,detalhada,mulheres,indigena,100
+1014,Esportes e lazer,detalhada,total,total,1017
+1014,Esportes e lazer,detalhada,total,branca,618
+1014,Esportes e lazer,detalhada,total,preta,93
+1014,Esportes e lazer,detalhada,total,amarela,5
+1014,Esportes e lazer,detalhada,total,parda,301
+1014,Esportes e lazer,detalhada,total,indigena,0
+1014,Esportes e lazer,detalhada,homens,total,709
+1014,Esportes e lazer,detalhada,homens,branca,428
+1014,Esportes e lazer,detalhada,homens,preta,69
+1014,Esportes e lazer,detalhada,homens,amarela,0
+1014,Esportes e lazer,detalhada,homens,parda,212
+1014,Esportes e lazer,detalhada,homens,indigena,0
+1014,Esportes e lazer,detalhada,mulheres,total,307
+1014,Esportes e lazer,detalhada,mulheres,branca,190
+1014,Esportes e lazer,detalhada,mulheres,preta,24
+1014,Esportes e lazer,detalhada,mulheres,amarela,5
+1014,Esportes e lazer,detalhada,mulheres,parda,89
+1014,Esportes e lazer,detalhada,mulheres,indigena,0
+1015,Turismo e hotelaria,detalhada,total,total,148540
+1015,Turismo e hotelaria,detalhada,total,branca,97072
+1015,Turismo e hotelaria,detalhada,total,preta,10765
+1015,Turismo e hotelaria,detalhada,total,amarela,2693
+1015,Turismo e hotelaria,detalhada,total,parda,37592
+1015,Turismo e hotelaria,detalhada,total,indigena,418
+1015,Turismo e hotelaria,detalhada,homens,total,40525
+1015,Turismo e hotelaria,detalhada,homens,branca,26504
+1015,Turismo e hotelaria,detalhada,homens,preta,3332
+1015,Turismo e hotelaria,detalhada,homens,amarela,675
+1015,Turismo e hotelaria,detalhada,homens,parda,9855
+1015,Turismo e hotelaria,detalhada,homens,indigena,158
+1015,Turismo e hotelaria,detalhada,mulheres,total,108015
+1015,Turismo e hotelaria,detalhada,mulheres,branca,70568
+1015,Turismo e hotelaria,detalhada,mulheres,preta,7433
+1015,Turismo e hotelaria,detalhada,mulheres,amarela,2018
+1015,Turismo e hotelaria,detalhada,mulheres,parda,27737
+1015,Turismo e hotelaria,detalhada,mulheres,indigena,260
+102,Higiene e serviços de saúde ocupacional,especifica,total,total,49978
+102,Higiene e serviços de saúde ocupacional,especifica,total,branca,24961
+102,Higiene e serviços de saúde ocupacional,especifica,total,preta,5021
+102,Higiene e serviços de saúde ocupacional,especifica,total,amarela,244
+102,Higiene e serviços de saúde ocupacional,especifica,total,parda,19649
+102,Higiene e serviços de saúde ocupacional,especifica,total,indigena,92
+102,Higiene e serviços de saúde ocupacional,especifica,homens,total,31220
+102,Higiene e serviços de saúde ocupacional,especifica,homens,branca,15905
+102,Higiene e serviços de saúde ocupacional,especifica,homens,preta,3015
+102,Higiene e serviços de saúde ocupacional,especifica,homens,amarela,209
+102,Higiene e serviços de saúde ocupacional,especifica,homens,parda,12025
+102,Higiene e serviços de saúde ocupacional,especifica,homens,indigena,67
+102,Higiene e serviços de saúde ocupacional,especifica,mulheres,total,18758
+102,Higiene e serviços de saúde ocupacional,especifica,mulheres,branca,9056
+102,Higiene e serviços de saúde ocupacional,especifica,mulheres,preta,2006
+102,Higiene e serviços de saúde ocupacional,especifica,mulheres,amarela,34
+102,Higiene e serviços de saúde ocupacional,especifica,mulheres,parda,7624
+102,Higiene e serviços de saúde ocupacional,especifica,mulheres,indigena,26
+1022,Saúde e segurança no trabalho,detalhada,total,total,49978
+1022,Saúde e segurança no trabalho,detalhada,total,branca,24961
+1022,Saúde e segurança no trabalho,detalhada,total,preta,5021
+1022,Saúde e segurança no trabalho,detalhada,total,amarela,244
+1022,Saúde e segurança no trabalho,detalhada,total,parda,19649
+1022,Saúde e segurança no trabalho,detalhada,total,indigena,92
+1022,Saúde e segurança no trabalho,detalhada,homens,total,31220
+1022,Saúde e segurança no trabalho,detalhada,homens,branca,15905
+1022,Saúde e segurança no trabalho,detalhada,homens,preta,3015
+1022,Saúde e segurança no trabalho,detalhada,homens,amarela,209
+1022,Saúde e segurança no trabalho,detalhada,homens,parda,12025
+1022,Saúde e segurança no trabalho,detalhada,homens,indigena,67
+1022,Saúde e segurança no trabalho,detalhada,mulheres,total,18758
+1022,Saúde e segurança no trabalho,detalhada,mulheres,branca,9056
+1022,Saúde e segurança no trabalho,detalhada,mulheres,preta,2006
+1022,Saúde e segurança no trabalho,detalhada,mulheres,amarela,34
+1022,Saúde e segurança no trabalho,detalhada,mulheres,parda,7624
+1022,Saúde e segurança no trabalho,detalhada,mulheres,indigena,26
+103,Serviços de segurança,especifica,total,total,95200
+103,Serviços de segurança,especifica,total,branca,43702
+103,Serviços de segurança,especifica,total,preta,10226
+103,Serviços de segurança,especifica,total,amarela,413
+103,Serviços de segurança,especifica,total,parda,40627
+103,Serviços de segurança,especifica,total,indigena,151
+103,Serviços de segurança,especifica,homens,total,83515
+103,Serviços de segurança,especifica,homens,branca,38574
+103,Serviços de segurança,especifica,homens,preta,9012
+103,Serviços de segurança,especifica,homens,amarela,371
+103,Serviços de segurança,especifica,homens,parda,35337
+103,Serviços de segurança,especifica,homens,indigena,138
+103,Serviços de segurança,especifica,mulheres,total,11685
+103,Serviços de segurança,especifica,mulheres,branca,5128
+103,Serviços de segurança,especifica,mulheres,preta,1214
+103,Serviços de segurança,especifica,mulheres,amarela,41
+103,Serviços de segurança,especifica,mulheres,parda,5290
+103,Serviços de segurança,especifica,mulheres,indigena,12
+1031,Setor militar e de defesa,detalhada,total,total,37436
+1031,Setor militar e de defesa,detalhada,total,branca,20264
+1031,Setor militar e de defesa,detalhada,total,preta,2931
+1031,Setor militar e de defesa,detalhada,total,amarela,189
+1031,Setor militar e de defesa,detalhada,total,parda,13991
+1031,Setor militar e de defesa,detalhada,total,indigena,38
+1031,Setor militar e de defesa,detalhada,homens,total,35308
+1031,Setor militar e de defesa,detalhada,homens,branca,19134
+1031,Setor militar e de defesa,detalhada,homens,preta,2766
+1031,Setor militar e de defesa,detalhada,homens,amarela,182
+1031,Setor militar e de defesa,detalhada,homens,parda,13165
+1031,Setor militar e de defesa,detalhada,homens,indigena,38
+1031,Setor militar e de defesa,detalhada,mulheres,total,2128
+1031,Setor militar e de defesa,detalhada,mulheres,branca,1130
+1031,Setor militar e de defesa,detalhada,mulheres,preta,165
+1031,Setor militar e de defesa,detalhada,mulheres,amarela,7
+1031,Setor militar e de defesa,detalhada,mulheres,parda,826
+1031,Setor militar e de defesa,detalhada,mulheres,indigena,0
+1032,Proteção de pessoas e de propriedades,detalhada,total,total,57764
+1032,Proteção de pessoas e de propriedades,detalhada,total,branca,23438
+1032,Proteção de pessoas e de propriedades,detalhada,total,preta,7295
+1032,Proteção de pessoas e de propriedades,detalhada,total,amarela,224
+1032,Proteção de pessoas e de propriedades,detalhada,total,parda,26636
+1032,Proteção de pessoas e de propriedades,detalhada,total,indigena,112
+1032,Proteção de pessoas e de propriedades,detalhada,homens,total,48206
+1032,Proteção de pessoas e de propriedades,detalhada,homens,branca,19440
+1032,Proteção de pessoas e de propriedades,detalhada,homens,preta,6246
+1032,Proteção de pessoas e de propriedades,detalhada,homens,amarela,189
+1032,Proteção de pessoas e de propriedades,detalhada,homens,parda,22171
+1032,Proteção de pessoas e de propriedades,detalhada,homens,indigena,100
+1032,Proteção de pessoas e de propriedades,detalhada,mulheres,total,9557
+1032,Proteção de pessoas e de propriedades,detalhada,mulheres,branca,3997
+1032,Proteção de pessoas e de propriedades,detalhada,mulheres,preta,1049
+1032,Proteção de pessoas e de propriedades,detalhada,mulheres,amarela,34
+1032,Proteção de pessoas e de propriedades,detalhada,mulheres,parda,4464
+1032,Proteção de pessoas e de propriedades,detalhada,mulheres,indigena,12
+104,Serviços de transporte,especifica,total,total,22437
+104,Serviços de transporte,especifica,total,branca,15617
+104,Serviços de transporte,especifica,total,preta,1399
+104,Serviços de transporte,especifica,total,amarela,131
+104,Serviços de transporte,especifica,total,parda,5254
+104,Serviços de transporte,especifica,total,indigena,36
+104,Serviços de transporte,especifica,homens,total,19463
+104,Serviços de transporte,especifica,homens,branca,13695
+104,Serviços de transporte,especifica,homens,preta,1168
+104,Serviços de transporte,especifica,homens,amarela,131
+104,Serviços de transporte,especifica,homens,parda,4444
+104,Serviços de transporte,especifica,homens,indigena,25
+104,Serviços de transporte,especifica,mulheres,total,2974
+104,Serviços de transporte,especifica,mulheres,branca,1922
+104,Serviços de transporte,especifica,mulheres,preta,230
+104,Serviços de transporte,especifica,mulheres,amarela,0
+104,Serviços de transporte,especifica,mulheres,parda,810
+104,Serviços de transporte,especifica,mulheres,indigena,11
+1041,Serviços de transporte,detalhada,total,total,22437
+1041,Serviços de transporte,detalhada,total,branca,15617
+1041,Serviços de transporte,detalhada,total,preta,1399
+1041,Serviços de transporte,detalhada,total,amarela,131
+1041,Serviços de transporte,detalhada,total,parda,5254
+1041,Serviços de transporte,detalhada,total,indigena,36
+1041,Serviços de transporte,detalhada,homens,total,19463
+1041,Serviços de transporte,detalhada,homens,branca,13695
+1041,Serviços de transporte,detalhada,homens,preta,1168
+1041,Serviços de transporte,detalhada,homens,amarela,131
+1041,Serviços de transporte,detalhada,homens,parda,4444
+1041,Serviços de transporte,detalhada,homens,indigena,25
+1041,Serviços de transporte,detalhada,mulheres,total,2974
+1041,Serviços de transporte,detalhada,mulheres,branca,1922
+1041,Serviços de transporte,detalhada,mulheres,preta,230
+1041,Serviços de transporte,detalhada,mulheres,amarela,0
+1041,Serviços de transporte,detalhada,mulheres,parda,810
+1041,Serviços de transporte,detalhada,mulheres,indigena,11
+108,Programas interdisciplinares e cursos gerais abrangendo serviços,especifica,total,total,12
+108,Programas interdisciplinares e cursos gerais abrangendo serviços,especifica,total,branca,12
+108,Programas interdisciplinares e cursos gerais abrangendo serviços,especifica,total,preta,0
+108,Programas interdisciplinares e cursos gerais abrangendo serviços,especifica,total,amarela,0
+108,Programas interdisciplinares e cursos gerais abrangendo serviços,especifica,total,parda,0
+108,Programas interdisciplinares e cursos gerais abrangendo serviços,especifica,total,indigena,0
+108,Programas interdisciplinares e cursos gerais abrangendo serviços,especifica,homens,total,0
+108,Programas interdisciplinares e cursos gerais abrangendo serviços,especifica,homens,branca,0
+108,Programas interdisciplinares e cursos gerais abrangendo serviços,especifica,homens,preta,0
+108,Programas interdisciplinares e cursos gerais abrangendo serviços,especifica,homens,amarela,0
+108,Programas interdisciplinares e cursos gerais abrangendo serviços,especifica,homens,parda,0
+108,Programas interdisciplinares e cursos gerais abrangendo serviços,especifica,homens,indigena,0
+108,Programas interdisciplinares e cursos gerais abrangendo serviços,especifica,mulheres,total,12
+108,Programas interdisciplinares e cursos gerais abrangendo serviços,especifica,mulheres,branca,12
+108,Programas interdisciplinares e cursos gerais abrangendo serviços,especifica,mulheres,preta,0
+108,Programas interdisciplinares e cursos gerais abrangendo serviços,especifica,mulheres,amarela,0
+108,Programas interdisciplinares e cursos gerais abrangendo serviços,especifica,mulheres,parda,0
+108,Programas interdisciplinares e cursos gerais abrangendo serviços,especifica,mulheres,indigena,0
+1088,Programas interdisciplinares e cursos gerais abrangendo serviços,detalhada,total,total,12
+1088,Programas interdisciplinares e cursos gerais abrangendo serviços,detalhada,total,branca,12
+1088,Programas interdisciplinares e cursos gerais abrangendo serviços,detalhada,total,preta,0
+1088,Programas interdisciplinares e cursos gerais abrangendo serviços,detalhada,total,amarela,0
+1088,Programas interdisciplinares e cursos gerais abrangendo serviços,detalhada,total,parda,0
+1088,Programas interdisciplinares e cursos gerais abrangendo serviços,detalhada,total,indigena,0
+1088,Programas interdisciplinares e cursos gerais abrangendo serviços,detalhada,homens,total,0
+1088,Programas interdisciplinares e cursos gerais abrangendo serviços,detalhada,homens,branca,0
+1088,Programas interdisciplinares e cursos gerais abrangendo serviços,detalhada,homens,preta,0
+1088,Programas interdisciplinares e cursos gerais abrangendo serviços,detalhada,homens,amarela,0
+1088,Programas interdisciplinares e cursos gerais abrangendo serviços,detalhada,homens,parda,0
+1088,Programas interdisciplinares e cursos gerais abrangendo serviços,detalhada,homens,indigena,0
+1088,Programas interdisciplinares e cursos gerais abrangendo serviços,detalhada,mulheres,total,12
+1088,Programas interdisciplinares e cursos gerais abrangendo serviços,detalhada,mulheres,branca,12
+1088,Programas interdisciplinares e cursos gerais abrangendo serviços,detalhada,mulheres,preta,0
+1088,Programas interdisciplinares e cursos gerais abrangendo serviços,detalhada,mulheres,amarela,0
+1088,Programas interdisciplinares e cursos gerais abrangendo serviços,detalhada,mulheres,parda,0
+1088,Programas interdisciplinares e cursos gerais abrangendo serviços,detalhada,mulheres,indigena,0
+11,Não sabe e graduação mal especificada,geral,total,total,836493
+11,Não sabe e graduação mal especificada,geral,total,branca,471233
+11,Não sabe e graduação mal especificada,geral,total,preta,74839
+11,Não sabe e graduação mal especificada,geral,total,amarela,6902
+11,Não sabe e graduação mal especificada,geral,total,parda,279501
+11,Não sabe e graduação mal especificada,geral,total,indigena,3899
+11,Não sabe e graduação mal especificada,geral,homens,total,352469
+11,Não sabe e graduação mal especificada,geral,homens,branca,200852
+11,Não sabe e graduação mal especificada,geral,homens,preta,32326
+11,Não sabe e graduação mal especificada,geral,homens,amarela,3497
+11,Não sabe e graduação mal especificada,geral,homens,parda,114019
+11,Não sabe e graduação mal especificada,geral,homens,indigena,1745
+11,Não sabe e graduação mal especificada,geral,mulheres,total,484025
+11,Não sabe e graduação mal especificada,geral,mulheres,branca,270381
+11,Não sabe e graduação mal especificada,geral,mulheres,preta,42513
+11,Não sabe e graduação mal especificada,geral,mulheres,amarela,3405
+11,Não sabe e graduação mal especificada,geral,mulheres,parda,165482
+11,Não sabe e graduação mal especificada,geral,mulheres,indigena,2154
+111,Não sabe,especifica,total,total,9944
+111,Não sabe,especifica,total,branca,5156
+111,Não sabe,especifica,total,preta,815
+111,Não sabe,especifica,total,amarela,198
+111,Não sabe,especifica,total,parda,3631
+111,Não sabe,especifica,total,indigena,143
+111,Não sabe,especifica,homens,total,5378
+111,Não sabe,especifica,homens,branca,2651
+111,Não sabe,especifica,homens,preta,449
+111,Não sabe,especifica,homens,amarela,67
+111,Não sabe,especifica,homens,parda,2102
+111,Não sabe,especifica,homens,indigena,109
+111,Não sabe,especifica,mulheres,total,4566
+111,Não sabe,especifica,mulheres,branca,2505
+111,Não sabe,especifica,mulheres,preta,366
+111,Não sabe,especifica,mulheres,amarela,131
+111,Não sabe,especifica,mulheres,parda,1529
+111,Não sabe,especifica,mulheres,indigena,34
+1111,Não sabe,detalhada,total,total,9944
+1111,Não sabe,detalhada,total,branca,5156
+1111,Não sabe,detalhada,total,preta,815
+1111,Não sabe,detalhada,total,amarela,198
+1111,Não sabe,detalhada,total,parda,3631
+1111,Não sabe,detalhada,total,indigena,143
+1111,Não sabe,detalhada,homens,total,5378
+1111,Não sabe,detalhada,homens,branca,2651
+1111,Não sabe,detalhada,homens,preta,449
+1111,Não sabe,detalhada,homens,amarela,67
+1111,Não sabe,detalhada,homens,parda,2102
+1111,Não sabe,detalhada,homens,indigena,109
+1111,Não sabe,detalhada,mulheres,total,4566
+1111,Não sabe,detalhada,mulheres,branca,2505
+1111,Não sabe,detalhada,mulheres,preta,366
+1111,Não sabe,detalhada,mulheres,amarela,131
+1111,Não sabe,detalhada,mulheres,parda,1529
+1111,Não sabe,detalhada,mulheres,indigena,34
+112,Graduação superior mal especificada,especifica,total,total,826550
+112,Graduação superior mal especificada,especifica,total,branca,466077
+112,Graduação superior mal especificada,especifica,total,preta,74024
+112,Graduação superior mal especificada,especifica,total,amarela,6703
+112,Graduação superior mal especificada,especifica,total,parda,275869
+112,Graduação superior mal especificada,especifica,total,indigena,3756
+112,Graduação superior mal especificada,especifica,homens,total,347091
+112,Graduação superior mal especificada,especifica,homens,branca,198201
+112,Graduação superior mal especificada,especifica,homens,preta,31877
+112,Graduação superior mal especificada,especifica,homens,amarela,3430
+112,Graduação superior mal especificada,especifica,homens,parda,111917
+112,Graduação superior mal especificada,especifica,homens,indigena,1636
+112,Graduação superior mal especificada,especifica,mulheres,total,479459
+112,Graduação superior mal especificada,especifica,mulheres,branca,267876
+112,Graduação superior mal especificada,especifica,mulheres,preta,42146
+112,Graduação superior mal especificada,especifica,mulheres,amarela,3274
+112,Graduação superior mal especificada,especifica,mulheres,parda,163953
+112,Graduação superior mal especificada,especifica,mulheres,indigena,2120
+1121,Graduação superior mal especificada,detalhada,total,total,826550
+1121,Graduação superior mal especificada,detalhada,total,branca,466077
+1121,Graduação superior mal especificada,detalhada,total,preta,74024
+1121,Graduação superior mal especificada,detalhada,total,amarela,6703
+1121,Graduação superior mal especificada,detalhada,total,parda,275869
+1121,Graduação superior mal especificada,detalhada,total,indigena,3756
+1121,Graduação superior mal especificada,detalhada,homens,total,347091
+1121,Graduação superior mal especificada,detalhada,homens,branca,198201
+1121,Graduação superior mal especificada,detalhada,homens,preta,31877
+1121,Graduação superior mal especificada,detalhada,homens,amarela,3430
+1121,Graduação superior mal especificada,detalhada,homens,parda,111917
+1121,Graduação superior mal especificada,detalhada,homens,indigena,1636
+1121,Graduação superior mal especificada,detalhada,mulheres,total,479459
+1121,Graduação superior mal especificada,detalhada,mulheres,branca,267876
+1121,Graduação superior mal especificada,detalhada,mulheres,preta,42146
+1121,Graduação superior mal especificada,detalhada,mulheres,amarela,3274
+1121,Graduação superior mal especificada,detalhada,mulheres,parda,163953
+1121,Graduação superior mal especificada,detalhada,mulheres,indigena,2120

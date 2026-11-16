@@ -13,6 +13,7 @@ plantados estão em `gabarito.json`.
 ```
 src/          código da análise
 data/fontes/  arquivos oficiais da Cine e do IBGE, sem modificação (ver FONTES.md)
+data/         as fontes em CSV, geradas por src/fontes.py
 tests/        testes, sem rede
 outputs/      saídas geradas, por execução, fora do git
 ```
