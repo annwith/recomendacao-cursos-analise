@@ -109,3 +109,14 @@ cod_area,area,tipo,eixo,contagem,x,w
 08,"Agricultura, silvicultura, pesca e veterinária",propria,part_indigena,908.0,0.0016922365851112999,-0.0004590013256270619
 09,Saúde e bem-estar,propria,part_indigena,7986.0,0.0019260768520581962,-0.00022516105868016553
 10,Serviços,propria,part_indigena,1207.0,0.0024176022273187047,0.00026636431658034294
+00,Programas básicos,sem_valor,stem,,,0.0
+01,Educação,propria,stem,,0.0,-0.3
+02,Artes e humanidades,propria,stem,,0.0,-0.3
+03,"Ciências sociais, comunicação e informação",propria,stem,,0.0,-0.3
+04,"Negócios, administração e direito",propria,stem,,0.0,-0.3
+05,"Ciências naturais, matemática e estatística",propria,stem,,1.0,0.7
+06,Computação e Tecnologias da Informação e Comunicação (TIC),propria,stem,,1.0,0.7
+07,"Engenharia, produção e construção",propria,stem,,1.0,0.7
+08,"Agricultura, silvicultura, pesca e veterinária",propria,stem,,0.0,-0.3
+09,Saúde e bem-estar,propria,stem,,0.0,-0.3
+10,Serviços,propria,stem,,0.0,-0.3

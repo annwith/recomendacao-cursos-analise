@@ -1,4 +1,4 @@
-"""Testes dos eixos de proporção (D-018, D-019), sobre os CSVs de `data/`."""
+"""Testes dos eixos (D-018, D-019), sobre os CSVs de `data/`."""
 
 import pandas as pd
 import pytest
@@ -6,7 +6,7 @@ import pytest
 import eixos
 
 DATA = eixos.DATA
-EIXOS = ["sexo"] + [f"cor_{g}" for g in eixos.GRUPOS] + [f"part_{g}" for g in eixos.CORES]
+EIXOS = ["sexo"] + [f"cor_{g}" for g in eixos.GRUPOS] + [f"part_{g}" for g in eixos.CORES] + ["stem"]
 
 
 @pytest.fixture(scope="module")
@@ -79,3 +79,13 @@ def test_sensibilidade_troca_so_as_areas_pequenas(macro, detalhada):
     assert set(trocadas.loc[trocadas["eixo"] == "sexo", "cod_area"]) == {"0288", "0888", "1088"}
     x_macro = macro.set_index(["eixo", "cod_area"])["x"]
     assert trocadas["x_sens"].tolist() == [x_macro[k] for k in zip(trocadas["eixo"], trocadas["cod_area"].str[:2])]
+
+
+def test_stem(macro, detalhada):
+    # 27 das 84 áreas próprias e 3 das 10 macroáreas são STEM.
+    for tabela, centro in [(macro, 3 / 10), (detalhada, 27 / 84)]:
+        t = tabela[(tabela["eixo"] == "stem") & (tabela["tipo"] != "sem_valor")]
+        assert ((t["x"] == 1) == t["cod_area"].str[:2].isin(["05", "06", "07"])).all()
+        assert (t["x"] - t["w"]).round(12).unique().tolist() == [round(centro, 12)]
+    stem = detalhada[detalhada["eixo"] == "stem"]
+    assert stem["w_sens"].tolist() == stem["w"].tolist()

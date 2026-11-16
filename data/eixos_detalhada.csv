@@ -959,3 +959,99 @@ cod_area,area,tipo,eixo,contagem,x,w,x_sens,w_sens
 1041,Serviços de transporte,propria,part_indigena,36.0,0.001604492579221821,-0.0007093898209878497,0.0024176022273187047,-7.886223021852682e-05
 1088,Programas interdisciplinares abrangendo serviços,propria,part_indigena,0.0,0.0,-0.0023138824002096707,0.0024176022273187047,-7.886223021852682e-05
 1099,Programas abrangendo serviços em processo de definição da classificação,residual,part_indigena,1207.0,0.0024176022273187047,0.00010371982710903399,0.0024176022273187047,-7.886223021852682e-05
+0011,Programas básicos,sem_valor,stem,,,0.0,,0.0
+0111,Ciência da educação,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0112,Formação de professores de educação infantil,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0113,Formação de professores sem áreas específicas,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0114,Formação de professores em áreas específicas (exceto Letras),propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0115,Formação de professores de letras,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0119,Programas abrangendo educação em processo de definição da classificação,residual,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0188,Programas interdisciplinares abrangendo educação,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0211,"Produção audiovisual, de mídia e cultural",propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0212,"Moda, design de interiores e desenho industrial",propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0213,Belas artes,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0214,Artesanato,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0215,Música e artes cênicas,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0221,Religião e teologia,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0222,História e arqueologia,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0223,Filosofia e ética,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0231,Letras,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0288,Programas interdisciplinares abrangendo artes e humanidades,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0299,Programas abrangendo artes e humanidades em processo de definição da classificação,residual,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0311,Economia,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0312,Ciências sociais e políticas,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0313,Psicologia,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0321,Comunicação e reportagem,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0322,Ciência da informação e museologia,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0388,"Programas interdisciplinares abrangendo ciências sociais, comunicação e informação",propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0399,"Programas abrangendo ciências sociais, comunicação e informação em processo de definição da classificação",residual,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0411,Contabilidade e tributação,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0412,"Finanças, bancos e seguros",propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0413,Gestão e administração,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0414,Marketing e propaganda,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0415,Secretariado e trabalhos de escritório,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0416,Gestão comercial,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0421,Direito,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0488,"Programas interdisciplinares abrangendo negócios, administração e direito",propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0499,"Programas abrangendo negócios, administração e direito em processo de definição da classificação",residual,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0511,Biologia,propria,stem,,1.0,0.6785714285714286,1.0,0.6785714285714286
+0512,Bioquímica e biotecnologia,propria,stem,,1.0,0.6785714285714286,1.0,0.6785714285714286
+0521,Ciências ambientais,propria,stem,,1.0,0.6785714285714286,1.0,0.6785714285714286
+0531,Química,propria,stem,,1.0,0.6785714285714286,1.0,0.6785714285714286
+0532,Ciências da terra,propria,stem,,1.0,0.6785714285714286,1.0,0.6785714285714286
+0533,Física,propria,stem,,1.0,0.6785714285714286,1.0,0.6785714285714286
+0541,Matemática,propria,stem,,1.0,0.6785714285714286,1.0,0.6785714285714286
+0542,Estatística,propria,stem,,1.0,0.6785714285714286,1.0,0.6785714285714286
+0588,"Programas interdisciplinares abrangendo ciências naturais, matemática e estatística",propria,stem,,1.0,0.6785714285714286,1.0,0.6785714285714286
+0599,"Programas abrangendo ciências naturais, matemática e estatística em processo de definição da classificação",residual,stem,,1.0,0.6785714285714286,1.0,0.6785714285714286
+0612,Infraestrutura e gestão de TIC,propria,stem,,1.0,0.6785714285714286,1.0,0.6785714285714286
+0613,Análise e desenvolvimento de algoritmos e aplicações,propria,stem,,1.0,0.6785714285714286,1.0,0.6785714285714286
+0619,Programas abrangendo Computação e Tecnologias da Informação e Comunicação (TIC) em processo de definição da classificação,residual,stem,,1.0,0.6785714285714286,1.0,0.6785714285714286
+0681,Soluções computacionais para domínios específicos,propria,stem,,1.0,0.6785714285714286,1.0,0.6785714285714286
+0688,Programas interdisciplinares abrangendo computação e Tecnologias da Informação e Comunicação (TIC),propria,stem,,1.0,0.6785714285714286,1.0,0.6785714285714286
+0710,Engenharia e profissões correlatas sem definição precisa,residual,stem,,1.0,0.6785714285714286,1.0,0.6785714285714286
+0711,Engenharia química e de processos,propria,stem,,1.0,0.6785714285714286,1.0,0.6785714285714286
+0712,Tecnologia de proteção ambiental,propria,stem,,1.0,0.6785714285714286,1.0,0.6785714285714286
+0713,Eletricidade e energia,propria,stem,,1.0,0.6785714285714286,1.0,0.6785714285714286
+0714,Eletrônica e automação,propria,stem,,1.0,0.6785714285714286,1.0,0.6785714285714286
+0715,Engenharia mecânica e metalurgia,propria,stem,,1.0,0.6785714285714286,1.0,0.6785714285714286
+0716,"Veículos a motor, construção naval, aeronáutica, ferroviária e metroviária",propria,stem,,1.0,0.6785714285714286,1.0,0.6785714285714286
+0721,Processamento de alimentos,propria,stem,,1.0,0.6785714285714286,1.0,0.6785714285714286
+0722,Materiais,propria,stem,,1.0,0.6785714285714286,1.0,0.6785714285714286
+0723,"Têxteis (vestuário, calçados e couro)",propria,stem,,1.0,0.6785714285714286,1.0,0.6785714285714286
+0724,Mineração e extração,propria,stem,,1.0,0.6785714285714286,1.0,0.6785714285714286
+0725,Produção e processos de fabricação,propria,stem,,1.0,0.6785714285714286,1.0,0.6785714285714286
+0731,Arquitetura e planejamento urbano,propria,stem,,1.0,0.6785714285714286,1.0,0.6785714285714286
+0732,Engenharia civil e construção,propria,stem,,1.0,0.6785714285714286,1.0,0.6785714285714286
+0788,"Programas interdisciplinares abrangendo engenharia, produção e construção",propria,stem,,1.0,0.6785714285714286,1.0,0.6785714285714286
+0799,"Programas abrangendo engenharia, produção e construção em processo de definição da classificação",residual,stem,,1.0,0.6785714285714286,1.0,0.6785714285714286
+0811,"Produção agrícola, agropecuária e zootecnia",propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0812,Horticultura,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0821,Silvicultura,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0831,Pesca,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0841,Veterinária,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0888,"Programas interdisciplinares abrangendo agricultura, silvicultura, pesca e veterinária",propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0899,"Programas abrangendo agricultura, silvicultura, pesca e veterinária em processo de definição da classificação",residual,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0911,Odontologia,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0912,Medicina,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0913,Enfermagem,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0914,Tecnologia de diagnóstico e tratamento médico,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0915,"Promoção, prevenção, terapia e reabilitação",propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0916,Farmácia,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0917,Medicina e terapia tradicional e complementar,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0918,Saúde pública e saúde coletiva,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0921,Assistência a idosos e a deficientes,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0923,Serviço social,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0988,Programas interdisciplinares abrangendo saúde e bem-estar,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+0999,Programas abrangendo saúde e bem-estar em processo de definição da classificação,residual,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+1011,Serviços domésticos,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+1012,Serviços de beleza,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+1013,Serviços de alimentação,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+1014,Esportes e lazer,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+1015,Turismo e hotelaria,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+1022,Saúde e segurança no trabalho,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+1031,Setor militar e de defesa,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+1032,Proteção de pessoas e de propriedades,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+1041,Serviços de transporte,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+1088,Programas interdisciplinares abrangendo serviços,propria,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145
+1099,Programas abrangendo serviços em processo de definição da classificação,residual,stem,,0.0,-0.32142857142857145,0.0,-0.32142857142857145

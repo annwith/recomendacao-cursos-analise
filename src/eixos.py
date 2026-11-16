@@ -1,16 +1,18 @@
-"""Pesos dos eixos de proporção por área, nos dois níveis de análise.
+"""Pesos dos eixos por área, nos dois níveis de análise.
 
 Uso:
 
     pixi run python src/eixos.py
 
-Os eixos saem da Tabela 10065 (protocolo §3.4 e §5.1, D-018 e D-019):
+Os eixos de proporção saem da Tabela 10065, e E-STEM sai dos códigos da Cine
+(protocolo §3.4 e §5.1, D-018 e D-019):
 
 | Eixo | `x_a` | Contagem comparada ao limiar |
 |---|---|---|
 | `sexo` | mulheres / formados, com cor = total | formados |
 | `cor_g` | g / (g + branca), com sexo = total | formados de cor g |
 | `part_g` | g / (soma das cinco cores), com sexo = total | formados de cor g |
+| `stem` | 1 nas macroáreas 05, 06 e 07, 0 nas demais | nenhuma |
 
 `cor_g` é E-cor(g), dos testes confirmatórios g − branca, para g = preta,
 parda, amarela e indígena. `part_g` é E-part(g), do contraste descritivo de g
@@ -31,7 +33,8 @@ Regras comuns:
 - O centro `c` é a média simples de `x_a` entre as áreas próprias, e o peso
   é `w_a = x_a − c`.
 - Sensibilidade, só na área detalhada: uma área própria com contagem menor que
-  `LIMIAR` recebe o valor da macroárea, e o centro é recalculado.
+  `LIMIAR` recebe o valor da macroárea, e o centro é recalculado. E-STEM não
+  tem contagem, e `w_sens` repete `w`.
 
 Lê `data/cine_estrutura.csv`, `data/ibge_10065.csv` e
 `data/ponte_cine2026_ibge2022.csv`, e grava `data/eixos_macroarea.csv` e
@@ -47,6 +50,7 @@ DATA = Path(__file__).resolve().parent.parent / "data"
 LIMIAR = 100  # formados na contagem expandida da Tabela 10065 (D-018)
 CORES = ["branca", "preta", "parda", "amarela", "indigena"]
 GRUPOS = CORES[1:]  # os grupos comparados com branca
+STEM = ["05", "06", "07"]  # macroáreas STEM da Cine
 
 
 def contagens(ibge: pd.DataFrame) -> pd.DataFrame:
@@ -85,8 +89,11 @@ def montar(areas: pd.DataFrame, c: pd.DataFrame, macro: pd.DataFrame | None = No
             (`x_sens` e `w_sens`).
     """
     proprias = areas["tipo"] == "propria"
+    # E-STEM pelo código da macroárea; a área residual repete a sua macroárea.
+    stem = pd.Series(areas.index.str[:2].isin(STEM), index=areas.index, dtype=float)
+    eixos = proporcoes(c) | {"stem": (stem.where(areas["tipo"] != "sem_valor"), float("nan"))}
     partes = []
-    for eixo, (x, contagem) in proporcoes(c).items():
+    for eixo, (x, contagem) in eixos.items():
         t = areas.assign(eixo=eixo, contagem=contagem, x=x)
         t["w"] = centrar(t["x"], proprias)
         if macro is not None:
