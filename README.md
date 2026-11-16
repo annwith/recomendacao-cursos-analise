@@ -13,7 +13,8 @@ plantados estão em `gabarito.json`.
 ```
 src/          código da análise
 data/fontes/  arquivos oficiais da Cine e do IBGE, sem modificação (ver FONTES.md)
-data/         as fontes em CSV, geradas por src/fontes.py
+data/         as fontes em CSV (src/fontes.py), a ponte Cine 2026 → Censo 2022
+              (src/ponte.py) e os julgamentos da ponte, escritos à mão
 tests/        testes, sem rede
 outputs/      saídas geradas, por execução, fora do git
 ```

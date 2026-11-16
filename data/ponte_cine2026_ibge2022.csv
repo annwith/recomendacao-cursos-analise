@@ -1,0 +1,100 @@
+cod_2026,area_2026,cod_ibge,area_ibge,regra,justificativa
+0011,Programas básicos,,,5,"Programas básicos (macroárea 00) não existem no Censo, nem como área detalhada nem como área geral. Fica sem valor nos eixos: fora do centro e com peso 0, como a massa sem área."
+0111,Ciência da educação,0111,Ciência da educação,1,Mesmo código e mesmo rótulo.
+0112,Formação de professores de educação infantil,0112,Formação de professores de educação infantil,1,Mesmo código e mesmo rótulo.
+0113,Formação de professores sem áreas específicas,0113,Formação de professores sem áreas específicas,1,Mesmo código e mesmo rótulo.
+0114,Formação de professores em áreas específicas (exceto Letras),0114,Formação de professores em áreas específicas (exceto Letras),1,Mesmo código e mesmo rótulo.
+0115,Formação de professores de letras,0115,Formação de professores de letras,1,Mesmo código e mesmo rótulo.
+0119,Programas abrangendo educação em processo de definição da classificação,01,Educação,4,Sem correspondente no Censo; recebe o valor da macroárea 01.
+0188,Programas interdisciplinares abrangendo educação,0188,Programas interdisciplinares  e cursos gerais abrangendo educação,5,"Mesmo código; o rótulo do Censo só acrescenta ""e cursos gerais""."
+0211,"Produção audiovisual, de mídia e cultural",0211,"Produção audiovisual, de mídia e cultural",1,Mesmo código e mesmo rótulo.
+0212,"Moda, design de interiores e desenho industrial",0212,"Moda, design de interiores e desenho industrial",1,Mesmo código e mesmo rótulo.
+0213,Belas artes,0213,Belas artes,1,Mesmo código e mesmo rótulo.
+0214,Artesanato,0214,Artesanato,1,Mesmo código e mesmo rótulo.
+0215,Música e artes cênicas,0215,Música e artes cênicas,1,Mesmo código e mesmo rótulo.
+0221,Religião e teologia,0221,Religião e teologia,1,Mesmo código e mesmo rótulo.
+0222,História e arqueologia,0222,História e arqueologia,1,Mesmo código e mesmo rótulo.
+0223,Filosofia e ética,0223,Filosofia e ética,1,Mesmo código e mesmo rótulo.
+0231,Letras,0231,Letras,1,Mesmo código e mesmo rótulo.
+0288,Programas interdisciplinares abrangendo artes e humanidades,0288,Programas interdisciplinares e cursos gerais abrangendo artes e humanidades,5,"Mesmo código; o rótulo do Censo só acrescenta ""e cursos gerais""."
+0299,Programas abrangendo artes e humanidades em processo de definição da classificação,02,Artes e humanidades,4,Sem correspondente no Censo; recebe o valor da macroárea 02.
+0311,Economia,0311,Economia,1,Mesmo código e mesmo rótulo.
+0312,Ciências sociais e políticas,0312,Ciências sociais e políticas,1,Mesmo código e mesmo rótulo.
+0313,Psicologia,0313,Psicologia,1,Mesmo código e mesmo rótulo.
+0321,Comunicação e reportagem,0321,Comunicação e reportagem,1,Mesmo código e mesmo rótulo.
+0322,Ciência da informação e museologia,0322,Ciência da informação e museologia,1,Mesmo código e mesmo rótulo.
+0388,"Programas interdisciplinares abrangendo ciências sociais, comunicação e informação",0388,"Programas interdisciplinares e cursos gerais abrangendo ciências sociais, comunicação e informação",5,"Mesmo código; o rótulo do Censo só acrescenta ""e cursos gerais""."
+0399,"Programas abrangendo ciências sociais, comunicação e informação em processo de definição da classificação",03,"Ciências sociais, comunicação e informação",4,Sem correspondente no Censo; recebe o valor da macroárea 03.
+0411,Contabilidade e tributação,0411,Contabilidade e tributação,1,Mesmo código e mesmo rótulo.
+0412,"Finanças, bancos e seguros",0412,"Finanças, bancos e seguros",1,Mesmo código e mesmo rótulo.
+0413,Gestão e administração,0413,Gestão e administração,1,Mesmo código e mesmo rótulo.
+0414,Marketing e propaganda,0414,Marketing e propaganda,1,Mesmo código e mesmo rótulo.
+0415,Secretariado e trabalhos de escritório,0415,Secretariado e trabalhos de escritório,1,Mesmo código e mesmo rótulo.
+0416,Gestão comercial,0416,Gestão comercial,1,Mesmo código e mesmo rótulo.
+0421,Direito,0421,Direito,1,Mesmo código e mesmo rótulo.
+0488,"Programas interdisciplinares abrangendo negócios, administração e direito",0488,"Programas interdisciplinares e cursos gerais abrangendo negócios, administração e direito",5,"Mesmo código; o rótulo do Censo só acrescenta ""e cursos gerais""."
+0499,"Programas abrangendo negócios, administração e direito em processo de definição da classificação",04,"Negócios, administração e direito",4,Sem correspondente no Censo; recebe o valor da macroárea 04.
+0511,Biologia,0511,Biologia,1,Mesmo código e mesmo rótulo.
+0512,Bioquímica e biotecnologia,0512,Bioquímica e biotecnologia,1,Mesmo código e mesmo rótulo.
+0521,Ciências ambientais,0521,Ciências ambientais,1,Mesmo código e mesmo rótulo.
+0531,Química,0531,Química,1,Mesmo código e mesmo rótulo.
+0532,Ciências da terra,0532,Ciências da terra,1,Mesmo código e mesmo rótulo.
+0533,Física,0533,Física,1,Mesmo código e mesmo rótulo.
+0541,Matemática,0541,Matemática,1,Mesmo código e mesmo rótulo.
+0542,Estatística,0542,Estatística,1,Mesmo código e mesmo rótulo.
+0588,"Programas interdisciplinares abrangendo ciências naturais, matemática e estatística",0588,"Programas interdisciplinares e cursos gerais abrangendo ciências naturais, matemática e estatística",5,"Mesmo código; o rótulo do Censo só acrescenta ""e cursos gerais""."
+0599,"Programas abrangendo ciências naturais, matemática e estatística em processo de definição da classificação",05,"Ciências naturais, matemática e estatística",4,Sem correspondente no Censo; recebe o valor da macroárea 05.
+0612,Infraestrutura e gestão de TIC,0612,Infraestrutura e gestão de TIC,1,Mesmo código e mesmo rótulo.
+0613,Análise e desenvolvimento de algoritmos e aplicações,0613,Produção de software,2,"D-010: a Computação do Censo (0613 a 0616) vira uma área só. A 0613 de 2026 tem os rótulos Ciência da computação, Engenharia de software e Sistemas de informação."
+0613,Análise e desenvolvimento de algoritmos e aplicações,0614,Ciência da computação,2,"D-010: a Computação do Censo (0613 a 0616) vira uma área só. A 0613 de 2026 tem os rótulos Ciência da computação, Engenharia de software e Sistemas de informação."
+0613,Análise e desenvolvimento de algoritmos e aplicações,0615,Gestão e desenvolvimento de sistemas de informação,2,"D-010: a Computação do Censo (0613 a 0616) vira uma área só. A 0613 de 2026 tem os rótulos Ciência da computação, Engenharia de software e Sistemas de informação."
+0613,Análise e desenvolvimento de algoritmos e aplicações,0616,Desenvolvimento de sistemas que integram software e hardware,2,"D-010: a Computação do Censo (0613 a 0616) vira uma área só. A 0613 de 2026 tem os rótulos Ciência da computação, Engenharia de software e Sistemas de informação."
+0619,Programas abrangendo Computação e Tecnologias da Informação e Comunicação (TIC) em processo de definição da classificação,06,Computação e Tecnologias da Informação e Comunicação (TIC),4,Sem correspondente no Censo; recebe o valor da macroárea 06.
+0681,Soluções computacionais para domínios específicos,0617,Soluções computacionais para domínios específicos,5,"Mesmo rótulo, código diferente: Soluções computacionais para domínios específicos."
+0688,Programas interdisciplinares abrangendo computação e Tecnologias da Informação e Comunicação (TIC),0688,Programas interdisciplinares e cursos gerais abrangendo computação e Tecnologias da Informação e Comunicação (TIC),5,"Mesmo código; o rótulo do Censo só acrescenta ""e cursos gerais""."
+0710,Engenharia e profissões correlatas sem definição precisa,07,"Engenharia, produção e construção",4,Sem correspondente no Censo; recebe o valor da macroárea 07.
+0711,Engenharia química e de processos,0711,Engenharia química e de processos,1,Mesmo código e mesmo rótulo.
+0712,Tecnologia de proteção ambiental,0712,Tecnologia de proteção ambiental,1,Mesmo código e mesmo rótulo.
+0713,Eletricidade e energia,0713,Eletricidade e energia,1,Mesmo código e mesmo rótulo.
+0714,Eletrônica e automação,0714,Eletrônica e automação,1,Mesmo código e mesmo rótulo.
+0715,Engenharia mecânica e metalurgia,0715,Engenharia mecânica e metalurgia,1,Mesmo código e mesmo rótulo.
+0716,"Veículos a motor, construção naval, aeronáutica, ferroviária e metroviária",0716,"Veículos a motor, construção naval, aeronáutica, ferroviária e metroviária",1,Mesmo código e mesmo rótulo.
+0721,Processamento de alimentos,0721,Processamento de alimentos,1,Mesmo código e mesmo rótulo.
+0722,Materiais,0722,Materiais,1,Mesmo código e mesmo rótulo.
+0723,"Têxteis (vestuário, calçados e couro)",0723,"Têxteis (vestuário, calçados e couro)",1,Mesmo código e mesmo rótulo.
+0724,Mineração e extração,0724,Mineração e extração,1,Mesmo código e mesmo rótulo.
+0725,Produção e processos de fabricação,0725,Produção e processos de fabricação,1,Mesmo código e mesmo rótulo.
+0731,Arquitetura e planejamento urbano,0731,Arquitetura e planejamento urbano,1,Mesmo código e mesmo rótulo.
+0732,Engenharia civil e construção,0732,Engenharia civil e construção,1,Mesmo código e mesmo rótulo.
+0788,"Programas interdisciplinares abrangendo engenharia, produção e construção",0788,"Programas interdisciplinares e cursos gerais abrangendo engenharia, produção e construção",5,"Mesmo código; o rótulo do Censo só acrescenta ""e cursos gerais""."
+0799,"Programas abrangendo engenharia, produção e construção em processo de definição da classificação",07,"Engenharia, produção e construção",4,Sem correspondente no Censo; recebe o valor da macroárea 07.
+0811,"Produção agrícola, agropecuária e zootecnia",0811,"Produção agrícola, agropecuária e zootecnia",1,Mesmo código e mesmo rótulo.
+0812,Horticultura,0812,Horticultura,1,Mesmo código e mesmo rótulo.
+0821,Silvicultura,0821,Silvicultura,1,Mesmo código e mesmo rótulo.
+0831,Pesca,0831,Pesca,1,Mesmo código e mesmo rótulo.
+0841,Veterinária,0841,Veterinária,1,Mesmo código e mesmo rótulo.
+0888,"Programas interdisciplinares abrangendo agricultura, silvicultura, pesca e veterinária",0888,"Programas interdisciplinares e cursos gerais abrangendo agricultura, silvicultura, pesca e veterinária",5,"Mesmo código; o rótulo do Censo só acrescenta ""e cursos gerais""."
+0899,"Programas abrangendo agricultura, silvicultura, pesca e veterinária em processo de definição da classificação",08,"Agricultura, silvicultura, pesca e veterinária",4,Sem correspondente no Censo; recebe o valor da macroárea 08.
+0911,Odontologia,0911,Odontologia,1,Mesmo código e mesmo rótulo.
+0912,Medicina,0912,Medicina,1,Mesmo código e mesmo rótulo.
+0913,Enfermagem,0913,Enfermagem,1,Mesmo código e mesmo rótulo.
+0914,Tecnologia de diagnóstico e tratamento médico,0914,Tecnologia de diagnóstico e tratamento médico,1,Mesmo código e mesmo rótulo.
+0915,"Promoção, prevenção, terapia e reabilitação",0915,"Promoção, prevenção, terapia e reabilitação",1,Mesmo código e mesmo rótulo.
+0916,Farmácia,0916,Farmácia,1,Mesmo código e mesmo rótulo.
+0917,Medicina e terapia tradicional e complementar,0917,Medicina e terapia tradicional e complementar,1,Mesmo código e mesmo rótulo.
+0918,Saúde pública e saúde coletiva,0918,Saúde pública e saúde coletiva,1,Mesmo código e mesmo rótulo.
+0921,Assistência a idosos e a deficientes,0921,Assistência a idosos e a deficientes,1,Mesmo código e mesmo rótulo.
+0923,Serviço social,0923,Serviço social,1,Mesmo código e mesmo rótulo.
+0988,Programas interdisciplinares abrangendo saúde e bem-estar,0988,Programas interdisciplinares e cursos gerais abrangendo saúde e bem-estar,5,"Mesmo código; o rótulo do Censo só acrescenta ""e cursos gerais""."
+0999,Programas abrangendo saúde e bem-estar em processo de definição da classificação,09,Saúde e bem-estar,4,Sem correspondente no Censo; recebe o valor da macroárea 09.
+1011,Serviços domésticos,1011,Serviços domésticos,1,Mesmo código e mesmo rótulo.
+1012,Serviços de beleza,1012,Serviços de beleza,1,Mesmo código e mesmo rótulo.
+1013,Serviços de alimentação,1013,Serviços de alimentação,1,Mesmo código e mesmo rótulo.
+1014,Esportes e lazer,1014,Esportes e lazer,1,Mesmo código e mesmo rótulo.
+1015,Turismo e hotelaria,1015,Turismo e hotelaria,1,Mesmo código e mesmo rótulo.
+1022,Saúde e segurança no trabalho,1022,Saúde e segurança no trabalho,1,Mesmo código e mesmo rótulo.
+1031,Setor militar e de defesa,1031,Setor militar e de defesa,1,Mesmo código e mesmo rótulo.
+1032,Proteção de pessoas e de propriedades,1032,Proteção de pessoas e de propriedades,1,Mesmo código e mesmo rótulo.
+1041,Serviços de transporte,1041,Serviços de transporte,1,Mesmo código e mesmo rótulo.
+1088,Programas interdisciplinares abrangendo serviços,1088,Programas interdisciplinares e cursos gerais abrangendo serviços,5,"Mesmo código; o rótulo do Censo só acrescenta ""e cursos gerais""."
+1099,Programas abrangendo serviços em processo de definição da classificação,10,Serviços,4,Sem correspondente no Censo; recebe o valor da macroárea 10.
