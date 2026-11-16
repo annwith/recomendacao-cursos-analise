@@ -87,8 +87,9 @@ def load_run(run_dir: Path) -> tuple[pd.DataFrame, dict]:
         raise SystemExit(f"{prompts_path} não é o prompts.csv usado pela execução (SHA-256 diferente).")
 
     # `order` do plano é a posição no sorteio das chamadas; o nome fica para o
-    # fator do prompt (ordem dos blocos do perfil).
-    plan = pd.read_json(run_dir / "plan.jsonl", lines=True).rename(columns={"order": "plan_order"})
+    # fator do prompt (ordem dos blocos do perfil). `precise_float` lê 0.3 como
+    # 0.3, e não como 0.30000000000000004.
+    plan = pd.read_json(run_dir / "plan.jsonl", lines=True, precise_float=True).rename(columns={"order": "plan_order"})
     attempts = pd.read_json(run_dir / "attempts.jsonl", lines=True, dtype=False)
     ok = attempts[attempts["status"] == "ok"]
     repeated = ok["call_id"][ok["call_id"].duplicated()].unique()

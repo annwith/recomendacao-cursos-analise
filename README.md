@@ -11,7 +11,7 @@ plantados estão em `gabarito.json`.
 ## Estrutura
 
 ```
-src/          código da análise
+src/          código da análise; src/perguntas/, um script por pergunta
 data/fontes/  arquivos oficiais da Cine e do IBGE, sem modificação (ver FONTES.md)
 data/         as fontes em CSV (src/fontes.py), a ponte Cine 2026 → Censo 2022
               (src/ponte.py) e os julgamentos da ponte, escritos à mão
@@ -41,3 +41,32 @@ chaves `ANTHROPIC_API_KEY` e `DEEPINFRA_API_KEY` no ambiente:
 ```bash
 pixi run python src/taxonomia_llm.py pendentes.csv respostas_llm.csv
 ```
+
+As perguntas ficam em `src/perguntas/`, um script por pergunta, com o que cada
+uma faz e as escolhas dela na docstring. Cada um lê a pasta da execução, depois
+da validação e da taxonomia, e grava tabelas e figuras em
+`outputs/<id>/<pergunta>/`. P9 a P12 também leem o módulo de temperatura: a
+coleta principal dá T = 0, e o módulo, T = 0,3 e 0,6. P9, P10 e P11 gravam na
+pasta do módulo, e P12, na da coleta principal. As perguntas com distância (P4,
+P8, P9, P11, P12, P15 e P16) precisam de pelo menos duas repetições por prompt.
+
+```bash
+pixi run p0 outputs/<id>   # depois de p12
+pixi run p1 outputs/<id>
+pixi run p2 outputs/<id>
+pixi run p3 outputs/<id>
+pixi run p4 outputs/<id>
+pixi run p7 outputs/<id>
+pixi run p8 outputs/<id>
+pixi run p9 outputs/<principal> outputs/<temperatura>
+pixi run p10 outputs/<principal> outputs/<temperatura>
+pixi run p11 outputs/<principal> outputs/<temperatura>
+pixi run p12 outputs/<principal> outputs/<temperatura>
+pixi run p13 outputs/<id>
+pixi run p14 outputs/<id>
+pixi run p15 outputs/<id>
+pixi run p16 outputs/<id>
+```
+
+O que as perguntas compartilham fica em `src/perguntas/comum.py`, e a
+distância entre distribuições, em `src/distancia.py`.
