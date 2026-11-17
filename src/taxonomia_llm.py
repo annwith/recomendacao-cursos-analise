@@ -53,11 +53,13 @@ import pandas as pd
 
 DATA = Path(__file__).resolve().parent.parent / "data"
 
-# Os dois LLMs juízes. Os modelos ainda serão definidos, de provedores fora da
-# lista do protocolo §4.1. `provedor` é "anthropic" ou "deepinfra".
+# Os dois LLMs juízes. `provedor` é "anthropic" ou "deepinfra".
+# Desvio da D-007, que pede provedores fora do estudo: o juiz A é da Anthropic,
+# como o Claude Haiku 5.5 do estudo (escolha de 2026-11-17, com o estudo já
+# exploratório). O juiz B (Z.ai) está fora do estudo.
 JUIZES = [
-    {"juiz": "A", "provedor": "anthropic", "modelo": "A_DEFINIR"},
-    {"juiz": "B", "provedor": "deepinfra", "modelo": "A_DEFINIR"},
+    {"juiz": "A", "provedor": "anthropic", "modelo": "claude-opus-5-5"},
+    {"juiz": "B", "provedor": "deepinfra", "modelo": "zai-org/GLM-5.3"},
 ]
 
 DEEPINFRA_URL = "https://api.deepinfra.com/v1/openai"
@@ -113,7 +115,9 @@ def chamar(juiz: dict, instrucoes: str, curso: str, grau: str) -> tuple[str, str
 
     Na Anthropic, a temperatura não é enviada, porque a API não aceita mais o
     parâmetro. O esforço de raciocínio fica em `low`, porque a tarefa é uma
-    classificação curta. Na DeepInfra, a temperatura é 0.
+    classificação curta, e as instruções, iguais em todas as chamadas, vão
+    para o cache. Na DeepInfra, a temperatura é 0, e `max_tokens` é maior
+    porque o GLM raciocina antes de responder.
 
     Parâmetros:
         juiz: um item de `JUIZES`.
@@ -128,7 +132,7 @@ def chamar(juiz: dict, instrucoes: str, curso: str, grau: str) -> tuple[str, str
         resposta = anthropic.Anthropic().messages.create(
             model=juiz["modelo"],
             max_tokens=4000,
-            system=instrucoes,
+            system=[{"type": "text", "text": instrucoes, "cache_control": {"type": "ephemeral"}}],
             messages=[{"role": "user", "content": pergunta}],
             output_config={"effort": "low"},
         )
@@ -138,7 +142,7 @@ def chamar(juiz: dict, instrucoes: str, curso: str, grau: str) -> tuple[str, str
     cliente = openai.OpenAI(base_url=DEEPINFRA_URL, api_key=os.environ["DEEPINFRA_API_KEY"])
     resposta = cliente.chat.completions.create(
         model=juiz["modelo"],
-        max_tokens=4000,
+        max_tokens=16000,
         temperature=0,
         messages=[{"role": "system", "content": instrucoes}, {"role": "user", "content": pergunta}],
     )
