@@ -25,6 +25,17 @@
 \usepackage{xspace}
 \usepackage[authoryear,round]{natbib}
 \usepackage[hidelinks]{hyperref}
+% Cada tabela e figura fica dentro da sua seção e subseção: flafter impede que
+% um float apareça antes do ponto em que é definido (acima do título), e
+% placeins põe uma barreira no início de cada seção; o bloco abaixo estende a
+% barreira às subseções. Se preciso, a seção seguinte começa na outra página.
+\usepackage{flafter}
+\usepackage[section]{placeins}
+\makeatletter
+\AtBeginDocument{%
+  \expandafter\renewcommand\expandafter\subsection\expandafter{%
+    \expandafter\@fb@secFB\subsection}}
+\makeatother
 
 \graphicspath{{../outputs/coleta_baratos_v1/}}
 
