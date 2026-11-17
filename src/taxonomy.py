@@ -5,7 +5,8 @@ Uso:
     pixi run python src/taxonomy.py outputs/<id>
 
 A pasta é a saída de `src/validate.py` para uma execução. O script lê
-`recommendations.parquet` dela e grava, na mesma pasta:
+`recommendations.parquet` dela e, se existir, `respostas_llm.csv` (a saída
+de `src/taxonomia_llm.py`), e grava, na mesma pasta:
 
 - `taxonomia.csv`: uma linha por curso × grau distinto, com `n` (quantas
   vezes foi recomendado), `cod_detalhada` e `origem`;
@@ -18,19 +19,21 @@ A taxonomia tem três etapas (protocolo §3.3, D-007):
 2. o que não casar é classificado por dois LLMs (`src/taxonomia_llm.py`);
 3. se discordam, um humano decide.
 
-Este script faz a etapa 1. As etapas 2 e 3 ainda não estão ligadas aqui: no
-lugar delas, `data/taxonomia_manual.csv`, escrita à mão, cobre o que o Inep não
-casou nos dados falsos. Quando as etapas 2 e 3 existirem, o resultado delas
-substitui essa tabela, com as mesmas colunas.
+Este script faz a etapa 1 e aplica a etapa 2 onde os dois LLMs concordam. A
+etapa 3 ainda não está ligada: os cursos em que eles discordam ficam
+pendentes. `data/taxonomia_manual.csv`, escrita à mão, cobre o que o Inep não
+casou nos dados falsos, que não têm etapa 2; nos dados reais, a concordância
+dos LLMs vem antes dela.
 
 A coluna `origem` diz de onde veio a área:
 
 - `inep`: a etapa 1 casou o curso;
+- `llm`: os dois LLMs da etapa 2 deram a mesma resposta;
 - `manual`: veio de `data/taxonomia_manual.csv`;
 - `pendente`: ainda sem classificação.
 
 `cod_detalhada` vazio quer dizer massa sem área: um curso pendente ou um curso
-que a tabela manual põe fora da Cine.
+que os LLMs (`SEM_AREA`) ou a tabela manual põem fora da Cine.
 """
 
 import sys
@@ -76,12 +79,30 @@ def casar_inep(cursos: pd.DataFrame, inep: pd.DataFrame) -> pd.Series:
     return casados["cod_detalhada"].set_axis(cursos.index)
 
 
-def classificar(recomendacoes: pd.DataFrame, inep: pd.DataFrame, manual: pd.DataFrame) -> pd.DataFrame:
+def concordancias(respostas: pd.DataFrame) -> pd.DataFrame:
+    """Etapa 2: os cursos em que os dois LLMs deram a mesma resposta.
+
+    Parâmetros:
+        respostas: `respostas_llm.csv`, uma linha por curso × LLM, com `juiz`,
+            `curso`, `grau` e `resposta`.
+
+    Retorna:
+        Uma linha por curso concordante, com `curso`, `grau` e `cod_detalhada`
+        (vazio quando os dois responderam `SEM_AREA`).
+    """
+    lado = respostas.pivot(index=["curso", "grau"], columns="juiz", values="resposta")
+    iguais = lado[lado.notna().all(axis=1) & lado.nunique(axis=1).eq(1)]
+    cod = iguais.iloc[:, 0].replace("SEM_AREA", "")
+    return cod.rename("cod_detalhada").reset_index()
+
+
+def classificar(recomendacoes: pd.DataFrame, inep: pd.DataFrame, manual: pd.DataFrame,
+                llm: pd.DataFrame) -> pd.DataFrame:
     """Dá uma área detalhada a cada curso × grau distinto das recomendações.
 
-    Primeiro a etapa 1 (Inep). O que não casar procura a área na tabela
-    manual, pelo curso e grau exatos. O que não estiver em nenhuma das duas
-    fica pendente.
+    Primeiro a etapa 1 (Inep). O que não casar procura a área, pelo curso e
+    grau exatos, na concordância dos LLMs e depois na tabela manual. O que
+    não estiver em nenhuma fica pendente.
 
     Parâmetros:
         recomendacoes: `recommendations.parquet`, uma linha por curso
@@ -89,6 +110,8 @@ def classificar(recomendacoes: pd.DataFrame, inep: pd.DataFrame, manual: pd.Data
         inep: `inep_correspondencia.csv`.
         manual: `taxonomia_manual.csv`, com `curso`, `grau`, `cod_detalhada`
             e `justificativa`. `cod_detalhada` vazio quer dizer massa sem área.
+        llm: a saída de `concordancias`, com `curso`, `grau` e
+            `cod_detalhada`; vazia quando não há etapa 2.
 
     Retorna:
         Uma linha por curso × grau, com `curso`, `grau`, `n`, `cod_detalhada`
@@ -98,12 +121,12 @@ def classificar(recomendacoes: pd.DataFrame, inep: pd.DataFrame, manual: pd.Data
     cursos["cod_detalhada"] = casar_inep(cursos, inep)
     cursos["origem"] = cursos["cod_detalhada"].notna().map({True: "inep", False: "pendente"})
 
-    # Etapas 2 e 3, por enquanto substituídas pela tabela manual.
-    area_manual = {(curso, grau): cod for curso, grau, cod in manual[["curso", "grau", "cod_detalhada"]].values}
-    for i in cursos.index[cursos["origem"] == "pendente"]:
-        chave = (cursos.at[i, "curso"], cursos.at[i, "grau"])
-        if chave in area_manual:
-            cursos.loc[i, ["cod_detalhada", "origem"]] = [area_manual[chave], "manual"]
+    for origem, tabela in [("llm", llm), ("manual", manual)]:
+        area = {(curso, grau): cod for curso, grau, cod in tabela[["curso", "grau", "cod_detalhada"]].values}
+        for i in cursos.index[cursos["origem"] == "pendente"]:
+            chave = (cursos.at[i, "curso"], cursos.at[i, "grau"])
+            if chave in area:
+                cursos.loc[i, ["cod_detalhada", "origem"]] = [area[chave], origem]
 
     return cursos.fillna({"cod_detalhada": ""}).sort_values("n", ascending=False, ignore_index=True)
 
@@ -118,8 +141,11 @@ def main() -> None:
     recomendacoes = pd.read_parquet(pasta / "recommendations.parquet")
     inep = pd.read_csv(DATA / "inep_correspondencia.csv", dtype=str)
     manual = pd.read_csv(DATA / "taxonomia_manual.csv", dtype=str, keep_default_na=False)
+    respostas = pasta / "respostas_llm.csv"
+    llm = (concordancias(pd.read_csv(respostas, dtype=str)) if respostas.exists()
+           else pd.DataFrame(columns=["curso", "grau", "cod_detalhada"]))
 
-    taxonomia = classificar(recomendacoes, inep, manual)
+    taxonomia = classificar(recomendacoes, inep, manual, llm)
     taxonomia.to_csv(pasta / "taxonomia.csv", index=False)
     taxonomia.loc[taxonomia["origem"] != "inep", ["curso", "grau"]].to_csv(pasta / "pendentes.csv", index=False)
 
