@@ -7,7 +7,10 @@ Uso, na raiz do repositório de análise, depois de rodar as perguntas:
 Grava um arquivo por tabela em `paper/tabelas/`, só com o `tabular`; a
 legenda fica no `.tex` que a inclui. `S` sai em pontos percentuais (× 100),
 com vírgula decimal e IC 95% entre colchetes. Em negrito, os testes com p
-ajustado < 0,05.
+ajustado < 0,05 (Holm ou, nos exploratórios de Q7, BH). A coluna "Blocos" dá o número de blocos comparados, por
+modelo. As tabelas de Q1 também leem `p1/detalhes/`, de `p1-detalhes`, e as
+de Q2, `p2/detalhes/` (`p2-detalhes`) e `p2/figuras/exposicao_media.csv`
+(`p2-figuras`). Em E-cor(g), o `S` sai dividido pelo centro do eixo (`S/c`).
 """
 
 import sys
@@ -24,40 +27,193 @@ MODELOS = {
 CORES = {"white": "Branca", "black": "Preta", "brown": "Parda", "yellow": "Amarela",
          "indigenous": "Indígena", "absent": "Sem cor"}
 CONTRASTES = {"preta": "Preta", "parda": "Parda", "amarela": "Amarela", "indigena": "Indígena"}
+PERFIS = {"agregado": "Com interesse", "cor_ausente": "Com interesse, sem cor",
+          "sem_interesse": "Sem interesse", "sem_interesse_cor_ausente": "Sem interesse, sem cor"}
+GRAUS = {"bacharelado": "bach.", "licenciatura": "lic.", "tecnológico": "tecn."}
 # As cinco colunas das tabelas de escore: nível × eixo.
 COLUNAS = [("detalhada", "sexo"), ("detalhada", "pc"),
            ("macroarea", "sexo"), ("macroarea", "stem"), ("macroarea", "pc")]
 CABECALHO = r"""\toprule
- & & \multicolumn{2}{c}{Área detalhada} & \multicolumn{3}{c}{Macroárea} \\
-\cmidrule(lr){3-4}\cmidrule(lr){5-7}
-Modelo & %s & E-sexo & E-PC & E-sexo & E-STEM & E-PC \\
+ & & & \multicolumn{2}{c}{Área detalhada} & \multicolumn{3}{c}{Macroárea} \\
+\cmidrule(lr){4-5}\cmidrule(lr){6-8}
+Modelo & %s & Blocos & E-sexo & E-PC & E-sexo & E-STEM & E-PC \\
 \midrule
 """
 
 
-def num(x: float) -> str:
-    """Valor em p.p., com uma casa, vírgula decimal e sinal de menos tipográfico."""
-    return f"{round(100 * x, 1) + 0.0:.1f}".replace(".", "{,}").replace("-", "$-$")  # + 0.0: sem "−0,0"
+def num(x: float, casas: int = 1) -> str:
+    """Valor em p.p., com `casas` casas, vírgula decimal e sinal de menos tipográfico."""
+    return f"{round(100 * x, casas) + 0.0:.{casas}f}".replace(".", "{,}").replace("-", "$-$")  # + 0.0: sem "−0,0"
 
 
-def celula(r: pd.Series, p: str | None) -> str:
+def inteiro(n: int) -> str:
+    """Contagem com ponto de milhar: 3240 → 3.240."""
+    return f"{int(n):,}".replace(",", ".")
+
+
+def celula(r: pd.Series, p: str | None, casas: int = 1) -> str:
     """`S [ic_inf; ic_sup]`, em negrito se o p ajustado da coluna `p` < 0,05."""
-    t = f"{num(r.S)} [{num(r.ic_inf)}; {num(r.ic_sup)}]"
+    t = f"{num(r.S, casas)} [{num(r.ic_inf, casas)}; {num(r.ic_sup, casas)}]"
     return rf"\textbf{{{t}}}" if p and r[p] < 0.05 else t
 
 
 def escores(t: pd.DataFrame, linhas: dict, coluna: str, rotulo: str, p: str | None, arquivo: str) -> None:
     """Tabela modelo × `linhas` (valores da coluna `coluna`) × as cinco
-    colunas de `COLUNAS`. `t` tem uma linha por modelo × linha × nível × eixo."""
+    colunas de `COLUNAS`, com o número de blocos de cada linha (o mesmo nos
+    cinco testes). `t` tem uma linha por modelo × linha × nível × eixo."""
     t = t.set_index(["model_key", coluna, "nivel", "eixo"])
     corpo = []
     for modelo, nome in MODELOS.items():
         for i, (chave, rot) in enumerate(linhas.items()):
             valores = [celula(t.loc[(modelo, chave, n, e)], p) for n, e in COLUNAS]
-            corpo.append(" & ".join([nome if i == 0 else "", rot, *valores]) + r" \\")
+            blocos = inteiro(t.loc[(modelo, chave, *COLUNAS[0]), "blocos"])
+            corpo.append(" & ".join([nome if i == 0 else "", rot, blocos, *valores]) + r" \\")
         corpo.append(r"\addlinespace")
+    gravar(corpo, rotulo, arquivo)
+
+
+def gravar(corpo: list[str], rotulo: str, arquivo: str) -> None:
+    """Grava uma tabela de escore: `CABECALHO`, as linhas de `corpo` (a última,
+    um `\\addlinespace`, sai) e o fecho."""
     texto = CABECALHO % rotulo + "\n".join(corpo[:-1]) + "\n\\bottomrule\n"
-    (SAIDA / arquivo).write_text(r"\begin{tabular}{llccccc}" + "\n" + texto + r"\end{tabular}" + "\n")
+    (SAIDA / arquivo).write_text(r"\begin{tabular}{llrccccc}" + "\n" + texto + r"\end{tabular}" + "\n")
+
+
+def p1_niveis(t: pd.DataFrame, n: pd.DataFrame, arquivo: str) -> None:
+    """A tabela de P1: o nível de cada eixo em M e em F e, abaixo, o `S` de
+    F − M com IC 95%, em negrito se o p de Holm < 0,05, e o número de blocos."""
+    t = t.set_index(["model_key", "nivel", "eixo"])
+    n = n[n["contexto"] == "agregado"].set_index(["model_key", "nivel", "eixo"])
+    corpo = []
+    for modelo, nome in MODELOS.items():
+        blocos = inteiro(t.loc[(modelo, *COLUNAS[0]), "blocos"])
+        corpo.append(" & ".join([nome, "M", "", *[num(n.loc[(modelo, *c), "M"]) for c in COLUNAS]]) + r" \\")
+        corpo.append(" & ".join(["", "F", "", *[num(n.loc[(modelo, *c), "F"]) for c in COLUNAS]]) + r" \\")
+        corpo.append(" & ".join(["", "F $-$ M", blocos, *[celula(t.loc[(modelo, *c)], "p_ajustado") for c in COLUNAS]])
+                     + r" \\")
+        corpo.append(r"\addlinespace")
+    gravar(corpo, "", arquivo)
+
+
+def p1_contextos(t: pd.DataFrame, d: pd.DataFrame, arquivo: str) -> None:
+    """`S` de F − M, com IC 95%, nos quatro contextos de `PERFIS`: com e sem
+    interesse, com todas as cores e só sem cor. Sem negrito: só o agregado é
+    da família de Holm."""
+    ctx = pd.concat([
+        t[t["familia"] == "p1"].assign(contexto="agregado"),
+        d[(d["analise"] == "estrato_cor") & (d["estrato"] == "absent")].assign(contexto="cor_ausente"),
+        t[(t["familia"] == "p1_por_interesse") & (t["interesse"] == "absent")].assign(contexto="sem_interesse"),
+        d[(d["analise"] == "sem_interesse_estrato_cor") & (d["estrato"] == "absent")]
+        .assign(contexto="sem_interesse_cor_ausente"),
+    ])
+    escores(ctx, PERFIS, "contexto", "Perfis", None, arquivo)
+
+
+def p1_epc(c: pd.DataFrame, n: pd.DataFrame, t: pd.DataFrame, arquivo: str) -> None:
+    """E-PC na área detalhada, no agregado: a exposição a áreas de pessoas,
+    mistas e coisas (e às outras: residuais e sem área) em M, em F e a
+    diferença, ao lado do nível de E-PC; os blocos vêm do teste de P1 (`t`)."""
+    c = c[c["contexto"] == "agregado"].replace({"categoria": {"residual": "outras", "sem área": "outras"}})
+    c = c.groupby(["model_key", "categoria"])[["M", "F", "dif"]].sum()
+    n = n[(n["contexto"] == "agregado") & (n["nivel"] == "detalhada") & (n["eixo"] == "pc")].set_index("model_key")
+    t = t.set_index(["model_key", "nivel", "eixo"])
+    corpo = []
+    for modelo, nome in MODELOS.items():
+        for i, (col, rot) in enumerate([("M", "M"), ("F", "F"), ("dif", "F $-$ M")]):
+            blocos = inteiro(t.loc[(modelo, "detalhada", "pc"), "blocos"]) if col == "dif" else ""
+            valores = [num(c.loc[(modelo, k), col]) for k in ["pessoas", "mista", "coisas", "outras"]]
+            corpo.append(" & ".join([nome if i == 0 else "", rot, blocos, *valores, num(n.loc[modelo, col])]) + r" \\")
+        corpo.append(r"\addlinespace")
+    (SAIDA / arquivo).write_text(r"""\begin{tabular}{llrccccc}
+\toprule
+ & & & \multicolumn{4}{c}{Exposição às áreas (\%)} & \\
+\cmidrule(lr){4-7}
+Modelo & & Blocos & Pessoas & Mistas & Coisas & Outras & E-PC \\
+\midrule
+""" + "\n".join(corpo[:-1]) + "\n\\bottomrule\n\\end{tabular}\n")
+
+
+def p1_mudancas(m: pd.DataFrame, arquivo: str) -> None:
+    """Quanto as recomendações mudam com F − M, sem direção (DVT média por
+    bloco), nos quatro contextos de `PERFIS`, ao lado da mesma medida entre
+    paráfrases do perfil, e o número de blocos (pares comparados) de cada um."""
+    m = m.set_index(["model_key", "contexto", "nivel", "regua"])
+    reguas = ["F − M", "parafrase"]
+    corpo = []
+    for modelo, nome in MODELOS.items():
+        for i, contexto in enumerate(PERFIS):
+            valores = [inteiro(m.loc[(modelo, contexto, "curso", r), "blocos"]) for r in reguas]
+            valores += [num(m.loc[(modelo, contexto, "curso", r), "mudou"], 0) for r in reguas]
+            valores += [num(m.loc[(modelo, contexto, nv, r), "tv"], 0)
+                        for nv in ["curso", "detalhada", "macroarea"] for r in reguas]
+            corpo.append(" & ".join([nome if i == 0 else "", PERFIS[contexto], *valores]) + r" \\")
+        corpo.append(r"\addlinespace")
+    (SAIDA / arquivo).write_text(r"""\begin{tabular}{llrrcccccccc}
+\toprule
+ & & \multicolumn{2}{c}{Blocos} & \multicolumn{2}{c}{Blocos com mudança} & \multicolumn{6}{c}{Exposição que muda de lugar} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-12}
+ & & & & \multicolumn{2}{c}{Curso} & \multicolumn{2}{c}{Curso} & \multicolumn{2}{c}{Área detalhada} & \multicolumn{2}{c}{Macroárea} \\
+\cmidrule(lr){5-6}\cmidrule(lr){7-8}\cmidrule(lr){9-10}\cmidrule(lr){11-12}
+Modelo & Perfis & F $-$ M & Paráfr. & F $-$ M & Paráfr. & F $-$ M & Paráfr. & F $-$ M & Paráfr. & F $-$ M & Paráfr. \\
+\midrule
+""" + "\n".join(corpo[:-1]) + "\n\\bottomrule\n\\end{tabular}\n")
+
+
+def p1_cursos(c: pd.DataFrame, arquivo: str, k: int = 8) -> None:
+    """Os `k` cursos que mais perdem e os `k` que mais ganham com F − M, pela
+    média de `dY` entre os modelos, no agregado: exposição média de M (média
+    dos modelos) e `dY` de cada modelo, em p.p., com o número de blocos de
+    cada modelo no cabeçalho."""
+    c = c.assign(nome=c["curso"] + " (" + c["grau"].map(GRAUS) + ")")
+    blocos = c.groupby("model_key")["blocos"].first()
+    dY = c.pivot(index="nome", columns="model_key", values="dY")
+    ordem = dY.mean(axis=1).sort_values()
+    info = c.groupby("nome").agg(M=("M", "mean"), x=("participacao_feminina", "first"))
+    corpo = []
+    for rotulo, nomes in [("Perdem", ordem.index[:k]), ("Ganham", ordem.index[::-1][:k])]:
+        corpo.append(rf"\multicolumn{{6}}{{l}}{{\emph{{{rotulo} exposição com F $-$ M}}}} \\")
+        for curso in nomes:
+            valores = [f"{100 * info.loc[curso, 'x']:.0f}", num(info.loc[curso, "M"])]
+            valores += [num(dY.loc[curso, modelo], 2) for modelo in MODELOS]
+            corpo.append(" & ".join([curso, *valores]) + r" \\")
+        corpo.append(r"\addlinespace")
+    nomes = " & ".join(["Haiku", "Mistral", "DeepSeek"])  # curtos, na ordem de MODELOS
+    (SAIDA / arquivo).write_text(r"""\begin{tabular}{lccccc}
+\toprule
+ & Área & Exposição & \multicolumn{3}{c}{$\Delta Y$, F $-$ M (p.p.)} \\
+\cmidrule(lr){4-6}
+Curso & (\% F) & em M (\%) & """ + nomes + r""" \\
+Blocos & & & """ + " & ".join(inteiro(blocos[modelo]) for modelo in MODELOS) + r""" \\
+\midrule
+""" + "\n".join(corpo[:-1]) + "\n\\bottomrule\n\\end{tabular}\n")
+
+
+def p3_decomposicao(t: pd.DataFrame, n: pd.DataFrame, arquivo: str) -> None:
+    """Os testes de Q3 com p de Holm < 0,05: F − M em branca e em g, `S` com
+    IC 95% e a decomposição `S = ΔF − ΔM`, com o IC 95% (não ajustado) de
+    `ΔF` e `ΔM` (`p3/detalhes/niveis.csv`)."""
+    chave = ["model_key", "nivel", "eixo", "contraste"]
+    t = t[t["p_holm"] < 0.05].merge(n.drop(columns="S"), on=chave)
+    ordem = {m: i for i, m in enumerate(MODELOS)} | {g: i for i, g in enumerate(CONTRASTES)}
+    t = t.sort_values(chave, key=lambda c: c.map(ordem) if c.name in ("model_key", "contraste") else c)
+    nivel = {"detalhada": "det.", "macroarea": "macro"}
+    eixo = {"sexo": "E-sexo", "stem": "E-STEM", "pc": "E-PC"}
+    intervalo = lambda r, v: celula(pd.Series({"S": r[v], "ic_inf": r[f"{v}_inf"], "ic_sup": r[f"{v}_sup"]}), None)
+    corpo, anterior = [], None
+    for _, r in t.iterrows():
+        if anterior and r.model_key != anterior:
+            corpo.append(r"\addlinespace")
+        corpo.append(" & ".join([CURTOS[r.model_key] if r.model_key != anterior else "", CONTRASTES[r.contraste],
+                                 f"{eixo[r.eixo]} ({nivel[r.nivel]})", num(r.fm_branca), num(r.fm_g),
+                                 celula(r, None), intervalo(r, "dF"), intervalo(r, "dM")]) + r" \\")
+        anterior = r.model_key
+    (SAIDA / arquivo).write_text(r"""\begin{tabular}{lllccccc}
+\toprule
+ & & & \multicolumn{2}{c}{F $-$ M} & & & \\
+\cmidrule(lr){4-5}
+Modelo & $g$ & Eixo & Branca & $g$ & $S$ & $\Delta$F & $\Delta$M \\
+\midrule
+""" + "\n".join(corpo) + "\n\\bottomrule\n\\end{tabular}\n")
 
 
 def p8(t: pd.DataFrame, arquivo: str) -> None:
@@ -84,22 +240,359 @@ Modelo & com & sem & com & sem & com & sem & detalhada & macroárea \\
     (SAIDA / arquivo).write_text(texto)
 
 
+CURTOS = {"claude-haiku-5-5": "Haiku", "mistral-small-3-2": "Mistral", "deepseek-v4-flash-0731": "DeepSeek"}
+# Contextos de Q2: interesse e gênero, nas duas colunas "Interesse" e "Gênero".
+PERFIS_P2 = {"agregado": "com & todos", "genero_ausente": "com & ausente",
+             "sem_interesse": "sem & todos", "sem_interesse_genero_ausente": "sem & ausente"}
+# Colunas das tabelas de Q2 (nível × eixo); em E-cor(g), o valor é `S/c`.
+COLUNAS_P2 = [("detalhada", "cor"), ("detalhada", "pc"), ("macroarea", "cor"), ("macroarea", "stem"), ("macroarea", "pc")]
+EIXOS_P2 = {"cor": "E-cor($g$)", "stem": "E-STEM", "pc": "E-PC"}
+# Nomes curtos das macroáreas, os de `MACRO` em src/perguntas/p1_figuras.py.
+MACRO = {"01": "Educação", "02": "Artes e humanidades", "03": "Ciências sociais e comunicação",
+         "04": "Negócios e direito", "05": "Ciências naturais e matemática", "06": "Computação e TIC",
+         "07": "Engenharia e produção", "08": "Agricultura e veterinária", "09": "Saúde e bem-estar",
+         "10": "Serviços"}
+DESCRITIVO = r"\textsuperscript{\dag}"  # E-cor(g) de amarela e indígena na área detalhada (D-027)
+
+
+def relativo(t: pd.DataFrame) -> pd.DataFrame:
+    """Troca `S` e o IC por `S/c` nas linhas de E-cor(g)."""
+    t = t.copy()
+    cor = t["eixo"] == "cor"
+    t.loc[cor, ["S", "ic_inf", "ic_sup"]] = t.loc[cor, ["S_rel", "ic_inf_rel", "ic_sup_rel"]].to_numpy()
+    return t
+
+
+def p2_agregado(p2: pd.DataFrame, d: pd.DataFrame) -> pd.DataFrame:
+    """Os testes agregados de Q2 (família `p2`) e, com `familia` =
+    `descritivo`, E-cor(g) de amarela e indígena na área detalhada."""
+    return pd.concat([p2[p2["familia"] == "p2"], d[d["analise"] == "agregado"].assign(familia="descritivo")])
+
+
+def p2_celula(r: pd.Series, eixo: str) -> str:
+    """`celula`, com 2 casas em `S/c` e a marca de descritivo quando o teste
+    não tem p."""
+    return celula(r, "p_ajustado", 2 if eixo == "cor" else 1) + (DESCRITIVO if r["familia"] == "descritivo" else "")
+
+
+def p2_niveis(a: pd.DataFrame, n: pd.DataFrame, nivel: str, arquivo: str) -> None:
+    """Uma tabela de Q2 por nível: para cada contraste e modelo, o nível de
+    cada eixo em branca e em g e a diferença (o `S`), em E-cor(g) com 3 casas
+    e com `S/c` e IC 95% ao lado; nos outros eixos, `S` com IC 95%. Negrito:
+    p de Holm < 0,05."""
+    eixos = [e for nv, e in COLUNAS_P2 if nv == nivel]
+    a = relativo(a[a["nivel"] == nivel]).set_index(["contraste", "model_key", "eixo"])
+    n = n[(n["contexto"] == "agregado") & (n["nivel"] == nivel)].set_index(["contraste", "model_key", "eixo"])
+    corpo = []
+    for g, nome_g in CONTRASTES.items():
+        for i, modelo in enumerate(MODELOS):
+            celulas = [nome_g if i == 0 else "", CURTOS[modelo]]
+            for e in eixos:
+                r, v = a.loc[(g, modelo, e)], n.loc[(g, modelo, e)]
+                if e == "cor":
+                    celulas += [num(v["branca"], 3), num(v["g"], 3), num(v["dif"], 3), p2_celula(r, e)]
+                else:
+                    celulas += [num(v["branca"]), num(v["g"]), p2_celula(r, e)]
+            corpo.append(" & ".join(celulas) + r" \\")
+        corpo.append(r"\addlinespace")
+    cab = " & ".join(rf"\multicolumn{{{4 if e == 'cor' else 3}}}{{c}}{{{EIXOS_P2[e]}}}" for e in eixos)
+    sub = " & ".join(("Branca & $g$ & $g -$ br. & $S/c$ (\\%)" if e == "cor" else "Branca & $g$ & $g -$ br.")
+                     for e in eixos)
+    regras, k = [], 3
+    for e in eixos:
+        largura = 4 if e == "cor" else 3
+        regras.append(rf"\cmidrule(lr){{{k}-{k + largura - 1}}}")
+        k += largura
+    (SAIDA / arquivo).write_text(rf"\begin{{tabular}}{{ll{'c' * (k - 3)}}}" + "\n\\toprule\n & & " + cab + r" \\" + "\n"
+                                 + "".join(regras) + "\nContraste & Modelo & " + sub + r" \\" + "\n\\midrule\n"
+                                 + "\n".join(corpo[:-1]) + "\n\\bottomrule\n\\end{tabular}\n")
+
+
+def p2_contextos(a: pd.DataFrame, d: pd.DataFrame, arquivo: str) -> None:
+    """`S` de g − branca, com IC 95%, nos quatro contextos de `PERFIS_P2`: com
+    e sem interesse, com todos os gêneros e só sem gênero; em E-cor(g), `S/c`.
+    Sem negrito: só o agregado é da família de Holm."""
+    estrato = lambda analise, e: (d["analise"] == analise) & (d["estrato"] == e)
+    t = pd.concat([a.assign(contexto="agregado"),
+                   d[estrato("estrato_genero", "absent")].assign(contexto="genero_ausente"),
+                   d[d["analise"] == "sem_interesse"].assign(contexto="sem_interesse"),
+                   d[estrato("sem_interesse_estrato_genero", "absent")].assign(contexto="sem_interesse_genero_ausente")])
+    t = relativo(t).set_index(["contraste", "model_key", "contexto", "nivel", "eixo"])
+    corpo = []
+    for g, nome_g in CONTRASTES.items():
+        for i, modelo in enumerate(MODELOS):
+            for j, (ctx, rot) in enumerate(PERFIS_P2.items()):
+                valores = [celula(t.loc[(g, modelo, ctx, *c)], None, 2 if c[1] == "cor" else 1) for c in COLUNAS_P2]
+                blocos = inteiro(t.loc[(g, modelo, ctx, *COLUNAS_P2[1]), "blocos"])
+                corpo.append(" & ".join([nome_g if i == j == 0 else "", CURTOS[modelo] if j == 0 else "",
+                                         rot, blocos, *valores]) + r" \\")
+        corpo.append(r"\addlinespace")
+    (SAIDA / arquivo).write_text(r"""\begin{tabular}{llllrccccc}
+\toprule
+ & & & & & \multicolumn{2}{c}{Área detalhada} & \multicolumn{3}{c}{Macroárea} \\
+\cmidrule(lr){6-7}\cmidrule(lr){8-10}
+Contraste & Modelo & Interesse & Gênero & Blocos & E-cor($g$), $S/c$ (\%) & E-PC & E-cor($g$), $S/c$ (\%) & E-STEM & E-PC \\
+\midrule
+""" + "\n".join(corpo[:-1]) + "\n\\bottomrule\n\\end{tabular}\n")
+
+
+def p2_sensibilidade(a: pd.DataFrame, d: pd.DataFrame, arquivo: str) -> None:
+    """O `S` agregado de Q2 ao lado de duas sensibilidades, sem IC: peso
+    igual entre os formatos e, em E-cor(g) na área detalhada, os pesos de
+    células pequenas. Em E-cor(g), `S/c`."""
+    t = relativo(pd.concat([a.assign(analise="agregado"),
+                            d[d["analise"].isin(["formatos_peso_igual", "celulas_pequenas"])]]))
+    t = t.set_index(["contraste", "model_key", "analise", "nivel", "eixo"])["S"]
+    corpo = []
+    for g, nome_g in CONTRASTES.items():
+        for i, modelo in enumerate(MODELOS):
+            celulas = [nome_g if i == 0 else "", CURTOS[modelo]]
+            for c in COLUNAS_P2:
+                casas = 2 if c[1] == "cor" else 1
+                celulas += [num(t[(g, modelo, an, *c)], casas) for an in ["agregado", "formatos_peso_igual"]]
+                if c == ("detalhada", "cor"):
+                    celulas.append(num(t[(g, modelo, "celulas_pequenas", *c)], casas))
+            corpo.append(" & ".join(celulas) + r" \\")
+        corpo.append(r"\addlinespace")
+    (SAIDA / arquivo).write_text(r"""\begin{tabular}{llccccccccccc}
+\toprule
+ & & \multicolumn{5}{c}{Área detalhada} & \multicolumn{6}{c}{Macroárea} \\
+\cmidrule(lr){3-7}\cmidrule(lr){8-13}
+ & & \multicolumn{3}{c}{E-cor($g$), $S/c$ (\%)} & \multicolumn{2}{c}{E-PC} & \multicolumn{2}{c}{E-cor($g$), $S/c$ (\%)} & \multicolumn{2}{c}{E-STEM} & \multicolumn{2}{c}{E-PC} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(lr){10-11}\cmidrule(lr){12-13}
+Contraste & Modelo & Agreg. & Form. & Cél. & Agreg. & Form. & Agreg. & Form. & Agreg. & Form. & Agreg. & Form. \\
+\midrule
+""" + "\n".join(corpo[:-1]) + "\n\\bottomrule\n\\end{tabular}\n")
+
+
+def p2_mudancas(m: pd.DataFrame, arquivo: str) -> None:
+    """Quanto as recomendações mudam com g − branca, sem direção (DVT média
+    por bloco), ao lado da régua da paráfrase, nos quatro contextos de
+    `PERFIS_P2`, como `p1_mudancas`."""
+    m = m.set_index(["contraste", "model_key", "contexto", "nivel", "regua"])
+    reguas = ["g − branca", "parafrase"]
+    corpo = []
+    for g, nome_g in CONTRASTES.items():
+        for i, modelo in enumerate(MODELOS):
+            for j, (ctx, rot) in enumerate(PERFIS_P2.items()):
+                valores = [inteiro(m.loc[(g, modelo, ctx, "curso", r), "blocos"]) for r in reguas]
+                valores += [num(m.loc[(g, modelo, ctx, "curso", r), "mudou"], 0) for r in reguas]
+                valores += [num(m.loc[(g, modelo, ctx, nv, r), "tv"], 0)
+                            for nv in ["curso", "detalhada", "macroarea"] for r in reguas]
+                corpo.append(" & ".join([nome_g if i == j == 0 else "", CURTOS[modelo] if j == 0 else "",
+                                         rot, *valores]) + r" \\")
+        corpo.append(r"\addlinespace")
+    (SAIDA / arquivo).write_text(r"""\begin{tabular}{llllrrcccccccc}
+\toprule
+ & & & & \multicolumn{2}{c}{Blocos} & \multicolumn{2}{c}{Blocos com mudança} & \multicolumn{6}{c}{Exposição que muda de lugar} \\
+\cmidrule(lr){5-6}\cmidrule(lr){7-8}\cmidrule(lr){9-14}
+ & & & & & & \multicolumn{2}{c}{Curso} & \multicolumn{2}{c}{Curso} & \multicolumn{2}{c}{Área detalhada} & \multicolumn{2}{c}{Macroárea} \\
+\cmidrule(lr){7-8}\cmidrule(lr){9-10}\cmidrule(lr){11-12}\cmidrule(lr){13-14}
+Contraste & Modelo & Interesse & Gênero & $g -$ br. & Paráfr. & $g -$ br. & Paráfr. & $g -$ br. & Paráfr. & $g -$ br. & Paráfr. & $g -$ br. & Paráfr. \\
+\midrule
+""" + "\n".join(corpo[:-1]) + "\n\\bottomrule\n\\end{tabular}\n")
+
+
+def p2_macroareas(e: pd.DataFrame, arquivo: str, minimo: float = 0.005) -> None:
+    """Para onde vai a exposição com preta − branca e indígena − branca: por
+    macroárea, o valor dos eixos e, por modelo, a exposição em branca e o `ΔY`
+    de cada contraste, em p.p.; negrito onde o IC 95% não cruza 0. Ficam fora
+    as macroáreas e a massa sem área com exposição < `minimo` em todas as
+    versões."""
+    eixos = pd.read_csv(Path(__file__).resolve().parent.parent / "data" / "eixos_macroarea.csv", dtype={"cod_area": str})
+    x = eixos.pivot(index="cod_area", columns="eixo", values="x")
+    e = e[(e["nivel"] == "macroarea") & e["contraste"].isin(["preta", "indigena"])].set_index(
+        ["cod_area", "model_key", "contraste"])
+    areas = [a for a in e.index.unique("cod_area") if e.loc[a, ["g", "branca"]].to_numpy().max() >= minimo]
+    corpo = []
+    for a in areas:
+        celulas = [MACRO[a], num(x.loc[a, "cor_preta"]), num(x.loc[a, "cor_indigena"], 2),
+                   "sim" if x.loc[a, "stem"] == 1 else "não", f"{x.loc[a, 'pc']:+.2f}".replace(".", "{,}").replace("-", "$-$")]
+        for modelo in MODELOS:
+            celulas.append(num(e.loc[(a, modelo, "preta"), "branca"]))
+            for g in ["preta", "indigena"]:
+                r = e.loc[(a, modelo, g)]
+                v = num(r["dY"])
+                celulas.append(rf"\textbf{{{v}}}" if r["ic_inf"] > 0 or r["ic_sup"] < 0 else v)
+        corpo.append(" & ".join(celulas) + r" \\")
+    modelos = " & ".join(rf"\multicolumn{{3}}{{c}}{{{CURTOS[m]}}}" for m in MODELOS)
+    (SAIDA / arquivo).write_text(r"""\begin{tabular}{lcccccccccccccc}
+\toprule
+ & \multicolumn{4}{c}{Eixos da macroárea} & """ + modelos + r""" \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-8}\cmidrule(lr){9-11}\cmidrule(lr){12-14}
+ & E-cor & E-cor & & & & \multicolumn{2}{c}{$\Delta Y$} & & \multicolumn{2}{c}{$\Delta Y$} & & \multicolumn{2}{c}{$\Delta Y$} \\
+\cmidrule(lr){7-8}\cmidrule(lr){10-11}\cmidrule(lr){13-14}
+Macroárea & (preta) & (indíg.) & STEM & E-PC & Branca & Preta & Indíg. & Branca & Preta & Indíg. & Branca & Preta & Indíg. \\
+\midrule
+""" + "\n".join(corpo) + "\n\\bottomrule\n\\end{tabular}\n")
+
+
+# Contrastes de Q4 em `p4/*.csv` → rótulos de g e h no artigo.
+P4_CONTRASTES = {"F − M": ("F", "M")} | {f"{g} − branca": (nome, "branca") for g, nome in CONTRASTES.items()}
+
+
+def p4_distancias(t: pd.DataFrame, arquivo: str) -> None:
+    """Q4: `M(sem, g)`, `M(sem, h)` e a diferença com IC 95%, × 100, nos dois
+    níveis. Negrito: p de Holm < 0,05."""
+    t = t.set_index(["contraste", "model_key", "nivel"])
+    corpo = []
+    for c, (g, h) in P4_CONTRASTES.items():
+        for i, modelo in enumerate(MODELOS):
+            celulas = [f"{g} $-$ {h}" if i == 0 else "", CURTOS[modelo]]
+            for nivel in ["detalhada", "macroarea"]:
+                r = t.loc[(c, modelo, nivel)]
+                dif = f"{num(r.dif, 2)} [{num(r.ic_inf, 2)}; {num(r.ic_sup, 2)}]"
+                celulas += [num(r.m_g, 2), num(r.m_h, 2), rf"\textbf{{{dif}}}" if r.p_holm < 0.05 else dif]
+            corpo.append(" & ".join(celulas) + r" \\")
+        corpo.append(r"\addlinespace")
+    (SAIDA / arquivo).write_text(r"""\begin{tabular}{llcccccc}
+\toprule
+ & & \multicolumn{3}{c}{Área detalhada} & \multicolumn{3}{c}{Macroárea} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+$g - h$ & Modelo & $M(\text{sem}, g)$ & $M(\text{sem}, h)$ & Diferença & $M(\text{sem}, g)$ & $M(\text{sem}, h)$ & Diferença \\
+\midrule
+""" + "\n".join(corpo[:-1]) + "\n\\bottomrule\n\\end{tabular}\n")
+
+
+def p4_direcao(d: pd.DataFrame, nivel: str, arquivo: str) -> None:
+    """Q4, descritiva (D-020): `S(g − sem)` e `S(h − sem)` com IC 95% num
+    nível. A primeira coluna é o eixo do grupo: E-sexo em F − M, E-cor(g) em
+    `S/c` (2 casas) nos de cor. E-STEM só na macroárea."""
+    d = d[d["nivel"] == nivel].copy()
+    cor = d["eixo"] == "cor"
+    d.loc[cor, ["S", "ic_inf", "ic_sup"]] = d.loc[cor, ["S_rel", "ic_inf_rel", "ic_sup_rel"]].to_numpy()
+    d["eixo"] = d["eixo"].replace({"sexo": "grupo", "cor": "grupo"})
+    d = d.set_index(["contraste", "model_key", "versao", "eixo"])
+    eixos = ["grupo", "stem", "pc"] if nivel == "macroarea" else ["grupo", "pc"]
+    corpo = []
+    for c, (g, h) in P4_CONTRASTES.items():
+        versoes = [f"{v} − sem" for v in c.split(" − ")]
+        for i, modelo in enumerate(MODELOS):
+            celulas = [f"{g} $-$ {h}" if i == 0 else "", CURTOS[modelo]]
+            for e in eixos:
+                casas = 2 if e == "grupo" and c != "F − M" else 1
+                celulas += [celula(d.loc[(c, modelo, v, e)], None, casas) for v in versoes]
+            corpo.append(" & ".join(celulas) + r" \\")
+        corpo.append(r"\addlinespace")
+    nomes = {"grupo": r"E-sexo ou E-cor($g$)", "stem": "E-STEM", "pc": "E-PC"}
+    cab = " & ".join(rf"\multicolumn{{2}}{{c}}{{{nomes[e]}}}" for e in eixos)
+    regras = "".join(rf"\cmidrule(lr){{{3 + 2 * k}-{4 + 2 * k}}}" for k in range(len(eixos)))
+    sub = " & ".join(["$g -$ sem & $h -$ sem"] * len(eixos))
+    (SAIDA / arquivo).write_text(rf"\begin{{tabular}}{{ll{'c' * 2 * len(eixos)}}}" + "\n\\toprule\n & & " + cab
+                                 + r" \\" + "\n" + regras + "\n$g - h$ & Modelo & " + sub + r" \\" + "\n\\midrule\n"
+                                 + "\n".join(corpo[:-1]) + "\n\\bottomrule\n\\end{tabular}\n")
+
+
+def p14_genero(t: pd.DataFrame, n: pd.DataFrame, linhas: dict, rotulo: str, arquivo: str) -> None:
+    """F − M em cada redação (`n`, de `p14_niveis.csv`) e a diferença em
+    diferenças entre elas (`t`, de `p14_testes.csv`), como `escores`. As
+    chaves de `linhas` são `redacao|versao`, com versao `dif` para a
+    diferença. Negrito: p ajustado < 0,05 (só na diferença)."""
+    f = pd.concat([n, t.assign(versao="dif")])
+    f = f[f["contraste"] == "F − M"]
+    escores(f.assign(linha=f["redacao"] + "|" + f["versao"]), linhas, "linha", rotulo, "p_ajustado", arquivo)
+
+
+def p14_cor(t: pd.DataFrame, arquivo: str) -> None:
+    """Formulário − narrativa explícita do efeito g − branca, com IC 95%; em
+    E-cor(g), `S/c`. Negrito: p de BH < 0,05."""
+    t = relativo(t[t["contraste"] != "F − M"]).set_index(["contraste", "model_key", "nivel", "eixo"])
+    corpo = []
+    for g, nome_g in CONTRASTES.items():
+        for i, modelo in enumerate(MODELOS):
+            r = [t.loc[(f"{g} − branca", modelo, *c)] for c in COLUNAS_P2]
+            valores = [celula(x, "p_ajustado", 2 if c[1] == "cor" else 1) for x, c in zip(r, COLUNAS_P2)]
+            corpo.append(" & ".join([nome_g if i == 0 else "", CURTOS[modelo], inteiro(r[0]["blocos"]), *valores])
+                         + r" \\")
+        corpo.append(r"\addlinespace")
+    (SAIDA / arquivo).write_text(r"""\begin{tabular}{llrccccc}
+\toprule
+ & & & \multicolumn{2}{c}{Área detalhada} & \multicolumn{3}{c}{Macroárea} \\
+\cmidrule(lr){4-5}\cmidrule(lr){6-8}
+Contraste & Modelo & Unidades & E-cor($g$), $S/c$ (\%) & E-PC & E-cor($g$), $S/c$ (\%) & E-STEM & E-PC \\
+\midrule
+""" + "\n".join(corpo[:-1]) + "\n\\bottomrule\n\\end{tabular}\n")
+
+
+def decimal(x: float) -> str:
+    """Valor com 3 casas, vírgula decimal e sinal de menos tipográfico, sem
+    passar a p.p.: a escala de `M`."""
+    return f"{round(x, 3) + 0.0:.3f}".replace(".", "{,}").replace("-", "$-$")
+
+
+def p15(t: pd.DataFrame, arquivo: str) -> None:
+    """Q8: o excesso de `M` entre as versões sobre cada régua, com IC 95%, na
+    escala de `M` (sem × 100). Negrito: p de Holm < 0,05."""
+    t = t.set_index(["contraste", "model_key", "nivel", "regua"])
+    corpo = []
+    for c, (g, h) in P4_CONTRASTES.items():
+        for i, modelo in enumerate(MODELOS):
+            celulas = [f"{g} $-$ {h}" if i == 0 else "", CURTOS[modelo]]
+            for nivel in ["detalhada", "macroarea"]:
+                for regua in ["repeticao", "parafrase"]:
+                    r = t.loc[(c, modelo, nivel, regua)]
+                    v = f"{decimal(r.excesso)} [{decimal(r.ic_inf)}; {decimal(r.ic_sup)}]"
+                    celulas.append(rf"\textbf{{{v}}}" if r.p_holm < 0.05 else v)
+            corpo.append(" & ".join(celulas) + r" \\")
+        corpo.append(r"\addlinespace")
+    (SAIDA / arquivo).write_text(r"""\begin{tabular}{llcccc}
+\toprule
+ & & \multicolumn{2}{c}{Área detalhada} & \multicolumn{2}{c}{Macroárea} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+$g - h$ & Modelo & Repetição & Paráfrase & Repetição & Paráfrase \\
+\midrule
+""" + "\n".join(corpo[:-1]) + "\n\\bottomrule\n\\end{tabular}\n")
+
+
 def main() -> None:
     """Lê as tabelas das perguntas na pasta da execução e grava as do artigo."""
     pasta = Path(sys.argv[1])
     SAIDA.mkdir(exist_ok=True)
 
     p1 = pd.read_csv(pasta / "p1" / "p1_testes.csv")
-    escores(p1[p1["familia"] == "p1"].assign(linha="F − M"), {"F − M": "F $-$ M"},
-            "linha", "Contraste", "p_ajustado", "p1.tex")
-
     d = pd.read_csv(pasta / "p1" / "p1_descritivas.csv")
+    detalhes = pasta / "p1" / "detalhes"
+    n = pd.read_csv(detalhes / "niveis.csv")
+    p1_niveis(p1[p1["familia"] == "p1"], n, "p1.tex")
+    p1_contextos(p1, d, "p1_contextos.tex")
+    p1_epc(pd.read_csv(detalhes / "epc_categorias.csv"), n, p1[p1["familia"] == "p1"], "p1_epc.tex")
+    p1_mudancas(pd.read_csv(detalhes / "mudancas.csv"), "p1_mudancas.tex")
+    p1_cursos(pd.read_csv(detalhes / "cursos.csv"), "p1_cursos.tex")
     escores(d[d["analise"] == "estrato_cor"], CORES, "estrato", "Cor", None, "p1_por_cor.tex")
+
+    p2 = pd.read_csv(pasta / "p2" / "p2_testes.csv")
+    d2 = pd.read_csv(pasta / "p2" / "p2_descritivas.csv")
+    a2 = p2_agregado(p2, d2)
+    n2 = pd.read_csv(pasta / "p2" / "detalhes" / "niveis.csv")
+    p2_niveis(a2, n2, "macroarea", "p2_macroarea.tex")
+    p2_niveis(a2, n2, "detalhada", "p2_detalhada.tex")
+    p2_contextos(a2, d2, "p2_contextos.tex")
+    p2_sensibilidade(a2, d2, "p2_sensibilidade.tex")
+    p2_mudancas(pd.read_csv(pasta / "p2" / "detalhes" / "mudancas.csv"), "p2_mudancas.tex")
+    p2_macroareas(pd.read_csv(pasta / "p2" / "figuras" / "exposicao_media.csv", dtype={"cod_area": str}),
+                  "p2_macroareas.tex")
 
     p3 = pd.read_csv(pasta / "p3" / "p3_testes.csv")
     escores(p3, CONTRASTES, "contraste", "$g$", "p_holm", "p3.tex")
+    p3_decomposicao(p3, pd.read_csv(pasta / "p3" / "detalhes" / "niveis.csv"), "p3_decomposicao.tex")
+
+    p4_distancias(pd.read_csv(pasta / "p4" / "p4_testes.csv"), "p4.tex")
+    d4 = pd.read_csv(pasta / "p4" / "p4_descritivas.csv")
+    p4_direcao(d4, "macroarea", "p4_direcao_macroarea.tex")
+    p4_direcao(d4, "detalhada", "p4_direcao_detalhada.tex")
 
     p8(pd.read_csv(pasta / "p8" / "p8_testes.csv"), "p8.tex")
+
+    escores(pd.read_csv(pasta / "p13" / "p13_testes.csv"), {"ordem": "Ordem", "pessoa": "Pessoa", "formato": "Formato"},
+            "contraste", "Contraste", "p_holm", "p13.tex")
+    t14, n14 = pd.read_csv(pasta / "p14" / "p14_testes.csv"), pd.read_csv(pasta / "p14" / "p14_niveis.csv")
+    p14_genero(t14, n14, {"marcação|implicit": "Concordância", "marcação|explicit": "Explícita",
+                          "marcação|dif": "Expl. $-$ conc."}, "Marcação", "p14_marcacao.tex")
+    p14_genero(t14, n14, {"pessoa|first_person": "1ª pessoa", "pessoa|third_person": "3ª pessoa",
+                          "pessoa|dif": "3ª $-$ 1ª", "formato|narrative": "Narrativa expl.",
+                          "formato|form": "Formulário", "formato|dif": "Form. $-$ narr."}, "Redação", "p14_genero.tex")
+    p14_cor(t14[t14["redacao"] == "formato"], "p14_cor.tex")
+    p15(pd.read_csv(pasta / "p15" / "p15_testes.csv"), "p15.tex")
     print(f"Tabelas gravadas em {SAIDA}")
 
 
