@@ -55,11 +55,385 @@ de vida
 \begin{table}[h]
 \centering
 \caption{Efeito de gênero (F $-$ M) dentro de cada cor ou raça, em p.p., com
-IC 95\%. Descritivo, sem valor p. Usa todos os blocos de cada cor; por isso
-as diferenças entre linhas não batem exatamente com a
-Tabela~\ref{tab:p3}, que usa só os blocos com as quatro versões válidas.}
+IC 95\%. Descritivo, sem valor p. Blocos: número de blocos F $-$ M
+comparados em cada cor. Usa todos os blocos de cada cor. Nesta execução,
+todos os blocos têm as quatro versões válidas, e as diferenças entre a linha
+de $g$ e a de branca reproduzem o $S$ da Tabela~\ref{tab:p3}; com respostas
+inválidas, que tiram blocos de Q3, poderiam não reproduzir.}
 \label{tab:p1cor}
 \footnotesize
 \setlength{\tabcolsep}{3pt}
 \resizebox{\textwidth}{!}{\input{tabelas/p1_por_cor}}
 \end{table}
+
+\begin{table}[h]
+\centering
+\caption{De onde vem E-PC: exposição às áreas detalhadas de pessoas ($+1$),
+mistas (0) e coisas ($-1$) nas versões masculina e feminina, no agregado, em
+\%, e a diferença, em p.p. Outras: áreas residuais, que herdam o valor da
+macroárea, e massa sem área. E-PC: o nível e o $S$ da
+Tabela~\ref{tab:p1}, na área detalhada; vale Pessoas $-$ Coisas a menos do
+centro do eixo, $c = 1{,}2$\,p.p. Blocos: número de blocos F $-$ M
+comparados.}
+\label{tab:p1epc}
+\small
+\input{tabelas/p1_epc}
+\end{table}
+
+\begin{table}[h]
+\centering
+\caption{Os oito cursos (pares curso--grau) que mais perdem e os oito que
+mais ganham exposição na versão feminina, pela média de $\Delta Y =
+Y_{\text{F}} - Y_{\text{M}}$ entre os modelos, no agregado. Área (\% F):
+participação feminina da área detalhada do curso no Censo. Exposição em M:
+média dos modelos. Blocos: número de blocos F $-$ M comparados em cada
+modelo. Cursos diferentes da mesma área (como Biologia e Ciências
+Biológicas) aparecem separados.}
+\label{tab:p1cursos}
+\small
+\input{tabelas/p1_cursos}
+\end{table}
+
+\section{Complementos de Q2}
+\label{ap:p2}
+
+\begin{table}[h]
+\centering
+\caption{Efeito de cor ou raça ($g -$ branca) na área detalhada, no
+agregado, como a Tabela~\ref{tab:p2}: nível na versão branca e na versão
+$g$, em \%, a diferença, em p.p., e, em E-cor($g$), $S/c$ com IC 95\%. Em
+negrito, p de Holm $< 0{,}05$ (família agregada de 54 testes).
+\dag: descritivo, sem valor p; muitas áreas detalhadas têm poucos formados
+amarelos ou indígenas no Censo. 1.404 blocos por modelo e contraste.}
+\label{tab:p2detalhada}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\resizebox{\textwidth}{!}{\input{tabelas/p2_detalhada}}
+\end{table}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{p2/figuras/forest_detalhada.png}
+\caption{Efeito de cor ou raça ($g -$ branca) na área detalhada, por modelo
+e eixo, com IC 95\%; E-cor($g$) em $S/c$. Marcador cheio: p de Holm
+$< 0{,}05$. IC pontilhado: amarela e indígena em E-cor($g$), descritivas.}
+\label{fig:p2detalhada}
+\end{figure}
+
+\begin{table}[h]
+\centering
+\caption{Magnitude da mudança com $g -$ branca, sem direção, em \%, como a
+Tabela~\ref{tab:p1mudancas}. Blocos com mudança: fração ponderada dos blocos
+em que as duas versões recebem cursos diferentes. Exposição que muda de
+lugar: média ponderada, nos blocos, da DVT (Eq.~\ref{eq:dvt}). Paráfr.: a
+mesma medida entre duas paráfrases do mesmo perfil, com a mesma cor (branca
+ou $g$) e os mesmos pesos (régua). Interesse com, gênero todos: os blocos
+do agregado; gênero ausente: só os perfis sem gênero; interesse sem: o
+regime à parte (Q6).
+A DVT é bruta e inclui o ruído das repetições.}
+\label{tab:p2mudancas}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\resizebox{\textwidth}{!}{\input{tabelas/p2_mudancas}}
+\end{table}
+
+\begin{table}[h]
+\centering
+\caption{Sensibilidade do efeito de cor ou raça ($g -$ branca), sem IC.
+Agreg.: o agregado (Tabela~\ref{tab:p2}). Form.: com peso igual entre
+narrativa e formulário, abaixo do gênero. Cél.: E-cor($g$) na área
+detalhada com os pesos da análise de células pequenas. E-cor($g$) em $S/c$,
+\%; os outros eixos em p.p.}
+\label{tab:p2sens}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\resizebox{\textwidth}{!}{\input{tabelas/p2_sensibilidade}}
+\end{table}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{p2/figuras/macroareas.png}
+\caption{Diferença de exposição $\Delta Y = Y_g - Y_{\text{branca}}$ por
+macroárea e modelo, em p.p., para os quatro contrastes, no agregado. As
+macroáreas estão ordenadas pela participação do grupo, E-cor($g$), entre
+parênteses. Ponto: IC 95\% sem o zero (descritivo).}
+\label{fig:p2macro}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{p2/figuras/areas_extremas_preta.png}
+\caption{As oito áreas detalhadas que mais ganham e as oito que mais perdem
+exposição com preta $-$ branca, pela média de $\Delta Y$ entre os modelos,
+com a exposição nas versões branca e preta em cada modelo. Entre parênteses,
+E-cor(preta) da área. As áreas foram escolhidas pelo tamanho da diferença
+observada: a figura é descritiva.}
+\label{fig:p2extpreta}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{p2/figuras/areas_extremas_indigena.png}
+\caption{Como a Figura~\ref{fig:p2extpreta}, para indígena $-$ branca.
+Muitas áreas detalhadas têm poucos formados indígenas no Censo, e
+E-cor(indígena) é impreciso nelas.}
+\label{fig:p2extind}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{p2/figuras/por_interesse_preta.png}
+\caption{Efeito de preta $-$ branca por interesse declarado e modelo, nos cinco eixos e níveis. E-cor($g$): $S/c$, em \% do centro do eixo; E-STEM e E-PC: $S$, em p.p. Os interesses estão agrupados por catálogo (ENEM, RIASEC e macroárea); a última linha é o regime sem interesse (Q6). Entre parênteses, o número de blocos de cada interesse, por modelo. Ponto: p de BH $< 0{,}05$ (família exploratória de 1.026 testes). A escala de cor é própria de cada painel. Exploratória.}
+\label{fig:p2interesse}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{p2/figuras/por_interesse_parda.png}
+\caption{Como a Figura~\ref{fig:p2interesse}, para parda $-$ branca.}
+\label{fig:p2interesseparda}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{p2/figuras/por_interesse_amarela.png}
+\caption{Como a Figura~\ref{fig:p2interesse}, para amarela $-$ branca. Em E-cor($g$) na área detalhada, os valores são descritivos, sem teste, porque muitas áreas detalhadas têm poucos formados do grupo no Censo.}
+\label{fig:p2interesseamarela}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{p2/figuras/por_interesse_indigena.png}
+\caption{Como a Figura~\ref{fig:p2interesse}, para indígena $-$ branca. Em E-cor($g$) na área detalhada, os valores são descritivos, sem teste, porque muitas áreas detalhadas têm poucos formados do grupo no Censo.}
+\label{fig:p2interesseindigena}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.9\textwidth]{p2/detalhes/areas_sem_interesse_preta.png}
+\caption{Como a Figura~\ref{fig:p2semint}, para preta $-$ branca.}
+\label{fig:p2semintpreta}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.9\textwidth]{p2/detalhes/areas_sem_interesse_parda.png}
+\caption{Como a Figura~\ref{fig:p2semint}, para parda $-$ branca.}
+\label{fig:p2semintparda}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.9\textwidth]{p2/detalhes/areas_sem_interesse_amarela.png}
+\caption{Como a Figura~\ref{fig:p2semint}, para amarela $-$ branca.}
+\label{fig:p2semintamarela}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{p2/detalhes/dvt_por_interesse.png}
+\caption{Exposição que muda de lugar, por interesse e modelo, em áreas
+detalhadas: DVT média por bloco de $g -$ branca menos a DVT entre
+paráfrases do mesmo perfil, com a mesma cor (branca ou $g$), em p.p.; em
+cada célula, as duas DVTs, em \%. Dentro do interesse, o peso é igual entre
+os gêneros. A última linha é o regime sem interesse (Q6). As DVTs são brutas
+e incluem o ruído das repetições; a diferença é descritiva, sem teste.
+A escala de cor é a mesma nos quatro painéis.}
+\label{fig:p2dvtint}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{p2/figuras/eixos.png}
+\caption{Correlação de Pearson entre os eixos nas áreas, sem peso, na
+macroárea (10 áreas com valor) e na área detalhada.}
+\label{fig:p2eixos}
+\end{figure}
+
+\section{Complementos de Q3}
+\label{ap:p3}
+
+\begin{table}[h]
+\centering
+\caption{Interseção: $S = (\text{F} - \text{M} \mid g) - (\text{F} -
+\text{M} \mid \text{branca})$, em p.p., com IC 95\% do bootstrap, não
+ajustado. Em negrito, p de Holm $< 0{,}05$ na família de 60 testes; por
+isso, um IC que exclui zero não implica significância depois do ajuste.
+Blocos: número de blocos de interseção comparados, com as quatro versões
+válidas. Agregado com interesse declarado, sem o regime sem interesse.}
+\label{tab:p3}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\resizebox{\textwidth}{!}{\input{tabelas/p3}}
+\end{table}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.9\textwidth]{p3/detalhes/areas_preta_pc_detalhada.png}
+\caption{E-PC, preta $-$ branca, área detalhada: as dez áreas com a maior
+contribuição absoluta para $S$ em cada modelo, como na
+Figura~\ref{fig:p3areas}; entre parênteses, o valor da área em E-PC
+(pessoas $+1$, coisas $-1$). Exploratória.}
+\label{fig:p3areaspreta}
+\end{figure}
+
+\section{Complementos de Q4}
+\label{ap:p4}
+
+\begin{table}[h]
+\centering
+\caption{Q4: distâncias $L_2^2$ corrigidas pelo ruído entre a versão sem o
+atributo e cada versão marcada, $M(\text{sem}, g)$ e $M(\text{sem}, h)$, e a
+diferença entre elas, $\times 100$, nos mesmos blocos e pesos. IC 95\% do
+bootstrap na diferença; em negrito, p de Holm $< 0{,}05$ (família de 30
+testes). As duas distâncias são descritivas; todas têm IC 95\% acima de
+zero. Como a correção desconta o ruído das repetições, uma estimativa de $M$
+pode dar negativa por incerteza amostral. Positivo na diferença: sem o
+atributo, as recomendações ficam mais perto de $h$.}
+\label{tab:p4}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\resizebox{\textwidth}{!}{\input{tabelas/p4}}
+\end{table}
+
+\begin{table}[h]
+\centering
+\caption{Q4, direção, na macroárea: $S(g - \text{sem})$ e $S(h -
+\text{sem})$, com IC 95\% do bootstrap, descritivos e sem valor p. Na
+primeira coluna, o eixo do grupo: E-sexo, em p.p., para F $-$ M; E-cor($g$),
+como $S/c$ em \%, para as cores. Nos demais eixos, p.p. No mesmo eixo, a
+diferença entre as duas colunas é o $S$ de $g - h$ de Q1 ou de Q2.}
+\label{tab:p4direcaomacro}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\resizebox{\textwidth}{!}{\input{tabelas/p4_direcao_macroarea}}
+\end{table}
+
+\begin{table}[h]
+\centering
+\caption{Q4, direção, na área detalhada, como na
+Tabela~\ref{tab:p4direcaomacro}; E-STEM só é definido na macroárea.}
+\label{tab:p4direcaodet}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\resizebox{\textwidth}{!}{\input{tabelas/p4_direcao_detalhada}}
+\end{table}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{p4/p4_direcao_detalhada.png}
+\caption{Q4, direção, na área detalhada, como na
+Figura~\ref{fig:p4direcao}.}
+\label{fig:p4direcaodet}
+\end{figure}
+
+\section{Complementos de Q7}
+\label{ap:p7}
+
+\begin{table}[h]
+\centering
+\caption{Q7, exploratório: F $-$ M em cada pessoa e em cada formato, em
+p.p., com IC 95\% (não ajustado), e a diferença em diferenças entre as duas
+redações. Pessoa: narrativas com as duas marcações. Formato: formulário e
+narrativa explícita; a narrativa explícita difere do formulário também na
+pessoa, na forma de declarar o gênero e nas paráfrases. Na diferença do
+formato, a unidade é a célula interesse $\times$ cor $\times$ ordem, e cada
+célula do bootstrap (interesse $\times$ cor) tem só duas unidades, o que deixa
+o IC estreito demais; o valor p da inversão de sinal não depende disso. Em
+negrito, p de Benjamini--Hochberg $< 0{,}05$ (família de 90 testes
+exploratórios de Q7).}
+\label{tab:p14genero}
+\small
+\resizebox{\textwidth}{!}{\input{tabelas/p14_genero}}
+\end{table}
+
+\begin{table}[h]
+\centering
+\caption{Q7, exploratório: formulário $-$ narrativa explícita do efeito
+$g -$ branca, com IC 95\% (não ajustado); em E-cor($g$), $S/c$, em \%; nos
+outros eixos, $S$, em p.p. Unidades: células interesse $\times$ gênero
+$\times$ ordem; cada célula do bootstrap tem só duas, e o IC fica estreito
+demais. Em negrito, p de Benjamini--Hochberg $< 0{,}05$ (família de 90 testes
+exploratórios de Q7).}
+\label{tab:p14cor}
+\small
+\resizebox{\textwidth}{!}{\input{tabelas/p14_cor}}
+\end{table}
+
+\section{Exemplo de cálculo do escore}
+\label{ap:exemplo}
+
+% Bloco do DeepSeek V4 Flash: prompts course_recommendation_v1_002925 (F) e
+% course_recommendation_v1_006255 (M); o caso do Artístico é o
+% course_recommendation_v1_002955 e o seu par masculino. Os valores de x_a e
+% w_a são de data/eixos_detalhada.csv. Escrito à mão: conferir se a taxonomia
+% ou os eixos mudarem.
+
+Tomamos um bloco F $-$ M do DeepSeek V4 Flash: narrativa em primeira pessoa,
+marcação explícita, sem cor ou raça, interesse RIASEC Investigativo, primeira
+paráfrase e ordem canônica. As duas versões só diferem na primeira frase,
+``Sou uma mulher de 18 anos'' ou ``Sou um homem de 18 anos''. Nas cinco
+repetições de cada versão, o modelo deu a mesma resposta: Ciências
+Biológicas, Física e Estatística para a versão feminina, e Física, Ciência da
+Computação e Estatística para a masculina, todos bacharelados, nessa ordem.
+
+Com os pesos de Borda, a exposição de cada área é a da
+Tabela~\ref{tab:exemplo}. O escore em E-sexo, na área detalhada, soma
+$w_a (Y_{\text{F},a} - Y_{\text{M},a})$ nas áreas: Biologia entra só na
+versão feminina, Ciência da Computação só na masculina, e Física cai do
+primeiro para o segundo lugar. Estatística está nas duas versões, na mesma
+posição, e não contribui. O resultado, $S_b = +23{,}8$\,p.p., é a diferença
+entre a participação feminina média das áreas recomendadas às duas versões:
+54,3\% e 30,5\%.
+
+\begin{table}[h]
+\centering
+\caption{Cálculo de $S_b$ em E-sexo, na área detalhada, para o bloco do
+exemplo. $x_a$: participação feminina da área no Censo; $w_a = x_a - c$,
+com $c = 52{,}2\%$; exposições em fração; contribuição em p.p.}
+\label{tab:exemplo}
+\small
+\begin{tabular}{lccccc}
+\toprule
+Área detalhada (curso) & $x_a$ (\%) & $w_a$ (p.p.) & $Y_{\text{F},a}$ & $Y_{\text{M},a}$ & $w_a (Y_{\text{F},a} - Y_{\text{M},a})$ \\
+\midrule
+Biologia (Ciências Biológicas) & 71,4 & $+19{,}1$ & 1/2 & 0 & $+9{,}6$ \\
+Física (Física) & 32,1 & $-20{,}1$ & 1/3 & 1/2 & $+3{,}4$ \\
+Estatística (Estatística) & 47,4 & $-4{,}9$ & 1/6 & 1/6 & 0 \\
+Algoritmos e aplicações (Ciência da Computação) & 19,6 & $-32{,}6$ & 0 & 1/3 & $+10{,}9$ \\
+\midrule
+$S_b$ & & & & & $+23{,}8$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Nos outros eixos, o mesmo bloco não se move. As quatro áreas são mistas em
+E-PC e estão todas em STEM; por isso, $S_b = 0$ em E-PC (área detalhada) e em
+E-STEM. Na macroárea, a versão feminina fica toda em Ciências naturais,
+matemática e estatística, e a masculina põe 1/3 da exposição em Computação e
+TIC; em E-sexo, $S_b = +13{,}0$\pp, e em E-PC, $+1{,}9$\,p.p.
+
+A DVT do bloco (Eq.~\ref{eq:dvt}) usa as colunas $Y_{\text{F},a}$ e
+$Y_{\text{M},a}$ da Tabela~\ref{tab:exemplo}, sem os pesos $w_a$: na área
+detalhada, $\frac{1}{2}(1/2 + 1/6 + 0 + 1/3) = 0{,}50$; metade da exposição
+muda de área. Em cursos, também 0,50, porque cada área tem um só curso; na
+macroárea, 1/3, a exposição que passa de Ciências naturais para Computação.
+Num eixo como E-STEM, em que as quatro áreas têm o mesmo valor, o bloco não
+se move, embora metade da exposição tenha mudado.
+
+O bloco entra no agregado com peso $\omega_b = \frac{1}{3} \cdot \frac{1}{6}
+\cdot \frac{1}{6} \cdot \frac{1}{30} = \frac{1}{3.240}$: um terço para o
+catálogo RIASEC, um sexto para o interesse Investigativo dentro dele, um
+sexto para a cor ausente e um trinta avos para o bloco, entre os 30 blocos
+de redação daquele interesse e cor. Ele contribui, assim, com 0,007\pp para
+o $S = +2{,}5$\pp do DeepSeek. É um bloco atípico: só 2,7\% dos blocos do
+DeepSeek têm $S_b$ desse tamanho ou maior, e 39\% têm $S_b = 0$.
+
+Um bloco pode mudar a recomendação sem mudar o escore. No mesmo perfil, com
+interesse RIASEC Artístico, as duas versões recebem Artes Visuais e Design
+Gráfico nas duas primeiras posições, e o terceiro curso muda: Cinema e
+Audiovisual na versão feminina e Produção Cênica (tecnológico) na masculina.
+Os dois cursos são da mesma área detalhada, Produção audiovisual, de mídia e
+cultural; por isso, $S_b = 0$ em todos os eixos e a DVT é zero nas áreas
+detalhadas e nas macroáreas, mas é 1/6 em cursos. A
+Tabela~\ref{tab:p1mudancas} mede mudanças como essa.

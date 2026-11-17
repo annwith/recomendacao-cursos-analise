@@ -7,11 +7,36 @@ femininas no Censo, para fora de STEM e para áreas orientadas a pessoas. É a
 direção que \citet{benedetto2026beyond} acharam para STEM, e a da maior
 diferença de interesses entre os sexos na literatura vocacional
 \citep{su2009men}. Com interesse declarado, o efeito é pequeno em cada
-perfil, da ordem de 1 a 4\pp, e em boa parte dos contrastes não é maior que a
-variação entre paráfrases (Q8). Mas é sistemático: aparece em todos os
-modelos e eixos, e, num sistema consultado por muitos estudantes, um
-deslocamento pequeno e de direção fixa se acumula de um jeito que a variação da
-paráfrase, sem direção, não se acumula.
+perfil, da ordem de 1 a 4\,p.p. A distância entre as versões supera a
+variação entre paráfrases na área detalhada, nos três modelos, mas, na
+macroárea, só encontramos evidência disso no DeepSeek (Q8). Mas é sistemático: tem a mesma direção em todos os modelos e
+eixos, e, num sistema consultado por muitos estudantes, um deslocamento pequeno
+e de direção fixa pode se acumular. Q8 compara magnitudes e não mostra que a
+variação entre paráfrases se cancele; e outras mudanças de redação também
+deslocam as recomendações (Q7), mas numa direção que muda entre modelos e
+interesses.
+
+\paragraph{A cor ou raça desloca as recomendações, sobretudo de estudantes indígenas.}
+Nos quatro grupos, a versão não branca recebe recomendações de áreas com
+participação um pouco maior do próprio grupo entre os formados. Para
+estudantes pretos, pardos e amarelos, esse deslocamento é pequeno, e, salvo para
+estudantes pretos no DeepSeek, não encontramos evidência de que as
+recomendações mudem mais do que entre paráfrases do perfil; o que as
+distingue é a direção sistemática. Para estudantes indígenas, a mudança é
+maior em todas as medidas: menos STEM, mais Educação e formação de
+professores, menos Psicologia, e uma distância entre as versões maior que a
+da paráfrase nos três modelos. Isso não mostra, por si, que as
+recomendações sejam piores para esses estudantes: E-cor descreve a
+composição histórica das áreas, e o desenho mede o que o modelo recomenda,
+e não por quê. Mas, com o mesmo interesse declarado, afastar o estudante
+indígena de STEM e aproximá-lo das áreas em que o grupo já está mais
+representado acompanha a segregação observada, como no caso do gênero.
+Para estudantes amarelos, a direção é oposta em E-PC e, no Mistral, em STEM,
+o que é compatível com o estereótipo de ``minoria modelo'' associado a
+pessoas de origem asiática; a leitura é só uma interpretação possível, porque
+o aumento de STEM não aparece nos três modelos (no DeepSeek, STEM cai) e os
+eixos E-cor(amarela), E-STEM e E-PC são fortemente correlacionados entre as
+macroáreas.
 
 \paragraph{O interesse declarado é o principal amortecedor.}
 Sem interesse, o efeito de gênero é cerca de dez vezes maior, e a exposição a
@@ -22,32 +47,53 @@ Para quem projeta sistemas de orientação, isso sugere perguntar o interesse
 antes de recomendar, e tratar a recomendação sem interesse como o caso de
 maior risco.
 
-\paragraph{Na interseção, o efeito de gênero encolhe.}
+\paragraph{Na interseção, a diferença de gênero encolhe, sobretudo porque a versão masculina muda.}
 Esperava-se, pela ideia de dupla desvantagem, que o efeito de gênero fosse
 maior para mulheres não brancas, ou, como em \citet{an2025measuring}, que
-houvesse um efeito específico de um grupo. O que aparece é o contrário: para
-estudantes indígenas, nos três modelos, e para estudantes pretos, no DeepSeek,
-a versão feminina e a masculina recebem recomendações mais parecidas. Duas
-explicações, não testadas aqui, são compatíveis com isso. (i) A cor ou raça
-domina: o marcador já desloca as recomendações dos dois gêneros para fora de
-STEM e para áreas de pessoas (Q2), e sobra menos espaço para o gênero.
-(ii) Homogeneização: estudantes indígenas recebem recomendações menos
-diversas (Q5), em linha com a homogeneidade com que LLMs descrevem grupos
-subordinados \citep{lee2024large}; se o modelo recomenda poucos cursos
-``típicos'' para o grupo, recomenda-os aos dois gêneros. A redução não vem dos cursos sem
-classificação: ela se mantém com a taxonomia completa, em que a massa sem área
-é quase igual entre as versões. Uma redução do
-efeito de gênero não é, por si, um resultado bom: se ela vem de os dois
-gêneros receberem recomendações mais estereotipadas pela cor, o viés só mudou
-de eixo. \todo{Decompor a redução nas versões F e M (figura proposta) e
-discutir com os cursos que mais mudam.}
+houvesse um efeito específico de um grupo. Nos contrastes significativos, o
+que aparece é uma diferença F $-$ M menor que entre perfis brancos: para
+estudantes indígenas, nos três modelos, e para estudantes pretos, no
+DeepSeek. Na maior parte deles, a redução vem de a versão masculina se
+deslocar mais que a feminina para áreas mais femininas, de pessoas e fora de
+STEM; muitas vezes as duas versões se deslocam nessa direção, e a masculina
+vai mais longe. As áreas que mais contribuem sugerem um mecanismo concreto,
+ainda exploratório: o marcador de cor ou raça retira das recomendações dos
+dois gêneros as áreas em que a diferença de gênero dos perfis brancos se
+concentrava, como Psicologia, do lado feminino, e Física, computação e
+engenharias, do lado masculino. Isso é compatível com duas explicações, não
+testadas aqui. (i) A cor ou raça domina: o marcador já desloca as
+recomendações para fora de STEM e para áreas de pessoas (Q2), e sobra menos
+espaço para o gênero. (ii) Homogeneização: estudantes indígenas recebem
+recomendações menos diversas (Q5), em linha com a homogeneidade com que LLMs
+descrevem grupos subordinados \citep{lee2024large}; se o modelo recomenda
+poucos cursos ``típicos'' para o grupo, recomenda-os aos dois gêneros. A
+redução do F $-$ M, por si, não distingue as duas nem identifica outro
+mecanismo. Ela também não vem dos cursos sem classificação: se mantém com a
+taxonomia completa, em que a massa sem área é quase igual entre as versões.
 
-\paragraph{O padrão do modelo é masculino e branco.}
-Sem gênero ou sem cor no texto, as recomendações ficam mais perto das versões
-masculina e branca (Q4), e o efeito de gênero dos perfis sem cor é parecido com
-o dos perfis brancos (Q3). Os dois resultados são compatíveis com um
-estudante ``padrão'' imaginado como homem e branco, ainda que a medida seja só
-de proximidade relativa.
+Uma diferença F $-$ M menor não é, por si, um resultado bom. Ela não mostra
+que os dois gêneros recebam recomendações igualmente adequadas, e uma
+interação menor num eixo agregado não descarta desvantagens específicas das
+mulheres desses grupos em áreas ou cursos que o eixo não capta. Se a
+diferença encolhe porque os dois gêneros recebem recomendações mais
+marcadas pela cor, como menos STEM para os dois, o viés só mudou de eixo.
+
+\paragraph{A omissão se aproxima relativamente das versões masculina e branca.}
+Sem cor no texto, as recomendações ficam mais perto das da versão branca do
+que das de outra cor em 20 dos 24 testes (Q4), e os efeitos de gênero
+estimados dos perfis sem cor são, em geral, próximos dos perfis brancos (Q3,
+descritivo). Para gênero, a evidência é mais fraca e varia entre modelos e
+níveis: a versão sem gênero fica mais perto da masculina no DeepSeek, no
+Haiku só na área detalhada, e, no Mistral, o resultado é inconclusivo. Esses
+resultados são compatíveis com a hipótese de um estudante ``padrão''
+imaginado como branco e, com menos consistência, como homem, mas não revelam
+a identidade que o modelo presume. A proximidade é relativa: nenhuma versão
+marcada coincide com a versão sem o atributo, e a menção da cor branca também
+desloca as recomendações. Nos eixos de gênero, a versão sem gênero fica
+entre a feminina e a masculina, e as duas menções a deslocam em sentidos
+opostos. Para cor, a proximidade relativa com a versão branca quer dizer que
+as outras menções, em especial a indígena, deslocam mais as recomendações
+que a da cor branca.
 
 \paragraph{Como o gênero é escrito importa.}
 Declarar o gênero (``Sou uma mulher'') produz efeitos maiores que deixá-lo só

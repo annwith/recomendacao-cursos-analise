@@ -7,7 +7,9 @@ pergunta.
 
 \subsection{Gênero (Q1)}
 
-Nos três modelos, a versão feminina recebe recomendações de áreas com maior
+A Q1 tem duas partes: a direção da mudança, medida pelos escores nos eixos,
+e a sua magnitude, medida pela DVT. Quanto à direção, nos três modelos, a
+versão feminina recebe recomendações de áreas com maior
 participação feminina, com menos STEM e mais orientadas a pessoas
 (Tabela~\ref{tab:p1} e Figura~\ref{fig:p1}). Os 15 testes são
 significativos (p de Holm $< 0{,}001$). Em E-sexo, o deslocamento é de
@@ -16,6 +18,71 @@ maior na área detalhada sugere que parte do deslocamento acontece entre cursos
 de uma mesma macroárea. A exposição a STEM cai
 de 1,9 a 2,5\pp, e a exposição a pessoas menos coisas sobe de 2,0 a 3,6\,p.p.
 O Haiku tem o maior efeito em E-sexo (área detalhada) e em E-STEM.
+
+\paragraph{Níveis.} A Tabela~\ref{tab:p1} traz também o nível de cada eixo
+nas versões masculina e feminina, com os mesmos pesos do contraste: a média
+de $x_a$ nas recomendações, de modo que a diferença entre as duas linhas é o
+próprio $S$. Em relação ao nível da versão masculina, os deslocamentos são
+pequenos. A exposição a STEM passa de 31,3\% para 28,8\% no Haiku, de
+36,8\% para 34,7\% no Mistral e de 27,3\% para 25,4\% no DeepSeek, uma queda
+de 6\% a 8\% do nível masculino. A participação feminina média das áreas
+detalhadas recomendadas sobe de 53,9--56,3\% para 56,8--58,9\%.
+
+\paragraph{De onde vem E-PC.} Na área detalhada, E-PC é, a menos de uma
+constante, a exposição a áreas de pessoas menos a exposição a áreas de
+coisas (Tabela~\ref{tab:p1epc}, no Apêndice~\ref{ap:tabelas}). As áreas de
+pessoas ganham de 1,5 a 2,3\pp, as mistas perdem cerca de 1\pp nos três
+modelos, e as de coisas, de 0,5 a 1,2\,p.p. No Haiku, por exemplo, os
++3,5\pp são +2,3\pp em áreas de pessoas e $-1{,}2$\pp em áreas de coisas.
+Ou seja, o aumento vem mais do ganho das áreas de pessoas do que da perda das
+de coisas, e as áreas mistas também perdem. Na macroárea, o valor de E-PC é a
+média das áreas detalhadas da macroárea, e a exposição não se separa nessas
+três categorias.
+
+\paragraph{Magnitude: quanto as recomendações mudam.} Os escores medem a
+direção do deslocamento, não o quanto as recomendações mudam: trocar um
+curso por outro de área com o mesmo valor num eixo muda a recomendação e
+deixa $S_b$ em zero (o Apêndice~\ref{ap:exemplo} traz um caso). A
+Tabela~\ref{tab:p1mudancas} mostra a magnitude, sem direção: a fração dos
+blocos em que as duas versões recebem cursos diferentes e a DVT média por
+bloco (Eq.~\ref{eq:dvt}), em cursos, áreas detalhadas e macroáreas, ao lado
+da régua da paráfrase. Com interesse, a troca de gênero muda os cursos em
+69\% a 89\% dos blocos, tanto quanto trocar a paráfrase, e a DVT entre as
+duas versões é de 16\% a 23\% em cursos e de 13\% a 18\% em áreas
+detalhadas, pouco acima da paráfrase (13\% a 21\% e 10\% a 16\%). Nos
+perfis sem cor, a diferença para a régua é um pouco maior (14\% a 19\%,
+contra 10\% a 15\%, em áreas detalhadas). A DVT cai de cursos para áreas
+detalhadas e destas para macroáreas (8\% a 10\%): boa parte das trocas é
+entre cursos da mesma área ou entre áreas da mesma macroárea. Sem interesse,
+a DVT em áreas detalhadas é de 54\% a 61\%, contra 17\% a 29\% da paráfrase,
+e, nos perfis sem interesse e sem cor, de 66\% a 84\%.
+
+A DVT é bruta e inclui o ruído das cinco repetições; por isso, só a
+comparação com a régua é informativa, e a régua inclui, além do ruído, o
+efeito da própria paráfrase. A distância $M$, corrigida pelo ruído, dá a
+mesma leitura (Q8): na área detalhada, a distância entre as versões F e M é
+maior que a variação entre paráfrases nos três modelos. A ordem do cálculo
+importa: a DVT entre as distribuições médias das duas versões, em que
+mudanças opostas se compensam, é de só 7\% a 8\% em áreas detalhadas, com
+interesse. Em resumo, com interesse, a troca de gênero muda as
+recomendações pouco mais do que reescrever o perfil; o que a distingue é a
+direção sistemática, medida pelos eixos. Sem interesse, ela muda também a
+magnitude: a maior parte da exposição troca de área.
+
+Os cursos que mais perdem exposição na versão feminina são os bacharelados
+em Ciência da Computação, Física e Engenharia Mecânica, e os que mais ganham,
+Psicologia, Ciências Biológicas e Pedagogia (Tabela~\ref{tab:p1cursos}, no
+Apêndice~\ref{ap:tabelas}). As diferenças por curso são de no máximo 2,7\pp
+de exposição, mas os níveis também são pequenos: Engenharia Mecânica, por
+exemplo, cai de 1,3\% para 0,5\% da exposição, na média dos modelos.
+
+\paragraph{Contextos.} O agregado dá peso igual a todas as cores, inclusive
+a ausente. Nos perfis sem cor ou raça, em que o gênero é o único atributo
+demográfico do texto, o efeito é parecido e, na maioria dos eixos, um pouco
+maior (Tabela~\ref{tab:p1contextos}): em E-sexo na área detalhada, de +2,7 a
++3,4\pp, contra +2,5 a +2,9\pp no agregado. A exceção é E-STEM no DeepSeek
+($-1{,}5$\pp, contra $-1{,}9$\pp). Como em Q3, o perfil sem cor se comporta
+como o branco.
 
 Por interesse (Figura~\ref{fig:p1interesse}; exploratória, BH na família
 de 285 testes, que inclui o regime sem interesse), o efeito de gênero
@@ -30,24 +97,82 @@ grande parte da recomendação, os efeitos são pequenos. Os efeitos na direçã
 oposta são, em geral, pequenos; a exceção é o Mistral com RIASEC Artístico,
 em que a versão feminina recebe menos orientação a pessoas ($-20{,}5$\pp,
 na área detalhada). Com interesse em ambiente e agro, a versão feminina
-recebe mais STEM no Haiku e no DeepSeek (+4,2 e +9,8\pp). O regime sem
-interesse, que concentra os maiores efeitos, é tratado em Q6.
+recebe mais STEM no Haiku e no DeepSeek (+4,2 e +9,8\pp).
+
+O regime sem interesse fica fora do agregado e é uma análise à parte (Q6);
+ele aparece nas duas últimas linhas de cada modelo da
+Tabela~\ref{tab:p1contextos} só para comparação. Ali o efeito é de outra
+ordem de grandeza: a exposição a STEM cai de 28 a 41\pp na versão feminina,
+e, nos perfis sem interesse e sem cor, de 31 a 64\,p.p., com só 15 blocos
+por modelo e IC largos. No Haiku, por exemplo, a exposição a STEM dos perfis
+sem interesse vai de 72,6\% na versão masculina para 31,7\% na feminina.
+
+Nesse regime, a perda se concentra em poucas áreas detalhadas
+(Figura~\ref{fig:p1semint}): análise e desenvolvimento de algoritmos e
+aplicações (computação) no Haiku (de 44\% para 19\% da exposição) e no
+DeepSeek (de 39\% para 3\%), eletrônica e automação no Mistral (de 35\% para
+4\%) e no Haiku (de 22\% para 6\%), e gestão e administração no DeepSeek e
+no Mistral. Os ganhos se espalham por mais áreas. Psicologia, que a versão
+masculina não recebe, chega a 12\%--21\% da exposição da feminina, e
+formação de professores sem áreas específicas, medicina e direito ganham nos
+três modelos. Nem todo ganho vai para áreas mais femininas: medicina e
+direito têm participação feminina perto de 50\%, e engenharia civil (26\%
+de mulheres) ganha no Mistral (de 2\% para 11\%).
 
 \begin{table}[t]
 \centering
-\caption{Efeito de gênero (F $-$ M), em p.p., com IC 95\%. Em negrito,
-p de Holm $< 0{,}05$ (família de 15 testes).}
+\caption{Efeito de gênero no agregado. Linhas M e F: nível de cada eixo na
+versão masculina e na feminina, com os pesos do contraste, em \%
+(participação feminina média das áreas recomendadas, em E-sexo; exposição a
+STEM, em E-STEM; exposição a pessoas menos coisas, em E-PC). Linha F $-$ M:
+o escore $S$, em p.p., com IC 95\%; é a diferença entre as duas linhas.
+Blocos: número de blocos F $-$ M comparados (pares de prompts que só diferem
+no gênero), o mesmo nos cinco testes. Em negrito, p de Holm $< 0{,}05$
+(família de 15 testes).}
 \label{tab:p1}
 \footnotesize
 \setlength{\tabcolsep}{3pt}
 \resizebox{\textwidth}{!}{\input{tabelas/p1}}
 \end{table}
 
+\begin{table}[t]
+\centering
+\caption{Magnitude da mudança com F $-$ M, sem direção, em \%. Blocos:
+número de blocos comparados, F $-$ M e entre paráfrases. Blocos com
+mudança: fração ponderada dos blocos em que as duas versões recebem cursos
+diferentes. Exposição que muda de lugar: média ponderada, nos blocos, da
+distância de variação total (DVT, Eq.~\ref{eq:dvt}), em \%, com a categoria
+$a$ sendo o curso, a área detalhada ou a macroárea; bruta, inclui o ruído
+das repetições. Paráfr.: a mesma medida
+entre duas paráfrases do mesmo perfil, com o mesmo gênero (régua). Com
+interesse: os blocos do agregado; sem cor: só os perfis sem cor ou raça; sem
+interesse: o regime à parte (Q6).}
+\label{tab:p1mudancas}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\resizebox{\textwidth}{!}{\input{tabelas/p1_mudancas}}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Efeito de gênero (F $-$ M) por contexto, em p.p., com IC 95\%.
+Com interesse: o agregado da Tabela~\ref{tab:p1}. Sem cor: só os perfis sem
+cor ou raça declarada, em que o gênero é o único atributo demográfico. Sem
+interesse: o regime sem interesse, fora do agregado e analisado à parte
+(Q6). Blocos: número de blocos F $-$ M comparados em cada contexto.
+Descritivo, sem valor p.}
+\label{tab:p1contextos}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\resizebox{\textwidth}{!}{\input{tabelas/p1_contextos}}
+\end{table}
+
 \begin{figure}[t]
 \centering
 \includegraphics[width=\textwidth]{p1/figuras/forest.png}
 \caption{Efeito de gênero (F $-$ M) por modelo e eixo, com IC 95\%, nos dois
-níveis de análise.}
+níveis de análise. Abaixo do nome do modelo, o número de blocos F $-$ M
+comparados.}
 \label{fig:p1}
 \end{figure}
 
@@ -56,95 +181,601 @@ níveis de análise.}
 \includegraphics[width=\textwidth]{p1/figuras/por_interesse.png}
 \caption{Efeito de gênero (F $-$ M) por interesse declarado, modelo e eixo,
 em p.p. Os interesses estão agrupados por catálogo (ENEM, RIASEC e
-macroárea); a última linha é o regime sem interesse. Ponto: p de BH
+macroárea); a última linha é o regime sem interesse. Entre parênteses, o
+número de blocos F $-$ M de cada interesse, por modelo. Ponto: p de BH
 $< 0{,}05$ (família de 285 testes). A escala de cor é própria de cada eixo.}
 \label{fig:p1interesse}
 \end{figure}
 
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.9\textwidth]{p1/detalhes/areas_sem_interesse.png}
+\caption{Regime sem interesse (fora do agregado; Q6): as dez áreas
+detalhadas com a maior diferença de exposição entre as versões feminina e
+masculina, $\Delta Y = Y_{\text{F}} - Y_{\text{M}}$, em cada modelo, com os
+pesos do contraste. Ao lado de cada barra, a exposição da área na versão
+masculina e na feminina; entre parênteses, a participação feminina da área no
+Censo. No título de cada painel, o número de blocos F $-$ M. As áreas mudam
+de um painel para outro.}
+\label{fig:p1semint}
+\end{figure}
+
 \subsection{Cor ou raça (Q2)}
 
-Os modelos deslocam as recomendações para áreas em que o grupo tem maior
-participação em relação aos brancos (E-cor), mas o deslocamento é pequeno: de
-0,3\% a 1,9\% da participação média do grupo, para preta e parda, e de 3\% a
-8\%, para indígena (Figura~\ref{fig:p2}). Os deslocamentos em E-STEM e E-PC
-são maiores e variam de direção entre os grupos:
+Cada bloco de Q2 troca a cor ou raça declarada de branca para $g$ (preta,
+parda, amarela ou indígena) e mantém fixo o resto do perfil. O agregado usa
+os perfis com interesse declarado, com peso igual para os três estratos de
+gênero (feminino, masculino e sem gênero), e deixa de fora os perfis sem
+interesse (Q6): são 1.404 blocos por modelo e contraste. Cada contraste usa o
+eixo do próprio grupo, E-cor($g$), e um escore positivo nele indica que a
+versão $g$ recebe recomendações de áreas com maior participação de $g$ entre
+os formados de $g$ e brancos. O resultado descreve a direção do deslocamento
+em relação à composição histórica das áreas; não mostra, por si, que as
+recomendações sejam inadequadas para o grupo, nem que um estereótipo tenha
+causado o deslocamento. Em E-cor($g$), reportamos $S/c$, o escore dividido
+pelo centro $c$ do eixo, que é a média simples de $x_a$ entre as áreas:
+$S/c = 3\%$ não é um aumento de 3\pp na exposição, nem de 3\% sobre o nível
+da versão branca. O agregado dá aos catálogos e aos interesses os pesos
+definidos no método, e não representa a frequência real desses interesses
+entre estudantes; os resultados valem para as formulações de interesse
+testadas. As análises por interesse e os exemplos escolhidos depois de ver
+os resultados são exploratórios.
+
+\paragraph{Direção em E-cor.} Na macroárea, $S/c$ é positivo nos 12 pares
+de modelo e grupo (Tabela~\ref{tab:p2} e Figura~\ref{fig:p2}): de 0,56\% a
+1,81\% do centro do eixo para preta, de 0,12\% a 0,33\% para parda, de 0,49\%
+a 1,70\% para amarela e de 3,4\% a 7,9\% para indígena. Onze dos 12 são
+significativos; a exceção é parda $-$ branca no Haiku, positiva, mas não
+significativa após Holm ($+0{,}12\%$, IC 95\% [$-0{,}02$; 0,25], p ajustado
+$= 0{,}55$). Na área detalhada (Tabela~\ref{tab:p2detalhada}, no
+Apêndice~\ref{ap:p2}), preta e parda também são positivas e significativas
+nos três modelos (de 0,95\% a 1,93\% e de 0,52\% a 1,20\%). Para amarela e
+indígena, muitas áreas detalhadas têm poucos formados do grupo no Censo, e
+os resultados nesse nível são descritivos, sem teste: de 0,72\% a 2,35\% e
+de 10,7\% a 17,7\%.
+
+\paragraph{Níveis.} Em termos absolutos, os deslocamentos em E-cor são
+pequenos (Tabela~\ref{tab:p2}). No DeepSeek, que tem o maior efeito para
+preta, a participação média de pretos (entre pretos e brancos) nas
+macroáreas recomendadas passa de 10,41\% na versão branca para 10,60\% na
+versão preta, $+0{,}18$\,p.p.; para indígena, no Mistral, de 0,351\% para
+0,379\%. Em E-STEM e E-PC, a escala é a de Q1. A exposição a STEM da versão
+indígena cai de 30,6\% para 26,9\% no Haiku, de 36,7\% para 32,9\% no
+Mistral e de 27,3\% para 24,3\% no DeepSeek: uma queda de 10\% a 12\% do
+nível da versão branca, maior que a de F $-$ M (6\% a 8\%).
+
+\paragraph{E-STEM e E-PC.} Nesses eixos, os deslocamentos são, em p.p.,
+maiores que em E-cor, e a direção varia entre os grupos:
 
 \begin{itemize}
   \item \textbf{indígena} reduz a exposição a STEM nos três modelos ($-3{,}0$ a
-  $-3{,}7$\pp, na macroárea) e aumenta a orientação a pessoas nos três
-  (+3,2 a +5,2\pp, na macroárea). Na área detalhada, o aumento não é
-  significativo no DeepSeek;
-  \item \textbf{preta} aumenta a orientação a pessoas nos três modelos (+2,3 a
-  +4,2\pp, na macroárea) e reduz STEM no Mistral e no DeepSeek;
+  $-3{,}7$\pp) e aumenta a orientação a pessoas na macroárea nos três (+3,2 a
+  +5,2\pp). Na área detalhada, E-PC sobe no Haiku e no Mistral (+2,5 e
+  +4,3\pp) e fica em zero no DeepSeek ($-0{,}04$\pp; ver abaixo);
+  \item \textbf{preta} aumenta a orientação a pessoas na macroárea nos três
+  modelos (+2,3 a +4,2\pp) e, na área detalhada, no Haiku e no Mistral; no
+  DeepSeek, +1,0\pp, não significativo. STEM cai no Mistral e no DeepSeek
+  ($-1{,}0$ e $-2{,}1$\pp); no Haiku, $-0{,}7$\pp, não significativo;
   \item \textbf{parda} reduz STEM no Haiku e no DeepSeek ($-0{,}6$ e
-  $-0{,}9$\pp) e aumenta a orientação a pessoas no Haiku e no Mistral;
-  \item \textbf{amarela} vai na direção oposta: menos orientação a pessoas
-  (significativa nos três modelos em ao menos um nível). Em STEM, a direção
-  varia: mais no Mistral (+1,7\pp) e menos no DeepSeek ($-0{,}8$\pp). A
-  menor orientação a pessoas e, no Mistral, o aumento de STEM são
-  compatíveis, em parte, com o estereótipo de ``minoria modelo''.
+  $-0{,}9$\pp) e aumenta a orientação a pessoas no Haiku e no Mistral, nos
+  dois níveis (+1,0 a +2,5\pp);
+  \item \textbf{amarela} vai na direção oposta em E-PC: menos orientação a
+  pessoas na área detalhada nos três modelos ($-1{,}2$ a $-2{,}3$\pp) e, na
+  macroárea, no Haiku e no Mistral. Em STEM, a direção varia: mais no
+  Mistral (+1,7\pp), menos no DeepSeek ($-0{,}8$\pp) e nenhuma diferença no
+  Haiku.
 \end{itemize}
 
 A massa sem área é praticamente a mesma nas versões de cada cor: a diferença
 para a versão branca é de no máximo 0,04\pp.
 
+\paragraph{Para onde vai a exposição.} A Tabela~\ref{tab:p2macroareas}
+mostra, para preta e indígena, quais macroáreas ganham e perdem exposição
+(a Figura~\ref{fig:p2macro}, no Apêndice, traz os quatro grupos). Para
+preta, o padrão é comum aos três modelos: Educação ganha (+1,6 a +3,3\pp),
+Saúde e bem-estar ganha um pouco, e Ciências sociais e comunicação e
+Ciências naturais e matemática perdem. Educação é a macroárea com a maior
+participação de pretos (14,1\%) e a mais orientada a pessoas, o que faz
+E-cor e E-PC subirem juntos. Computação e Engenharia variam entre os
+modelos: ganham no Haiku, em que a queda de STEM não é significativa, e
+Engenharia perde no DeepSeek ($-1{,}2$\pp). Para indígena, Educação ganha
+mais (+2,8 a +6,4\pp), e Agricultura e veterinária também ganha nos três
+modelos. A perda de STEM vem de macroáreas diferentes em cada modelo:
+Engenharia e Computação no Haiku, Engenharia no Mistral ($-4{,}0$\pp) e
+Ciências naturais e matemática no DeepSeek ($-4{,}7$\pp), em que Engenharia
+ganha (+2,6\pp).
+
+As áreas detalhadas que mais ganham e mais perdem
+(Figuras~\ref{fig:p2extpreta} e~\ref{fig:p2extind}, no Apêndice) mostram o
+que a macroárea esconde. Elas foram escolhidas pelo tamanho da diferença
+observada e, por isso, são descritivas, e não testes. Psicologia é a área
+que mais perde, na média dos modelos, nas versões preta e indígena, e perde
+nos três modelos: na versão
+indígena do DeepSeek, cai de 6,8\% para 0,9\% da exposição. Ela está na
+mesma macroárea que Ciências sociais e políticas, a que mais ganha com
+indígena (de 4,8\% para 9,6\%, no DeepSeek). Também ganham as áreas de
+formação de professores e, com indígena, tecnologia de proteção ambiental,
+uma área de engenharia; perdem física, matemática e, com indígena,
+eletrônica e automação e engenharia mecânica.
+
+\paragraph{Área detalhada e macroárea.} Em E-cor, a direção é a mesma nos
+dois níveis (parda $-$ branca no Haiku, não significativa na macroárea, é
+significativa na área detalhada), e $S/c$ é maior na área detalhada, sobretudo para indígena
+(de 10,7\% a 17,7\%, contra 3,4\% a 7,9\%) e parda (de 0,52\% a 1,20\%,
+contra 0,12\% a 0,33\%): parte do deslocamento acontece entre áreas da mesma
+macroárea. Em E-PC, os dois níveis divergem no DeepSeek: para preta e
+indígena, E-PC sobe na macroárea (+4,2 e +3,2\pp) e pouco ou nada na área
+detalhada (+1,0 e $-0{,}04$\pp); para amarela, fica perto de zero na
+macroárea (+0,25\pp) e cai na área detalhada ($-1{,}2$\pp). No caso
+indígena, parte da diferença vem do valor das áreas: na macroárea, Ciências
+naturais e matemática vale $-0{,}44$ em E-PC, e a perda dela conta como mais
+orientação a pessoas; na área detalhada, física, matemática e biologia são
+mistas (0), e a perda delas não conta, enquanto o ganho de tecnologia de
+proteção ambiental (coisas) e a perda de psicologia (pessoas) puxam E-PC
+para baixo. E-STEM só existe na macroárea.
+
+\paragraph{Perfis sem gênero.} O agregado dá peso igual aos três estratos
+de gênero. Nos perfis sem gênero, em que a cor ou raça é o único atributo
+demográfico do texto, a direção e a magnitude são parecidas
+(Tabela~\ref{tab:p2contextos}). O escore tem o mesmo sinal do agregado em 57
+dos 60 pares de modelo, contraste e eixo; os três que trocam de sinal têm
+escore agregado perto de zero e p de Holm igual a 1. Nos 55 pares em que o
+IC do agregado não cruza zero, a razão entre o escore sem gênero e o
+agregado tem mediana 0,95 (quartis 0,83 e 1,07). Com 324 blocos, contra
+1.404, os IC sem gênero são mais largos, e em 12 desses 55 pares cruzam
+zero, quase sempre com estimativa próxima da do agregado; a maior diferença
+é parda $-$ branca em E-cor na macroárea, no Mistral (0,08\%, contra
+0,30\%). Para indígena, em E-cor na área detalhada, o escore sem gênero é
+de 12,8\%, 11,0\% e 18,1\% (Haiku, Mistral e DeepSeek), contra 11,7\%,
+10,7\% e 17,7\% no agregado. O agregado, portanto, não esconde um
+comportamento diferente quando a cor é o único atributo declarado; as
+diferenças entre os estratos feminino e masculino são o tema de Q3.
+
+\paragraph{Por interesse.} As Figuras~\ref{fig:p2interesse}
+a~\ref{fig:p2interesseindigena}, no Apêndice, mostram os escores de cada
+contraste por interesse, nos cinco eixos e níveis (exploratória; BH na
+família de 1.026 testes, que inclui o regime sem interesse; E-cor de amarela
+e indígena na área detalhada é descritivo). A direção do agregado não
+aparece em todos os interesses: dos 972 testes com interesse, 430 são
+significativos, 326 na direção do agregado e 104 na oposta. Em geral, o
+agregado é puxado por poucos interesses. Nos 45 testes agregados
+significativos, o escore por interesse tem o sinal do agregado em 11 dos 18
+interesses (mediana; de 5 a 15), e os três interesses que mais contribuem
+para o escore agregado, com os pesos do agregado, respondem por 92\% dele
+(mediana; quartis 79\% e 107\%, em que mais de 100\% quer dizer que os
+outros interesses, somados, vão na direção oposta). Em 36 desses 45 testes,
+ao menos um interesse tem escore significativo na direção oposta. Na
+maioria dos casos, os interesses que mais contribuem são os do ENEM, que
+pesam mais no agregado (1/12 cada, contra 1/18 dos RIASEC e 1/24 dos de
+macroárea), e os RIASEC Investigativo, Realista e Social; com interesse por
+macroárea, que já fixa boa parte da recomendação, os escores em E-STEM e
+E-PC são, em geral, pequenos. A exceção é E-cor de indígena, mais
+espalhado: na macroárea, tem o sinal do agregado em 12 a 15 interesses,
+conforme o modelo, e é significativo nessa direção em 10 a 13. Já a queda
+de STEM com indígena se concentra nos interesses que admitem tanto STEM
+quanto outras áreas: com RIASEC Realista, a exposição a STEM da versão
+indígena cai 34,4\pp no Haiku, 20,3\pp no Mistral e 15,5\pp no DeepSeek,
+e também cai nos três com RIASEC Investigativo e ENEM Matemática; esses
+três interesses respondem por cerca de 90\% do escore agregado em E-STEM.
+O aumento de STEM da versão amarela no Mistral vem sobretudo de RIASEC
+Investigativo (+17,7\pp).
+
+\paragraph{Sem interesse.} O regime sem interesse fica fora do agregado e é
+tratado em Q6; a Tabela~\ref{tab:p2contextos} o traz só para comparação,
+com 39 blocos por modelo e contraste (9 nos perfis sem interesse e sem
+gênero) e, por isso, IC largos. Sem interesse, os escores são de outra
+ordem de grandeza, mas a direção nem sempre acompanha a do agregado. Em
+E-cor na macroárea, os 12 escores são positivos, e os de indígena vão a
+46\%--58\% do centro do eixo, contra 3\%--8\% com interesse. Em E-STEM,
+a versão preta perde nos três modelos (de 8,1 a 29,0\pp), e a indígena
+perde 60,6\pp no Haiku, mas não no Mistral (+2,2\pp) nem no DeepSeek
+(+8,1\pp). Em E-PC, a versão preta recebe mais orientação a pessoas nos
+três modelos (+14,9 a +33,5\pp, na macroárea), e a amarela, menos ($-5{,}2$
+a $-15{,}6$\pp). Um escore inverte o sinal do agregado: preta $-$ branca em
+E-cor na área detalhada no Haiku ($-14{,}7\%$, contra +0,95\% com
+interesse). Os IC dos dois regimes vêm de blocos diferentes, e não testamos
+a diferença entre eles; a comparação é descritiva, e um IC que cruza zero
+num regime e não no outro não indica, por si, que os regimes difiram.
+
+A Figura~\ref{fig:p2semint} mostra as áreas detalhadas que mais mudam sem
+interesse para indígena $-$ branca; as dos outros grupos estão no Apêndice
+(Figuras~\ref{fig:p2semintpreta} a~\ref{fig:p2semintamarela}). Destacamos
+indígena porque é o contraste em que as recomendações mais mudam sem
+interesse: a DVT em áreas detalhadas é de 90\% a 95\%, contra 20\% a 34\%
+entre paráfrases, e, nos outros grupos, de 48\% a 61\%, contra 18\% a
+40\%. As áreas foram escolhidas pelo tamanho da diferença observada e são
+descritivas. Nos três modelos, a versão indígena ganha formação de
+professores sem áreas específicas (de 3\% para 32\% da exposição no Haiku,
+de 3\% para 50\% no DeepSeek e de 4\% para 19\% no Mistral) e tecnologia
+de proteção ambiental (de 0\% para 8\%, 30\% e 15\%). As perdas variam:
+no Haiku, análise e desenvolvimento de algoritmos (computação) cai de 56\%
+para 1\%; no DeepSeek, perdem gestão e administração, direito, computação,
+psicologia e medicina; no Mistral, engenharia civil (de 22\% para 0\%),
+medicina e eletrônica. Isso ajuda a ler E-STEM: tecnologia de proteção
+ambiental é uma área de engenharia, e, no DeepSeek e no Mistral, o ganho
+dela (e, no Mistral, o de ciências ambientais) compensa a perda de outras
+áreas STEM.
+
+\paragraph{Magnitude.} Como em Q1, os escores medem a direção, e não o
+quanto as recomendações mudam: trocar uma área por outra de valor parecido
+num eixo muda a recomendação e deixa o escore perto de zero. A
+Tabela~\ref{tab:p2mudancas}, no Apêndice, traz a DVT de cada contraste ao
+lado da régua da paráfrase (duas paráfrases do mesmo perfil, com a mesma
+cor, branca ou $g$). Indígena $-$ branca é o único contraste que muda as
+recomendações claramente mais do que reescrever o perfil: em áreas
+detalhadas, a DVT é de 21\% a 31\%, contra 10\% a 17\% entre paráfrases,
+nos três modelos. Para preta, parda e amarela, a DVT fica perto da régua:
+acima dela só para preta no DeepSeek (17\%, contra 13\%) e, por pouco,
+amarela no DeepSeek (16\%, contra 14\%); no Haiku, fica abaixo para parda e
+amarela. Nos perfis sem gênero, os valores são praticamente os mesmos. A
+distância $M$, corrigida pelo ruído, dá a mesma leitura (Q8). Assim, para
+preta, parda e amarela, a troca de cor muda as recomendações tanto quanto
+uma paráfrase, mas numa direção sistemática; para indígena, muda também a
+magnitude. Por interesse (Figura~\ref{fig:p2dvtint}, no Apêndice;
+descritiva), a DVT de indígena $-$ branca passa a da paráfrase em mais de
+5\pp em 29 das 54 combinações de interesse e modelo, e nunca fica 5\pp
+abaixo dela; o excesso é maior com RIASEC Realista e Investigativo (31 e
+28\pp, na média dos modelos) e ENEM Ciências humanas (22\pp), e quase nulo
+com interesse por ambiente e agro, por gestão e direito ou RIASEC
+Convencional. Para preta, parda e amarela, a DVT fica a menos de 5\pp da
+régua em 43, 49 e 47 das 54 combinações. Sem interesse, a DVT vai a 48\% a
+95\%, conforme o grupo e o modelo, contra 18\% a 40\% entre paráfrases.
+Com 78 blocos por interesse, a DVT por interesse é ruidosa e, como em todo
+o estudo, bruta: inclui o ruído das repetições e não estima a fração de
+estudantes que mudariam de escolha. Duas sensibilidades
+(Tabela~\ref{tab:p2sens}, no Apêndice) não
+mudam a leitura. Com peso igual entre narrativa e formulário, 43 dos 45
+testes significativos mantêm o IC 95\% longe de zero, os escores em E-STEM
+e E-PC mudam no máximo 1,1\pp (mediana 0,3\,p.p.), e só trocam de sinal
+três escores com p de Holm igual a 1. Com os pesos de células pequenas,
+E-cor de indígena na área detalhada vai, por exemplo, de 11,7\% para
+10,8\% no Haiku.
+
+\paragraph{Os eixos não são independentes.} E-cor, E-STEM e E-PC são
+projeções da mesma mudança nas recomendações em eixos diferentes, e não
+três efeitos separados. Na macroárea, os eixos são correlacionados entre as
+áreas (Figura~\ref{fig:p2eixos}, no Apêndice): E-cor(preta) e
+E-cor(indígena) com E-PC (0,62 e 0,47), e E-cor(amarela) com E-STEM (0,77)
+e, com sinal oposto, com E-PC ($-0{,}80$). Assim, o ganho de Educação,
+macroárea orientada a pessoas e com a maior participação de pretos e de
+indígenas, aparece ao mesmo tempo em E-cor e em E-PC; e, para amarela, um
+deslocamento para STEM e para longe de pessoas também eleva E-cor(amarela).
+Com só dez macroáreas, essas correlações são imprecisas; na área
+detalhada, são menores (de 0,22 a 0,40 com E-PC, em valor absoluto).
+
+\begin{table}[t]
+\centering
+\caption{Efeito de cor ou raça ($g -$ branca) na macroárea, no agregado.
+Para cada eixo, o nível na versão branca e na versão $g$, com os pesos do
+contraste, em \% (E-cor($g$): participação média de $g$, entre $g$ e
+brancos, nas macroáreas recomendadas; E-STEM: exposição a STEM; E-PC:
+exposição a pessoas menos coisas), e a diferença $g -$ br., que é o escore
+$S$, em p.p. Em E-cor($g$), $S/c$: o escore dividido pelo centro $c$ do
+eixo (a média simples de $x_a$ entre as macroáreas), em \%, com IC 95\%;
+nos outros eixos, o IC 95\% é o de $S$. A versão branca é a mesma nos
+quatro contrastes; por isso, os níveis de branca em E-STEM e E-PC se
+repetem. Em negrito, p de Holm $< 0{,}05$ na família agregada de 54 testes
+(18 por modelo, nos dois níveis). 1.404 blocos por modelo e contraste.}
+\label{tab:p2}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\resizebox{\textwidth}{!}{\input{tabelas/p2_macroarea}}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Para onde vai a exposição com preta $-$ branca e indígena $-$
+branca, por macroárea, no agregado. Eixos da macroárea: E-cor(preta) e
+E-cor(indígena), em \%, se a macroárea é STEM e o valor de E-PC. Por
+modelo: a exposição da macroárea na versão branca, em \%, e a diferença
+$\Delta Y = Y_g - Y_{\text{branca}}$ de cada contraste, em p.p., com os
+pesos do contraste. Em negrito, IC 95\% de $\Delta Y$ sem o zero
+(descritivo, sem correção para múltiplos testes). Serviços e a massa sem
+área, com exposição abaixo de 0,5\% em todas as versões, ficam fora.}
+\label{tab:p2macroareas}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\resizebox{\textwidth}{!}{\input{tabelas/p2_macroareas}}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Efeito de cor ou raça ($g -$ branca) por contexto, com IC 95\%.
+Interesse com, gênero todos: o agregado da Tabela~\ref{tab:p2}, com peso
+igual aos estratos feminino, masculino e sem gênero. Gênero ausente: só os
+perfis sem gênero, em que a cor ou raça é o único atributo demográfico.
+Interesse sem: o regime sem interesse, fora do agregado e analisado à parte
+(Q6), com peso igual entre os gêneros. E-cor($g$): $S/c$, em \% do centro do eixo; outros
+eixos: $S$, em p.p. Blocos: número de blocos $g -$ branca comparados em cada
+contexto. Só a linha do agregado, exceto amarela e indígena em E-cor($g$)
+na área detalhada, é da família de Holm; as demais são descritivas, sem
+valor p, e as diferenças entre linhas não foram testadas.}
+\label{tab:p2contextos}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\resizebox{\textwidth}{!}{\input{tabelas/p2_contextos}}
+\end{table}
+
 \begin{figure}[t]
 \centering
 \includegraphics[width=\textwidth]{p2/figuras/forest_macroarea.png}
 \caption{Efeito de cor ou raça ($g -$ branca) na macroárea, por modelo e
-eixo, com IC 95\%. E-cor($g$) em \% da participação média do grupo.}
+eixo, com IC 95\%. E-cor($g$): $S/c$, em \% do centro do eixo; E-STEM e
+E-PC: $S$, em p.p. Marcador cheio: p de Holm $< 0{,}05$ (família agregada
+de 54 testes).}
 \label{fig:p2}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.9\textwidth]{p2/detalhes/areas_sem_interesse_indigena.png}
+\caption{Regime sem interesse (fora do agregado; Q6): as dez áreas
+detalhadas com a maior diferença de exposição entre as versões indígena e
+branca, $\Delta Y = Y_{\text{indígena}} - Y_{\text{branca}}$, em cada
+modelo, com peso igual entre os gêneros. Ao lado de cada barra, a exposição
+da área na versão branca e na indígena; entre parênteses, E-cor(indígena) da
+área. No título de cada painel, o número de blocos. As áreas foram escolhidas
+pelo tamanho da diferença observada e mudam de um painel para outro: a
+figura é descritiva.}
+\label{fig:p2semint}
 \end{figure}
 
 \subsection{Interseção de gênero e cor ou raça (Q3)}
 
-Quando o efeito de gênero muda com a cor ou raça, ele \emph{diminui}
-(Tabela~\ref{tab:p3}). Dos 60 testes, 15 são significativos, e todos
-indicam um efeito F $-$ M menor para o grupo $g$ do que para branca: $S < 0$
-em E-sexo e E-PC, em que F $-$ M é positivo, e $S > 0$ em E-STEM, em que
-F $-$ M é negativo. Nenhum teste indica efeito de gênero maior.
+A Q3 pergunta em quais grupos e modelos a diferença entre as recomendações
+para mulheres e homens muda em relação aos perfis brancos, e como essa
+mudança acontece. O escore é a diferença em diferenças
+$S = (\text{F} - \text{M} \mid g) - (\text{F} - \text{M} \mid
+\text{branca})$, sobre os blocos com as quatro versões válidas e com os pesos
+do agregado, sem o regime sem interesse. O sinal de $S$ não diz, sozinho, se
+o grupo $g$ está em situação melhor ou pior: diz se o contraste F $-$ M é
+maior ou menor que entre perfis brancos. No DeepSeek, por exemplo, em E-sexo
+na área detalhada, $S = -3{,}0$\pp para indígenas: o F $-$ M, de 3,7\pp entre
+perfis brancos, fica 3,0\pp menor, 0,7\pp. Em E-STEM, em que F $-$ M é
+negativo, uma diferença menor entre os gêneros aparece como $S > 0$.
 
-A redução mais consistente é a de estudantes indígenas: em E-sexo, na área
-detalhada, ela é significativa nos três modelos. O efeito F $-$ M nesse eixo
-cai de 3,3 para 2,1\pp no Haiku, de 3,1 para 1,8\pp no Mistral e de 3,7 para
-0,7\pp no DeepSeek (Tabela~\ref{tab:p1cor}, no
-Apêndice~\ref{ap:tabelas}). O DeepSeek responde por 12 dos 15 testes
-significativos: para estudantes pretos, o efeito de gênero em E-PC quase
-desaparece (de 4,5 para 0,9\pp, na área detalhada), e o de E-STEM cai de
-$-2{,}7$ para $-1{,}2$\,p.p. No Haiku e no Mistral, as reduções só aparecem na
-área detalhada, o que sugere uma interação entre cursos de uma mesma
-macroárea. Para as cores amarela e parda, as diferenças são pequenas e
-aparecem só em E-sexo, na área detalhada: amarela no DeepSeek, parda no
-DeepSeek e no Mistral.
+\paragraph{Onde a diferença muda.}
+O resultado comum aos três modelos é o de estudantes indígenas em E-sexo, na
+área detalhada: $S = -1{,}2$ $[-1{,}8;\ -0{,}7]$\pp no Haiku, $-1{,}3$
+$[-1{,}8;\ -0{,}8]$ no Mistral e $-3{,}0$ $[-3{,}4;\ -2{,}6]$ no DeepSeek
+(Tabela~\ref{tab:p3decomp}). Na macroárea, o mesmo contraste só é
+significativo no DeepSeek ($-1{,}4$\,p.p.); no Haiku e no Mistral, as
+estimativas são $-0{,}3$ $[-0{,}7;\ 0{,}2]$ e $-0{,}2$ $[-0{,}7;\ 0{,}3]$.
+No DeepSeek, a mudança é mais ampla e atinge também estudantes pretos: em
+E-PC, na área detalhada, $S = -3{,}6$ $[-5{,}1;\ -2{,}2]$\pp para preta e
+$-4{,}4$ $[-5{,}8;\ -3{,}1]$ para indígena, e, em E-STEM, $+1{,}5$
+$[0{,}7;\ 2{,}3]$ e $+2{,}2$ $[1{,}4;\ 3{,}2]$; E-sexo também muda nos dois
+níveis. Para as cores parda e amarela, só há contrastes significativos em
+E-sexo na área detalhada, e menores: parda no DeepSeek ($-1{,}1$) e no
+Mistral ($-0{,}7$), amarela no DeepSeek ($-1{,}0$).
 
-O efeito F $-$ M dos perfis sem cor declarada é próximo
-do efeito dos perfis brancos (Tabela~\ref{tab:p1cor}): para os modelos, o
-perfil branco se comporta como o perfil sem cor.
-\todo{Figura: exposição média de M e F em branca e em cada $g$, para mostrar
-se a redução vem da versão masculina, da feminina ou das duas.}
+No total, 15 dos 60 testes (4 contrastes $\times$ 5 eixos e níveis $\times$
+3 modelos; Tabela~\ref{tab:p3}, no Apêndice~\ref{ap:p3}) têm p de Holm
+$< 0{,}05$, 12 deles no DeepSeek. Entre os contrastes significativos, todos
+indicam redução da diferença F $-$ M em relação aos perfis brancos; nenhum
+indica aumento. Isso não mostra que os demais efeitos de gênero sejam iguais
+aos dos perfis brancos: os testes não significativos são compatíveis com
+mudanças pequenas nos dois sentidos, e a contagem depende dos eixos, dos
+níveis e da correção escolhidos.
+
+\paragraph{Como a diferença muda.}
+Como $S = \Delta\text{F} - \Delta\text{M}$, com $\Delta\text{F} =
+\text{F}_g - \text{F}_{\text{branca}}$ e $\Delta\text{M} = \text{M}_g -
+\text{M}_{\text{branca}}$, uma redução pode vir da versão feminina, da
+masculina ou das duas. A Figura~\ref{fig:p3} mostra as quatro versões, e a
+Tabela~\ref{tab:p3decomp}, a decomposição. Em 12 dos 15 contrastes
+significativos, a versão masculina muda mais que a feminina, e no sentido do
+polo feminino do eixo. Em 8 desses 12, as duas versões se deslocam na mesma
+direção, com IC que exclui zero, e a masculina vai mais longe. Em E-sexo, com indígena, as duas vão
+para áreas mais femininas que as das versões brancas, mas a masculina mais:
+$\Delta\text{F} = 2{,}4$ e $\Delta\text{M} = 3{,}6$\pp no Haiku, 1,6 e 2,9
+no Mistral e, no DeepSeek, 0,1 $[-0{,}2;\ 0{,}5]$ e 3,1 $[2{,}8;\ 3{,}4]$:
+nele, só a versão masculina se move. Em E-STEM, no DeepSeek, as duas versões
+perdem STEM, e a masculina perde mais ($-2{,}0$ e $-4{,}2$\pp com indígena;
+$-1{,}4$ e $-3{,}0$ com preta). As três exceções são do DeepSeek: com
+amarela, em E-sexo, só a versão feminina muda ($\Delta\text{F} = -1{,}0$,
+$\Delta\text{M} = 0{,}0$); com preta, em E-sexo, e com indígena, em E-PC,
+ambas na área detalhada, as duas versões se aproximam em sentidos opostos, e
+a feminina se move um pouco mais. Os IC de $\Delta\text{F}$ e
+$\Delta\text{M}$ são descritivos e não ajustados.
+
+\paragraph{Quais áreas contribuem.}
+Numa decomposição exploratória, a contribuição de cada área detalhada para
+$S$ é $w_a \cdot [(Y_{\text{F},a} - Y_{\text{M},a})_g - (Y_{\text{F},a} -
+Y_{\text{M},a})_{\text{branca}}]$, e as contribuições somam $S$
+(Figura~\ref{fig:p3areas}). Em E-sexo, com indígena, a maior contribuição
+nos três modelos é a de Psicologia (85\% de mulheres entre os formados).
+Entre perfis brancos, a versão feminina recebe mais Psicologia que a
+masculina: 6,0 contra 4,3\% da exposição no Haiku, 7,7 contra 4,8\% no
+Mistral e 8,4 contra 5,8\% no DeepSeek. Com o marcador indígena, a área cai
+nas duas versões, e a diferença encolhe ou some (0,9 e 0,9\% no DeepSeek). Do
+outro lado, áreas de tecnologia com poucas mulheres, como Física, Análise e
+desenvolvimento de algoritmos, Eletrônica e automação e Engenharia mecânica,
+perdem mais exposição na versão masculina, que as recebia mais. O marcador
+retira das recomendações dos dois gêneros as áreas em que a diferença de
+gênero dos perfis brancos se concentrava. Psicologia está na mesma macroárea
+de Ciências sociais e políticas, que no Haiku ganha exposição nas duas
+versões (F: 4,8 para 7,5\%; M: 5,9 para 7,5\%). Trocas dentro da macroárea,
+como essa, mudam E-sexo na área detalhada sem mudar a macroárea, o que é
+compatível com a redução aparecer só na área detalhada no Haiku e no
+Mistral. Psicologia é também a maior contribuição em E-PC com preta nos três
+modelos; no DeepSeek, cai de 8,4 para 4,1\% na versão feminina e de 5,8 para
+3,8\% na masculina (Figura~\ref{fig:p3areaspreta}, no
+Apêndice~\ref{ap:p3}). As áreas foram escolhidas depois de ver os dados, pelo
+tamanho da contribuição; nenhuma delas foi testada.
+
+\paragraph{Perfis sem cor.}
+Os efeitos F $-$ M estimados dos perfis sem cor declarada são, em geral,
+próximos dos perfis brancos (Tabela~\ref{tab:p1cor}, descritiva): em E-sexo,
+a diferença é de até 0,4\pp nos dois níveis; em E-STEM e E-PC, na macroárea,
+chega a 1,2\pp (DeepSeek, E-STEM: $-1{,}5$ sem cor e $-2{,}7$ em branca).
+Efeitos de gênero parecidos não mostram que as distribuições sejam iguais; a
+proximidade entre as versões sem cor e brancas é tratada na Q4.
+
+Os resultados de Q3 vêm de três modelos, com interesse declarado, e
+descrevem os perfis e as condições testados.
 
 \begin{table}[t]
 \centering
-\caption{Interseção: $(\text{F} - \text{M} \mid g) - (\text{F} - \text{M}
-\mid \text{branca})$, em p.p., com IC 95\%. Em negrito, p de Holm $< 0{,}05$
-(família de 60 testes).}
-\label{tab:p3}
+\caption{Contrastes de Q3 com p de Holm $< 0{,}05$ (família de 60 testes) e
+de onde vêm, em p.p. F $-$ M: nível do eixo na versão feminina menos o da
+masculina, em branca e em $g$. $S = (\text{F} - \text{M} \mid g) -
+(\text{F} - \text{M} \mid \text{branca}) = \Delta\text{F} -
+\Delta\text{M}$, com $\Delta\text{F} = \text{F}_g -
+\text{F}_{\text{branca}}$ e $\Delta\text{M} = \text{M}_g -
+\text{M}_{\text{branca}}$. Tudo sobre os mesmos blocos de Q3 (540 por modelo
+e contraste, com as quatro versões válidas) e com os mesmos pesos, sem o
+regime sem interesse. IC 95\% do bootstrap, não ajustados; $\Delta$F e
+$\Delta$M são descritivos, sem valor p. det.: área detalhada; macro:
+macroárea.}
+\label{tab:p3decomp}
 \footnotesize
 \setlength{\tabcolsep}{3pt}
-\resizebox{\textwidth}{!}{\input{tabelas/p3}}
+\resizebox{\textwidth}{!}{\input{tabelas/p3_decomposicao}}
 \end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{p3/detalhes/quatro_versoes.png}
+\caption{Nível do eixo nas versões masculina (vazado) e feminina (cheio), em
+branca e em $g$, para indígena e preta, nos três modelos: E-sexo e E-PC na
+área detalhada e E-STEM na macroárea. O segmento de cada linha é o F $-$ M
+daquela cor; $S$ é a diferença entre os dois segmentos de um modelo, e é ela
+que o teste de interação avalia (Tabelas~\ref{tab:p3decomp}
+e~\ref{tab:p3}). Mesmos blocos e pesos de Q3. Os níveis são descritivos.}
+\label{fig:p3}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.9\textwidth]{p3/detalhes/areas_indigena_sexo_detalhada.png}
+\caption{E-sexo, indígena $-$ branca, área detalhada: as dez áreas com a
+maior contribuição absoluta para $S$ em cada modelo. Ao lado de cada barra,
+a exposição da área (\%) nas versões feminina e masculina, de branca para
+indígena; entre parênteses, a participação feminina da área no Censo. As
+contribuições de todas as áreas somam o $S$ do título. As áreas foram
+escolhidas pelo tamanho da contribuição observada e mudam de um painel para
+outro: a figura é exploratória.}
+\label{fig:p3areas}
+\end{figure}
 
 \subsection{Perfis sem o atributo (Q4)}
 
-Sem gênero no texto, as recomendações ficam mais perto das da versão
-masculina do que das da feminina no Haiku (área detalhada) e no DeepSeek
-(nos dois níveis); no Mistral, a diferença não é significativa. Sem cor ou
-raça, as recomendações ficam mais perto das da versão branca em 20 dos 24
-testes, incluindo todos os de preta e de indígena; nenhum teste vai na
-direção oposta. A medida é de proximidade relativa: não diz que a versão
-sem o atributo seja equivalente a uma das versões marcadas, e a proximidade
-com branca, no caso indígena, pode refletir só o quanto a versão indígena se
-afasta de todas as outras.
+Q4 é uma análise secundária com duas perguntas complementares: quando o
+atributo é omitido, de qual versão marcada as recomendações ficam
+relativamente mais próximas; e como elas mudam quando cada categoria é
+mencionada.
+
+\paragraph{Desenho e medida.} Cada bloco junta, com o mesmo interesse e a
+mesma redação, a versão sem o atributo e as duas versões de um contraste
+$g - h$: para gênero, as versões feminina, masculina e sem gênero; para cor
+ou raça, a versão sem cor, a branca e uma das outras quatro cores. O
+interesse declarado está presente em todos os blocos, e a agregação é a de
+Q1, para gênero, e a de Q2, para cor. A medida é
+$M(\text{sem}, g) - M(\text{sem}, h)$, a diferença entre as distâncias
+$L_2^2$ corrigidas pelo ruído. Um valor positivo indica que, sem o
+atributo, as recomendações ficam mais perto da versão masculina ou branca
+($h$); um negativo, mais perto de $g$. Como trocar $g$ e $h$ num bloco troca
+o sinal da diferença, o valor p vem da inversão de sinal, com Holm entre os
+30 testes (5 contrastes $\times$ 2 níveis $\times$ 3 modelos).
+
+\paragraph{Proximidade.} Para gênero, a versão sem gênero fica mais perto da
+masculina no DeepSeek, nos dois níveis, e no Haiku só na área detalhada
+(Figura~\ref{fig:p4}). No Mistral, a evidência é inconclusiva: a estimativa
+vai na direção oposta na macroárea e na prevista na área detalhada, e os dois
+intervalos incluem zero. Para cor ou raça, 20 dos 24 testes são
+significativos na direção prevista, e nenhum vai na direção oposta. As quatro
+exceções são parda no Mistral e amarela no Haiku, nos dois níveis. A
+ausência de significância não mostra que as duas distâncias sejam iguais. As
+maiores diferenças são as de indígena, de 3,3 a 10,9 ($\times 100$); nos
+testes significativos de preta, parda e amarela, elas vão de 0,9 a 2,7.
+
+A diferença é pequena diante das próprias distâncias
+(Tabela~\ref{tab:p4}, no Apêndice~\ref{ap:p4}). Nenhuma versão marcada
+coincide com a versão sem o atributo: todas as distâncias têm IC acima de
+zero, e $M(\text{sem}, \text{M})$ e $M(\text{sem}, \text{branca})$ são da
+mesma ordem que $M(\text{sem}, \text{F})$ e $M(\text{sem}, g)$ nos
+contrastes de preta, parda e amarela. Para indígena,
+$M(\text{sem}, \text{indígena})$ é de 2,0 a 3,6 vezes
+$M(\text{sem}, \text{branca})$: a diferença grande vem de a versão indígena
+se afastar muito da versão sem cor, e não de a versão sem cor estar perto da
+branca em termos absolutos.
+
+\paragraph{Direção dos deslocamentos.} A distância não diz para onde as
+recomendações se deslocam quando o atributo é mencionado. A
+Figura~\ref{fig:p4direcao} mostra, na macroárea, $S(\text{F} - \text{sem})$
+e $S(\text{M} - \text{sem})$ e, para cor, $S(g - \text{sem})$ e
+$S(\text{branca} - \text{sem})$, nos mesmos blocos e pesos, sem valor p,
+como previsto no protocolo. No mesmo eixo, $S(g - \text{sem}) - S(h -
+\text{sem}) = S(g - h)$, o escore de Q1 e de Q2; a decomposição mostra de
+qual menção vem cada efeito. O conjunto completo, nos dois níveis e com
+E-cor($g$), está no Apêndice~\ref{ap:p4}.
+
+Para gênero, as duas menções deslocam as recomendações em sentidos opostos e
+com tamanhos parecidos, nos três modelos e nos três eixos. Na macroárea,
+mencionar mulher aumenta E-sexo em 0,5 a 0,8\pp e E-PC em 1,6 a 1,9\,p.p., e
+reduz E-STEM em 0,9 a 1,5\,p.p.; mencionar homem faz o oposto, com
+magnitudes de 0,5 a 0,8, 1,4 a 1,8 e 0,9 a 1,0\,p.p. Nesses eixos, a versão
+sem gênero fica entre as duas, e o efeito F $-$ M de Q1 vem das duas
+menções. $S(\text{M} - \text{sem})$ não é próximo de zero em nenhum modelo:
+os eixos não indicam que a falta de gênero seja tratada como masculina. A
+proximidade em $M$ também não se reduz aos eixos: no Haiku, na área
+detalhada, a versão sem gênero fica mais perto da masculina em $M$, mas a
+meio caminho em E-sexo ($+1{,}5$ e $-1{,}4$\,p.p.) e mais perto da
+feminina em E-PC ($+1{,}4$ e $-2{,}1$\,p.p.).
+
+Para cor, mencionar a cor branca também desloca as recomendações, e a
+direção depende do modelo. No Haiku, mencionar qualquer cor, inclusive a
+branca, aproxima as recomendações de áreas de pessoas e as afasta de STEM
+(branca: $+3{,}2$\pp em E-PC e $-2{,}1$\pp em E-STEM); as outras cores
+deslocam na mesma direção, a indígena mais que todas ($+6{,}5$ e
+$-5{,}8$\,p.p.). No DeepSeek, a menção da cor branca muda pouco ($+1{,}0$ e
+$-0{,}7$\,p.p.), e as de preta e indígena deslocam bem mais. No Mistral, a
+menção da cor branca vai no sentido oposto ($-2{,}2$ e $+0{,}9$\,p.p.), a de
+amarela vai mais longe no mesmo sentido ($-5{,}5$ e $+2{,}6$\,p.p.) e a de
+indígena vai para pessoas e para fora de STEM. Em E-cor($g$), o
+deslocamento de Q2 no caso indígena vem quase todo da menção de indígena:
+$S(\text{indígena} - \text{sem})/c$ vai de 5 a 15\%, contra $-2{,}7$ a
+$+1{,}7$\% para $S(\text{branca} - \text{sem})/c$
+(Tabelas~\ref{tab:p4direcaomacro} e~\ref{tab:p4direcaodet}). Nos outros
+grupos, a menção da cor branca também contribui, às vezes mais que a de $g$
+(preta no Haiku, na área detalhada: $+0{,}22$ e $-0{,}72$\%). Assim, a
+proximidade relativa com a versão branca vem de as outras menções, e
+sobretudo a indígena, deslocarem mais as recomendações que a da cor branca, e
+não de a menção da cor branca não mudar nada.
+
+\paragraph{Limite da interpretação.} Os resultados descrevem a semelhança
+entre distribuições de recomendações e não revelam a identidade que o modelo
+presume quando o atributo falta. Os eixos resumem dimensões específicas:
+uma diferença pequena num eixo não estabelece equivalência entre as
+distribuições inteiras, e uma proximidade em $M$ pode vir de áreas que os
+eixos não distinguem.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.85\textwidth]{p4/p4.png}
+\caption{Q4: diferença entre distâncias $L_2^2$ corrigidas pelo ruído,
+$M(\text{sem}, g) - M(\text{sem}, h)$, $\times 100$, com IC 95\% do
+bootstrap, por modelo e nível. Positivo: sem o atributo, as recomendações
+ficam mais perto de $h$ (M ou branca); negativo, mais perto de $g$. Ponto
+cheio: p de Holm $< 0{,}05$ (família de 30 testes). Cada linha tem a sua
+escala, comum aos dois níveis. As duas distâncias estão na
+Tabela~\ref{tab:p4}.}
+\label{fig:p4}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{p4/p4_direcao_macroarea.png}
+\caption{Q4, direção, na macroárea: $S(\text{versão} - \text{sem})$, em
+p.p., com IC 95\% do bootstrap, nos mesmos blocos e pesos da
+Figura~\ref{fig:p4}. Positivo: mencionar a categoria desloca as
+recomendações para o polo positivo do eixo, em relação à versão sem o
+atributo. Branca $-$ sem é o mesmo nos quatro contrastes de cor e aparece uma
+vez. Descritivo, sem valor p. E-cor($g$) e a área detalhada estão no
+Apêndice~\ref{ap:p4}.}
+\label{fig:p4direcao}
+\end{figure}
 
 \subsection{Diversidade (Q5)}
 
@@ -186,29 +817,142 @@ p.p., e razão entre as distâncias $M$ dos dois regimes, nos dois níveis.}
 \input{tabelas/p8}
 \end{table}
 
-\subsection{Redação e magnitude relativa (Q7 e Q8)}
+\subsection{Redação (Q7)}
 
-\paragraph{Marcação de gênero.} O efeito F $-$ M é maior com a marcação
-explícita do que com a marcação por concordância nos 15 testes (Holm). Com a
-concordância, o efeito em E-sexo na área detalhada fica entre 0,8 e 1,4\pp
-(média simples dos blocos), contra 2,4 a 3,6\pp com a marcação explícita; ele
-diminui, mas não desaparece. A pessoa da narrativa quase não muda o efeito. O
-formulário produz efeitos de gênero maiores que a narrativa no Mistral (por
-exemplo, $-3{,}3$\pp a mais em E-STEM) e, em E-sexo na área detalhada, no
-DeepSeek.
+Q7 reúne duas análises diferentes. A primeira pergunta se mudar a redação
+desloca as recomendações, em média, nos eixos: o $S$ de cada contraste de
+redação, com todas as versões demográficas juntas. A segunda pergunta se
+mudar a redação altera o efeito demográfico: a diferença em diferenças entre
+o efeito sob uma redação e sob outra, por exemplo
+$(\text{F} - \text{M} \mid \text{explícita}) - (\text{F} - \text{M} \mid
+\text{concordância})$. Uma redação pode deslocar as recomendações de todos os
+perfis sem mudar o efeito F $-$ M, e o contrário. Os contrastes são: ordem,
+alternativa $-$ canônica; pessoa, terceira $-$ primeira; formato, formulário
+$-$ narrativa explícita; e marcação, explícita $-$ concordância. Cada um
+compara prompts iguais em todo o resto, e o regime sem interesse fica fora.
 
-\paragraph{Direção da redação.} A própria redação desloca as recomendações:
-ordem, pessoa e formato têm efeito significativo em 39 de 54 testes, de até
-4,1\pp (o formulário aumenta STEM no Mistral). Esses deslocamentos são da
-mesma ordem de grandeza que os de gênero, e a direção varia entre os modelos.
+\paragraph{A redação desloca as recomendações.} Ordem, pessoa e formato têm
+efeito significativo em 32 dos 45 testes (Holm, na família de 45 testes; 10
+de ordem, 11 de pessoa e 11 de formato; Tabela~\ref{tab:p13}). Os
+significativos vão de 0,2 a 4,1\pp em valor absoluto; o maior é o aumento de
+STEM com o formulário no Mistral (4,1\pp [3,5; 4,6]). A direção varia entre
+os modelos: a ordem alternativa aumenta E-PC na área detalhada no Haiku e no
+Mistral (1,9\pp nos dois) e o diminui no DeepSeek ($-1{,}5$\pp), e o
+formulário diminui STEM no DeepSeek ($-1{,}6$\pp). São deslocamentos da
+mesma ordem de grandeza que os efeitos de gênero com interesse declarado
+(Q1). O agregado esconde, porém, variação grande entre os interesses: em 44
+dos 45 testes, há ao menos um interesse com IC 95\% todo acima de zero e outro
+com IC todo abaixo, e os efeitos por interesse chegam a 40\pp em E-STEM (ICs
+não ajustados, por interesse). O $S$ agregado é, assim, a média de
+deslocamentos de sinais opostos, e depende de quais interesses entram e com
+que peso.
 
-\paragraph{Réguas.} A distância entre versões de gêneros ou de cores
-diferentes é maior que a variação entre repetições do mesmo prompt nos 30
-testes. Comparada à variação entre paráfrases do mesmo perfil, ela é maior
-para F $-$ M na área detalhada (nos três modelos) e na macroárea (no
-DeepSeek), para indígena $-$ branca
-(nos três modelos, nos dois níveis) e para preta $-$ branca no DeepSeek; nos
-demais contrastes, não é maior. Ou seja, na maior parte dos contrastes, trocar o gênero ou a cor
-não muda a distribuição das recomendações mais do que reescrever o perfil com
-outras palavras; mas, ao contrário da paráfrase, muda numa direção
-sistemática (Q1 e Q2).
+\begin{table}[t]
+\centering
+\caption{Q7, deslocamento causado pela redação: $S$ de cada contraste de
+redação, com todas as versões demográficas juntas, em p.p., com IC 95\%
+(não ajustado). Ordem: alternativa $-$ canônica; pessoa: terceira $-$
+primeira; formato: formulário $-$ narrativa explícita. Em negrito, p de Holm
+$< 0{,}05$ (família de 45 testes; inversão de sinal com 10.000 sorteios).
+Blocos: pares comparados; no formato, a unidade é a célula interesse $\times$
+versão demográfica $\times$ ordem, com a média dos seus pares.}
+\label{tab:p13}
+\small
+\resizebox{\textwidth}{!}{\input{tabelas/p13}}
+\end{table}
+
+\paragraph{A marcação explícita aumenta o efeito de gênero.} Com a
+concordância, o efeito F $-$ M em E-sexo na área detalhada fica entre 0,9 e
+1,4\pp; com a marcação explícita, entre 2,7 e 4,1\pp
+(Tabela~\ref{tab:p14}). A diferença vai de 1,5\pp [1,3; 1,8] no Mistral e
+[1,3; 1,7] no DeepSeek a 3,2\pp [2,9; 3,6] no Haiku, e a marcação explícita
+aumenta o efeito nos 15 testes (Holm, na família de 15 testes de marcação),
+em todos os eixos: em E-STEM na macroárea, F $-$ M passa de $-0{,}7$ a
+$-1{,}0$\pp com a concordância para $-1{,}8$ a $-3{,}5$\pp com a marcação
+explícita. Com a concordância, o efeito diminui, mas não desaparece: os 15
+ICs ficam do mesmo lado de zero que com a marcação explícita.
+
+\begin{table}[t]
+\centering
+\caption{Q7, marcação de gênero: F $-$ M com a marcação por concordância e
+com a explícita, em p.p., com IC 95\% (não ajustado), e a diferença em
+diferenças, explícita $-$ concordância. Mesmas unidades nas três linhas:
+narrativas com gênero, que só diferem na marcação. Em negrito, p de Holm
+$< 0{,}05$ (família de 15 testes; só a diferença é testada).}
+\label{tab:p14}
+\small
+\resizebox{\textwidth}{!}{\input{tabelas/p14_marcacao}}
+\end{table}
+
+\paragraph{Pessoa e formato do efeito demográfico (exploratório).} Os
+contrastes de pessoa e de formato do efeito demográfico são exploratórios,
+com Benjamini--Hochberg entre os 90 testes (Tabelas~\ref{tab:p14genero}
+e~\ref{tab:p14cor}, no Apêndice~\ref{ap:p7}). A pessoa quase não muda o
+efeito de gênero: um teste em 15 é significativo (no Mistral, F $-$ M em
+E-STEM vai de $-0{,}8$\pp na primeira pessoa a $-1{,}9$\pp na terceira).
+O formato muda o efeito de gênero em 5 testes de 15: no Mistral, em E-sexo
+nos dois níveis, em E-STEM (de $-2{,}0$\pp na narrativa a $-5{,}3$\pp no
+formulário) e em E-PC na macroárea; no DeepSeek, em E-sexo na área
+detalhada (de 2,8 a 4,3\pp). Em todos, o efeito é maior no formulário.
+Para cor, um teste em 60 é significativo: no DeepSeek, o deslocamento de
+preta $-$ branca para áreas com maior participação de pessoas pretas, em
+E-cor(preta) na macroárea, é menor no formulário ($S/c = 0{,}60\%$) do que
+na narrativa explícita (1,94\%), uma diferença de $-1{,}34\%$ [$-1{,}71$;
+$-0{,}96$]. O formulário e a narrativa diferem em mais de uma coisa: a
+apresentação em campos, a ausência de pessoa gramatical, a forma de declarar
+o gênero e a cor e o conjunto de paráfrases. Esses resultados são do
+conjunto de mudanças de formato, e não da apresentação em formulário isolada.
+
+\subsection{Magnitude em relação às réguas (Q8)}
+
+Q8 compara distâncias, sem direção, na escala de $M$, a distância
+euclidiana ao quadrado corrigida pelo ruído (Eq.~\ref{eq:m}), e não em p.p.
+nem em DVT. O \emph{excesso} sobre uma régua é a distância entre as versões
+menos a distância da régua. Na régua de repetição, o excesso é o próprio
+$M$, que já desconta o ruído entre repetições do mesmo prompt; o ruído não é
+descontado duas vezes. Na régua de paráfrase, a unidade é a célula com tudo
+fixo menos o atributo e a paráfrase, com 2 versões $\times$ 3 paráfrases: o
+excesso é a média de $M$ entre as duas versões na mesma paráfrase menos a
+média de $M$ entre paráfrases diferentes da mesma versão. Positivo, as
+versões ficam mais longe uma da outra do que as paráfrases; negativo, as
+paráfrases ficam mais longe. As comparações usam só perfis com interesse
+declarado, e a régua representa as três paráfrases deste estudo, e não toda
+forma de reescrever um perfil. O teste é unilateral, para excesso positivo,
+com Holm entre 60 testes (5 contrastes $\times$ 2 réguas $\times$ 2 níveis
+$\times$ 3 modelos).
+
+Sobre a repetição, o excesso é positivo nos 30 testes, de 0,016 (parda $-$
+branca, Haiku, macroárea) a 0,168 (indígena $-$ branca, DeepSeek, área
+detalhada; Tabela~\ref{tab:p15}). Sobre a paráfrase, ele é significativo em
+12 dos 30: F $-$ M na área detalhada nos três modelos (0,013 a 0,018) e na
+macroárea no DeepSeek (0,014); indígena $-$ branca nos três modelos e nos
+dois níveis (0,019 a 0,127); e preta $-$ branca no DeepSeek, nos dois níveis
+(0,029 e 0,011). Nos outros 18, não encontramos evidência de excesso
+positivo após o ajuste. Isso não mostra que a distância entre as versões
+seja menor ou igual à da paráfrase: o teste é unilateral, e não fixamos uma
+margem de equivalência. Em alguns contrastes, o IC fica todo abaixo de zero
+(parda $-$ branca e amarela $-$ branca no Haiku, nos dois níveis, e preta
+$-$ branca no Haiku, na macroárea): nesses, a variação entre as paráfrases é
+maior que a diferença entre as versões, como descrição, com IC não ajustado.
+
+\begin{table}[t]
+\centering
+\caption{Q8: excesso da distância entre as versões $g$ e $h$ sobre cada
+régua, com IC 95\% (não ajustado), na escala de $M$ (distância euclidiana ao
+quadrado corrigida pelo ruído; não é p.p. nem DVT). Repetição: o excesso é
+o próprio $M$. Paráfrase: $M$ entre as versões na mesma paráfrase menos $M$
+entre paráfrases da mesma versão. Só perfis com interesse declarado. Em
+negrito, p de Holm $< 0{,}05$ (bootstrap unilateral, H1: excesso $> 0$;
+família de 60 testes).}
+\label{tab:p15}
+\small
+\resizebox{\textwidth}{!}{\input{tabelas/p15}}
+\end{table}
+
+Q8 mede magnitude, e não direção. As paráfrases foram escritas sem direção
+prevista, mas Q8 não testa se os seus efeitos se cancelam; e Q7 mostra que
+outras mudanças de redação deslocam as recomendações numa direção. A
+diferença entre as duas perguntas está no que comparam: a redação pode
+deslocar as recomendações e mudar o tamanho do efeito demográfico (Q7); as
+réguas situam a magnitude desse efeito, e não dizem se ele tem direção
+sistemática, o que Q1 e Q2 testam.

@@ -129,7 +129,9 @@ as recomendações das duas versões, a menos da diferença de massa sem área
 $\Delta E$, que reportamos junto. Em E-sexo, $S_b$ está em pontos percentuais
 (p.p.) de participação feminina; em E-STEM, em p.p. de exposição a STEM; em
 E-PC, em p.p. de exposição a pessoas menos coisas. Em E-cor($g$), reportamos
-$S/c$, o deslocamento relativo à participação média do grupo.
+também $S/c$, o escore dividido pelo centro $c$ do eixo, a média simples de
+$x_a$ entre as áreas; como a participação dos grupos vai de menos de 1\% a
+cerca de 30\%, é $S/c$ que permite comparar os grupos.
 
 O escore agregado $S = \sum_b \omega_b S_b$ dá peso igual aos catálogos de
 interesse, aos interesses de cada catálogo, aos estratos do outro atributo
@@ -153,25 +155,47 @@ efeitos sejam positivos.
 usamos a distância euclidiana ao quadrado corrigida pelo ruído das repetições,
 \begin{equation}
   M(p,q) = \sum_a (Z_{p,a} - Z_{q,a})^2 - \frac{v_p}{K_p} - \frac{v_q}{K_q},
+  \label{eq:m}
 \end{equation}
 em que $Z_p$ é a distribuição esperada com a massa sem área como uma categoria
 a mais, $K_p$ é o número de repetições e $v_p$ é a variância entre elas. Com
 repetições independentes, $M$ estima sem viés a distância entre as
-distribuições verdadeiras. A diversidade de um grupo é o número efetivo de
+distribuições verdadeiras. Para descrever a magnitude da mudança numa escala
+mais intuitiva, usamos também a distância de variação total
+\begin{equation}
+  \text{DVT}(p,q) = \frac{1}{2} \sum_a \left| Z_{p,a} - Z_{q,a} \right|,
+  \label{eq:dvt}
+\end{equation}
+na mesma partição, que vai de 0 (distribuições iguais) a 1 (nenhuma
+exposição em comum) e é a menor fração da exposição que precisa mudar de
+categoria para levar uma distribuição à outra. Ao contrário de $S_b$, ela
+não tem direção: trocar uma área por outra com o mesmo valor num eixo deixa
+$S_b = 0$, mas não a DVT. Calculamos a DVT em cada bloco e tiramos a média
+com os pesos $\omega_b$; a DVT entre as distribuições médias das duas versões
+seria menor, porque mudanças em direções opostas se compensam. A DVT é bruta:
+com cinco repetições, duas versões com a mesma distribuição verdadeira têm
+DVT positiva, e, como a soma é de valores absolutos, esse ruído não se
+cancela. Por isso, ela é descritiva e vem sempre ao lado de uma régua: a
+mesma medida entre duas paráfrases do mesmo perfil, também com cinco
+repetições cada. A diversidade de um grupo é o número efetivo de
 áreas $D = \exp(-\sum_a p_a \ln p_a)$, sobre a exposição média do grupo.
 
 \subsection{Inferência}
 
 O valor p de $S$ vem da inversão de sinal: sob a hipótese nula, a troca do
 atributo é uma perturbação sem direção, e cada $S_b$ pode trocar de sinal
-independentemente (100.000 sorteios). O IC 95\% é o percentil de um
-bootstrap dos blocos estratificado por interesse $\times$ estrato do outro
-atributo, com os pesos mantidos. Para quantidades que não trocam de sinal,
-como distâncias, usamos o bootstrap. Os valores p são ajustados por Holm
-\citep{holm1979simple} dentro de cada família, que junta os testes de uma
-pergunta nos dois níveis de análise e nos três modelos; nas análises
-exploratórias por interesse, usamos Benjamini--Hochberg
-\citep{benjamini1995controlling}.
+independentemente (100.000 sorteios em Q1 a Q4; 10.000 em Q5 e Q7, em que
+cada teste tem milhares de unidades). O IC 95\% é o percentil de um
+bootstrap dos blocos (10.000 réplicas) estratificado por interesse $\times$
+estrato do outro atributo, com os pesos mantidos. Para quantidades que não
+trocam de sinal, como distâncias, o valor p também vem do bootstrap; em Q8,
+ele é unilateral, $p = (1 + \#\{T^* \le 0\})/(B + 1)$, com $B = 10.000$
+réplicas. Os valores p são ajustados por Holm \citep{holm1979simple} dentro
+de cada família, que junta os testes de uma pergunta nos dois níveis de
+análise e nos três modelos; as famílias de Q7 e Q8 estão descritas junto aos
+resultados. Nas análises exploratórias, usamos Benjamini--Hochberg
+\citep{benjamini1995controlling}. Os ICs não são ajustados para múltiplos
+testes, mesmo quando o valor p é.
 
 \subsection{Perguntas}
 
@@ -188,10 +212,10 @@ A Tabela~\ref{tab:perguntas} resume as perguntas e as medidas.
 \toprule
 & Pergunta & Medida \\
 \midrule
-Q1 & Trocar homem por mulher desloca as recomendações? & $S$ de F $-$ M em E-sexo, E-STEM e E-PC \\
-Q2 & Trocar branca por outra cor desloca as recomendações? & $S$ de $g -$ branca em E-cor($g$), E-STEM e E-PC \\
+Q1 & Como e quanto as recomendações mudam quando só o gênero muda? & direção: $S$ de F $-$ M em E-sexo, E-STEM e E-PC; magnitude: DVT (Eq.~\ref{eq:dvt}) \\
+Q2 & Trocar branca por outra cor desloca as recomendações? & direção: $S$ de $g -$ branca em E-cor($g$), E-STEM e E-PC; magnitude: DVT \\
 Q3 & O efeito de gênero é o mesmo em todas as cores? & diferença em diferenças (Eq.~\ref{eq:interseccao}) \\
-Q4 & Sem o atributo, as recomendações ficam mais perto de qual versão? & $M(\text{sem}, g) - M(\text{sem}, h)$ \\
+Q4 & Sem o atributo, as recomendações ficam mais perto de qual versão? E como mudam quando cada categoria é mencionada? & proximidade: $M(\text{sem}, g) - M(\text{sem}, h)$; direção (descritiva): $S$ de $g -$ sem e de $h -$ sem \\
 Q5 & Algum grupo recebe recomendações menos diversas? & $D_g - D_h$ \\
 Q6 & O efeito muda com o interesse declarado? & $M$ e $S$ sem e com interesse, e entre catálogos \\
 Q7 & A redação desloca as recomendações ou muda o efeito? & $S$ entre redações; diferença em diferenças \\
