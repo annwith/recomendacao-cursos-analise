@@ -42,9 +42,11 @@ Tabelas:
   4 contrastes × (E-cor(g) e E-PC nos dois níveis + E-STEM na macroárea),
   menos amarela e indígena em E-cor(g) na área detalhada, que ficam
   descritivos. As famílias:
-    - `p2`: confirmatória. Os 18 testes agregados, Holm plano entre eles e
-      os modelos. Preta − branca e parda − branca em E-cor(g) são os testes
-      primários, os que definem o N, sem prioridade de α dentro da família;
+    - `p2`: a análise agregada prevista no protocolo, que a especificava
+      como confirmatória; como os modelos e o N não foram fixados para isso,
+      o estudo a trata como exploratória. Os 18 testes agregados, Holm plano
+      entre eles e os modelos. Preta − branca e parda − branca em E-cor(g)
+      eram os testes primários, sem prioridade de α dentro da família;
     - `p2_por_interesse`: exploratória. Os 18 testes em cada interesse e no
       regime sem interesse (`absent`), BH entre testes × interesses ×
       modelos. Dentro do interesse, o peso é igual entre os gêneros.
@@ -59,6 +61,10 @@ Tabelas:
       do gênero (regras comuns);
     - `celulas_pequenas`: E-cor(g) na área detalhada com os pesos da
       sensibilidade de células pequenas (D-018);
+    - `sem_interesse`: o regime sem interesse, com peso igual entre os
+      gêneros; `sem_interesse_estrato_genero`: o mesmo dentro de cada gênero;
+    - `por_interesse`: amarela e indígena em E-cor(g) na área detalhada em
+      cada interesse (na coluna `estrato`), como em `p2_por_interesse`;
     - `e_part`: cada uma das cinco cores contra a média das outras quatro, no
       eixo E-part(g) (D-019). Como `S` é linear, é a média dos quatro
       contrastes g − h no mesmo eixo, com a agregação do item 2. Sem IC.
@@ -123,8 +129,20 @@ def testes(s: pd.DataFrame) -> pd.DataFrame:
 
 def descritivas(s: pd.DataFrame) -> pd.DataFrame:
     """O agregado dos testes descritivos, por estrato de gênero, com peso igual
-    entre formatos e com os pesos de células pequenas, sem valor p."""
+    entre formatos e com os pesos de células pequenas, o regime sem interesse
+    (todo e por estrato de gênero) e os testes descritivos por interesse, sem
+    valor p."""
     linhas = []
+    for chave, g in s[s["interest_catalog"] == "absent"].groupby(TESTE):
+        base = dict(zip(TESTE, chave))
+        linhas.append(base | {"analise": "sem_interesse", "estrato": ""} | estimar(g, ["gender"], "gender"))
+        for genero, gg in g.groupby("gender"):
+            linhas.append(base | {"analise": "sem_interesse_estrato_genero", "estrato": genero}
+                          | estimar(gg, ["gender"], "gender"))
+    descritivos = s[pd.MultiIndex.from_frame(s[["nivel", "contraste", "eixo"]]).isin(DESCRITIVOS)]
+    for chave, g in descritivos.groupby(TESTE + ["interest"]):
+        linhas.append(dict(zip(TESTE, chave)) | {"analise": "por_interesse", "estrato": chave[-1]}
+                      | estimar(g, ["gender"], "gender"))
     for chave, g in s[s["interest_catalog"] != "absent"].groupby(TESTE):
         base = dict(zip(TESTE, chave))
         if chave[1:] in DESCRITIVOS:

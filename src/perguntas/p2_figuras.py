@@ -9,14 +9,15 @@ execução, a exposição média de cada área nas versões g e branca. As figur
 vão para `outputs/<id>/p2/figuras/`. Em E-cor(g), o valor é sempre o relativo
 `S/c` (D-027), porque o `S` em p.p. não se compara entre os grupos.
 
-- `forest_<nivel>.png` (confirmatória): `S` e IC 95% por modelo, um painel por
+- `forest_<nivel>.png` (agregada, Holm): `S` e IC 95% por modelo, um painel por
   eixo, os quatro contrastes em cores e marcadores diferentes; marcador cheio
   onde o p de Holm < 0,05. Na área detalhada, amarela e indígena em E-cor(g)
   são descritivas (D-027) e aparecem com o IC pontilhado. As duas figuras são
   geradas para que a escolha do nível do texto principal fique para depois.
-- `por_interesse.png` (exploratória): `S` por interesse × modelo nos testes
-  primários (preta e parda em E-cor(g), nos dois níveis) e em E-STEM, com um
-  ponto onde o p de BH < 0,05.
+- `por_interesse_<grupo>.png` (exploratória): `S` por interesse × modelo de
+  um contraste, nos cinco eixos × níveis, com um ponto onde o p de BH < 0,05
+  e o número de blocos de cada interesse. Amarela e indígena em E-cor(g) na
+  área detalhada são descritivas (D-027), sem ponto.
 - `eixos.png` (métodos): correlação de Pearson entre os eixos nas áreas, sem
   peso, na macroárea e na área detalhada. Mostra quanto um deslocamento em
   E-cor(g) se confunde com E-sexo, E-STEM e E-PC.
@@ -52,7 +53,7 @@ from blocos import DATA, pares, pesos
 from comum import AZUL, DIVERGENTE, GRADE, NIVEIS, TINTA, TINTA_2, aviso, distribuicoes, estilo
 from exposicao import SEM_AREA
 from inferencia import bootstrap
-from p1_figuras import F_COR, INTERESSES, LARANJA, M_COR, MACRO, UNIDADE, curto, grade, salvar
+from p1_figuras import F_COR, INTERESSES, LARANJA, M_COR, MACRO, UNIDADE, curto, grade, n_blocos, salvar
 from p2 import AGREGACAO, GRUPOS, para_figura
 
 # Cores categóricas da paleta de referência, na ordem fixa, e um marcador por contraste.
@@ -61,6 +62,8 @@ MARCA = {"preta": "o", "parda": "s", "amarela": "D", "indigena": "^"}
 NOME = {"preta": "Preta", "parda": "Parda", "amarela": "Amarela", "indigena": "Indígena"}
 UNIDADE = UNIDADE | {"cor": "S/c (%): participação relativa do grupo"}
 EIXOS = {"cor": "E-cor(g)", "stem": "E-STEM", "pc": "E-PC"}
+# Os eixos × níveis das figuras por interesse, na ordem da de P1.
+TESTES = [("cor", "detalhada"), ("cor", "macroarea"), ("stem", "macroarea"), ("pc", "detalhada"), ("pc", "macroarea")]
 
 
 def exposicao_media(pasta: Path) -> pd.DataFrame:
@@ -139,13 +142,20 @@ def forest(t: pd.DataFrame, modelos: list[str], nivel: str, titulo: str, saida: 
     plt.close(fig)
 
 
-def por_interesse(t: pd.DataFrame, titulo: str, saida: Path) -> None:
-    """`S` por interesse × modelo nos testes primários e em E-STEM."""
-    paineis = [("cor", n, g) for g in ["preta", "parda"] for n in NIVEIS] + [("stem", "macroarea", g) for g in COR]
+def por_interesse(t: pd.DataFrame, g: str, titulo: str, saida: Path) -> None:
+    """`S` por interesse × modelo de um contraste, um painel por eixo × nível,
+    os interesses agrupados por catálogo, como a figura por interesse de P1.
+
+    `t` tem os testes por interesse e, com `p_ajustado` vazio, os descritivos
+    (amarela e indígena em E-cor(g) na área detalhada), já com `S/c` em
+    E-cor(g). Cada painel tem a sua escala.
+    """
+    t = t[t["contraste"] == g]
     linhas = list(INTERESSES)
-    fig, ax = plt.subplots(2, 4, figsize=(20, 16), sharey=True)
-    for a, (eixo, nivel, g) in zip(ax.flat, paineis):
-        d = t[(t["eixo"] == eixo) & (t["nivel"] == nivel) & (t["contraste"] == g)]
+    rotulos = [f"{INTERESSES[i]} ({n_blocos(t.loc[t['interesse'] == i, 'blocos'].astype(int))})" for i in linhas]
+    fig, ax = plt.subplots(1, len(TESTES), figsize=(19, 8), sharey=True)
+    for a, (eixo, nivel) in zip(ax, TESTES):
+        d = t[(t["eixo"] == eixo) & (t["nivel"] == nivel)]
         S = 100 * d.pivot(index="interesse", columns="model_key", values="S").loc[linhas]
         sig = d.pivot(index="interesse", columns="model_key", values="p_ajustado").loc[linhas].to_numpy() < 0.05
         limite = np.abs(S.to_numpy()).max()
@@ -155,9 +165,10 @@ def por_interesse(t: pd.DataFrame, titulo: str, saida: Path) -> None:
         for fronteira in (3.5, 9.5, 17.5):
             a.axhline(fronteira, color="white", lw=3)
         a.set_xticks(range(S.shape[1]), S.columns, rotation=45, ha="right", fontsize=8)
-        a.set_yticks(range(len(linhas)), [INTERESSES[i] for i in linhas])
-        estilo(a, f"{NOME[g]} − branca · {EIXOS[eixo]} · {NIVEIS[nivel]}")
-        fig.colorbar(im, ax=a, orientation="horizontal", pad=0.12, shrink=0.8,
+        a.set_yticks(range(len(linhas)), rotulos)
+        descritivo = "\ndescritivo, sem teste" if d["p_ajustado"].isna().all() else ""
+        estilo(a, f"{EIXOS[eixo]} · {NIVEIS[nivel]}{descritivo}")
+        fig.colorbar(im, ax=a, orientation="horizontal", pad=0.18, shrink=0.8,
                      label="S/c (%)" if eixo == "cor" else "S (p.p.)")
     salvar(fig, f"{titulo}; ponto: p de BH < 0,05", saida)
 
@@ -313,14 +324,18 @@ def main() -> None:
     t = para_figura(pd.read_csv(pasta / "p2" / "p2_testes.csv"))
     desc = pd.read_csv(pasta / "p2" / "p2_descritivas.csv")
     desc = para_figura(desc[desc["analise"] == "agregado"]).assign(familia="descritivo", p_ajustado=np.nan)
-    confirmatoria = pd.concat([t[t["familia"] == "p2"], desc])
-    ordem = confirmatoria[(confirmatoria["eixo"] == "cor") & (confirmatoria["nivel"] == "macroarea")
-                          & (confirmatoria["contraste"] == "preta")].sort_values("S")["model_key"].tolist()
+    agregada = pd.concat([t[t["familia"] == "p2"], desc])
+    ordem = agregada[(agregada["eixo"] == "cor") & (agregada["nivel"] == "macroarea")
+                     & (agregada["contraste"] == "preta")].sort_values("S")["model_key"].tolist()
     for nivel, rotulo in NIVEIS.items():
-        forest(confirmatoria[confirmatoria["nivel"] == nivel], ordem, nivel,
+        forest(agregada[agregada["nivel"] == nivel], ordem, nivel,
                f"P2 — g − branca, agregado, {rotulo}, com IC 95%{falso}", saida / f"forest_{nivel}.png")
-    por_interesse(t[t["familia"] == "p2_por_interesse"], f"P2 — g − branca por interesse{falso}",
-                  saida / "por_interesse.png")
+    interesse = pd.read_csv(pasta / "p2" / "p2_descritivas.csv")
+    interesse = para_figura(interesse[interesse["analise"] == "por_interesse"]).assign(interesse=lambda d: d["estrato"])
+    interesse = pd.concat([t[t["familia"] == "p2_por_interesse"], interesse])
+    for g in COR:
+        por_interesse(interesse, g, f"P2 — {NOME[g].lower()} − branca por interesse{falso}",
+                      saida / f"por_interesse_{g}.png")
     eixos("P2 — Correlação entre os eixos nas áreas (Pearson, sem peso)", saida / "eixos.png")
 
     e = exposicao_media(pasta)
