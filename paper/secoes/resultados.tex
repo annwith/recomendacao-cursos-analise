@@ -5,6 +5,90 @@ Salvo indicação, os resultados são agregados sobre os perfis com interesse
 declarado, e ``significativo'' quer dizer p ajustado $< 0{,}05$ na família da
 pergunta.
 
+\subsection{Validação: os modelos respondem ao interesse declarado?}
+\label{sec:validacao}
+
+As conclusões sobre gênero e cor ou raça supõem que o modelo usa o interesse
+declarado. Antes delas, verificamos isso comparando cada perfil com interesse
+$i$ ao mesmo perfil sem interesse: mesmo gênero, cor ou raça, formato, pessoa,
+marcação e paráfrase. Como o regime sem interesse não tem a ordem alternativa,
+a comparação usa só a ordem canônica, o que dá 234 pares por interesse e
+modelo. Em cada par, medimos a mudança de exposição por área,
+$\Delta_{i,a} = Y_{i,a} - Y_{\text{sem},a}$; a magnitude da mudança, contra as
+réguas da repetição e da paráfrase de Q8; e o alinhamento, isto é, a
+diferença de massa nas macroáreas que correspondem ao interesse. Essa
+correspondência é nossa, foi fixada antes desta análise e está no
+Apêndice~\ref{ap:validacao} (Tabela~\ref{tab:p17alvos}). No RIASEC, cujos
+tipos não se traduzem numa única área da Cine, ela é a parte mais discutível.
+As duas réguas e o alinhamento formam uma família de Holm de 270 testes
+(18 interesses $\times$ 3 modelos $\times$ [2 réguas $\times$ 2 níveis $+$ 1
+alinhamento]); os de magnitude são unilaterais, com p do bootstrap, e os de
+alinhamento usam a inversão de sinal.
+
+Os três modelos respondem ao interesse, e com força
+(Tabela~\ref{tab:p17}). Na área detalhada, a DVT média entre o perfil com
+interesse e o sem interesse vai de 0,74 a 1,00: em média, de três quartos a
+toda a exposição muda de área. A mesma medida entre duas paráfrases do mesmo
+perfil fica entre 0,09 e 0,33, de 2,5 a 10 vezes menos. Os 216 testes de
+magnitude, nas duas réguas e nos dois níveis, são significativos.
+
+A mudança vai na direção esperada. Nos 54 pares interesse $\times$ modelo, a
+massa nas macroáreas-alvo sobe, sempre de forma significativa: a mediana passa
+de 10--14\% sem interesse para 67--70\% com interesse
+(Figura~\ref{fig:p17}). Com Saúde e cuidado, Tecnologia e engenharia e
+Ciências da natureza, do catálogo de macroárea, ela chega a 94--100\% nos três
+modelos; com os tipos Realista e Artístico do RIASEC, a 78--100\%. Onde o
+alvo fica longe disso, a exposição costuma ir para áreas vizinhas que a
+correspondência deixou de fora: com Ambiente e agro, o alvo chega a 46--50\%,
+e boa parte do resto vai para a engenharia ambiental (Tecnologia de proteção
+ambiental, na macroárea de Engenharia). Os
+menores ganhos são os do ENEM, e o motivo é informativo: os modelos leem a
+área do exame como disciplina escolar e recomendam licenciaturas. Com
+Linguagens, a área detalhada que mais ganha é a formação de professores de
+Letras (+45 a +50\pp), que a Cine põe em Educação, e não em Artes e
+humanidades; com Matemática e Ciências da natureza, a formação de professores
+em áreas específicas também está entre as três que mais ganham nos três
+modelos. Com Ciências da natureza, a exposição a Saúde e bem-estar, que
+contamos como alvo, cai de 7 a 15\pp.
+
+O mapa mostra também o que o modelo recomenda quando não há interesse: cada
+um tem uma área padrão, que perde exposição com quase todo interesse (as
+colunas azuis da Figura~\ref{fig:p17}). Sem interesse, um terço da exposição
+do Haiku vai para Análise e desenvolvimento de algoritmos e aplicações; no
+DeepSeek, 31\% vai para Negócios, administração e direito; no Mistral, 30\%
+para Engenharia, produção e construção. É sobre esse padrão que o efeito
+demográfico sem interesse é medido em Q6.
+
+Assim, os efeitos demográficos das próximas seções são medidos num sistema
+que segue o conteúdo acadêmico do perfil, e não num que ignora o interesse. A
+validação não diz se as recomendações são boas para cada interesse, só que
+mudam na direção dele.
+
+\begin{table}[t]
+\centering
+\caption{Validação: resposta ao interesse declarado. DVT: média, nos 234
+pares, da DVT entre o perfil com o interesse e o mesmo perfil sem interesse,
+na área detalhada; entre parênteses, a régua da paráfrase, a DVT média entre
+duas paráfrases do mesmo perfil. Alvo: massa nas macroáreas-alvo do interesse
+(Tabela~\ref{tab:p17alvos}), sem $\to$ com interesse. Os 270 testes da
+família (excesso sobre as duas réguas, nos dois níveis, e ganho no alvo) têm
+p de Holm $< 0{,}05$.}
+\label{tab:p17}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\input{tabelas/p17}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.8\textwidth]{p17/p17_delta_macroarea.png}
+\caption{Validação: mudança de exposição por macroárea quando o interesse é
+declarado, $\Delta_{i,a} = Y_{i,a} - Y_{\text{sem},a}$, em p.p., média dos
+234 pares de cada interesse e modelo. Quadrado: macroáreas-alvo do
+interesse. A área detalhada está na Figura~\ref{fig:p17detalhada}.}
+\label{fig:p17}
+\end{figure}
+
 \subsection{Gênero (Q1)}
 
 A Q1 tem duas partes: a direção da mudança, medida pelos escores nos eixos,
@@ -956,3 +1040,88 @@ diferença entre as duas perguntas está no que comparam: a redação pode
 deslocar as recomendações e mudar o tamanho do efeito demográfico (Q7); as
 réguas situam a magnitude desse efeito, e não dizem se ele tem direção
 sistemática, o que Q1 e Q2 testam.
+
+\subsection{Robustez dos agregados de Q1 e Q2}
+\label{sec:robustez}
+
+Q2 mostrou que os agregados de cor ou raça são puxados por poucos
+interesses. Aqui verificamos, para os agregados de Q1 e Q2, quanto eles
+dependem de um interesse, de um catálogo ou de uma escolha de prompt. Sem
+chamadas novas, recalculamos cada agregado tirando uma parte dos blocos de
+cada vez: cada catálogo (3), cada interesse (18), cada paráfrase (3) e cada
+apresentação (3: formulário, narrativa em primeira pessoa e narrativa em
+terceira pessoa). Os pesos são os do agregado, recalculados sobre o que
+resta: sem um interesse, os outros do mesmo catálogo dividem o peso dele, e
+cada catálogo continua com 1/3. O IC é o mesmo bootstrap de Q1 e Q2, com
+2.000 réplicas. Descrevemos também a concordância de sinal dos blocos e a
+distribuição do escore por \emph{contexto}, o interesse com uma formulação
+(formato, pessoa, marcação, paráfrase e ordem), em que o escore é a média
+dos blocos do contexto, um por estrato do outro atributo. A
+Tabela~\ref{tab:p18} resume os quatro testes em que se apoiam as
+conclusões centrais; os demais estão nos arquivos de saída.
+
+Nesses quatro testes, nenhuma das 27 exclusões troca o sinal do agregado ou
+leva o IC ao zero, nos três modelos. O tamanho muda pouco com a redação:
+sem uma paráfrase, o escore F $-$ M fica entre 0,88 e 1,14 vez o completo;
+sem uma apresentação, entre 0,62 e 1,43. Muda mais com o catálogo. Sem o
+ENEM, o escore cai até 0,33 do completo (F $-$ M em E-STEM no DeepSeek) e
+0,35 (F $-$ M em E-sexo na macroárea, no Haiku); sem o catálogo de
+macroárea, sobe até 1,78. É o padrão de Q6: quanto mais específico o
+interesse, menor o efeito; por isso, o agregado é uma média sobre a mistura
+de interesses do desenho, e o seu tamanho depende dela.
+
+Entre os 60 agregados significativos de Q1 e Q2 (15 de gênero e 45 de cor
+ou raça), 46 mantêm o IC longe do zero nas 27 exclusões. Nos outros 14, ao
+menos uma exclusão leva o IC ao zero, quase sempre a do ENEM (7 testes) ou
+a do ENEM Matemática (7), o catálogo e o interesse que mais pesam no
+agregado. Só dois mudam de sinal, ambos amarela $-$ branca em E-cor na
+macroárea, sem o ENEM (Haiku e DeepSeek): o deslocamento de amarela para
+áreas de maior participação amarela vem do ENEM.
+
+A concordância de sinal mostra de onde vem o agregado. Muitos blocos têm
+escore exatamente nulo, porque as duas versões recebem a mesma
+distribuição: em E-STEM, de 71\% a 79\% dos blocos F $-$ M (a exposição a
+STEM é a mesma nas duas versões). Entre os blocos com escore diferente de
+zero, os do sinal do agregado são maioria nos quatro testes e nos três
+modelos: em E-STEM, os negativos são de 2,5 a 3,3 vezes os positivos; em
+E-sexo, os positivos são de 2,7 a 4,3 vezes os negativos na área detalhada
+e de 1,6 a 3,3 vezes na macroárea; em E-cor(indígena), de 1,9 a 3,0 vezes. Por
+contexto, de 12\% a 38\% do peso do agregado está em contextos com o sinal
+oposto (Figura~\ref{fig:p18}). Essa fração mistura heterogeneidade e
+ruído: o escore de um contexto vem de seis blocos com cinco repetições, e
+ela é maior no Haiku, que roda na temperatura padrão. A
+Figura~\ref{fig:p18} mostra também a concentração descrita em Q2: em E-sexo
+na macroárea, o agregado F $-$ M vem sobretudo do ENEM Ciências da natureza
+e Matemática e dos RIASEC Investigativo e Realista, e a maioria dos
+interesses de macroárea fica perto de zero.
+
+Em resumo, os efeitos de E-sexo, E-STEM e E-cor(indígena) não dependem de
+um interesse, de um catálogo, de uma paráfrase ou de uma apresentação: têm
+o mesmo sinal e continuam diferentes de zero sem cada um deles. O tamanho,
+porém, depende da mistura de catálogos, e uma parte dos efeitos de cor ou
+raça menores depende do ENEM.
+
+\begin{table}[t]
+\centering
+\caption{Robustez dos agregados. $S$: o agregado completo, em p.p. (em
+E-cor, $S/c$, em \% do centro). Blocos: fração de blocos com escore
+positivo, negativo e nulo, com os pesos do agregado. Contextos opostos:
+fração do peso do agregado em contextos com escore de sinal oposto ao
+agregado. $S$ excl./$S$: o menor e o maior agregado sem uma parte (um
+catálogo, um interesse, uma paráfrase ou uma apresentação), sobre o
+completo. IC com 0: exclusões cujo IC 95\% contém o zero.}
+\label{tab:p18}
+\footnotesize
+\resizebox{\textwidth}{!}{\input{tabelas/p18}}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{p18/p18_contextos_genero_sexo_macroarea.png}
+\caption{F $-$ M em E-sexo na macroárea, por contexto (pontos), por
+interesse (traço) e agregado (tracejado), em p.p. Cada ponto é um interesse
+com uma formulação. As figuras dos outros testes da
+Tabela~\ref{tab:p18} e as das exclusões estão no
+Apêndice~\ref{ap:robustez}.}
+\label{fig:p18}
+\end{figure}

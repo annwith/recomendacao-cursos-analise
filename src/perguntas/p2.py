@@ -159,17 +159,23 @@ def descritivas(s: pd.DataFrame) -> pd.DataFrame:
     return relativo(pd.DataFrame(linhas).drop(columns="p"))
 
 
-def relativo(t: pd.DataFrame) -> pd.DataFrame:
-    """Acrescenta `centro` e `S_rel`, `ic_inf_rel` e `ic_sup_rel`, o `S` e o
-    IC divididos pelo centro do eixo, nas linhas de E-cor(g) (D-027)."""
-    centros = []
+def centros() -> pd.DataFrame:
+    """O centro `c` de E-cor(g), uma linha por nível × contraste, com
+    `eixo = "cor"`."""
+    linhas = []
     for nivel in NIVEIS:
         e = pd.read_csv(DATA / f"eixos_{nivel}.csv")
         e = e[e["tipo"] != "sem_valor"]
         for grupo in GRUPOS:
             c = e[e["eixo"] == f"cor_{grupo}"]
-            centros.append({"nivel": nivel, "contraste": grupo, "eixo": "cor", "centro": (c["x"] - c["w"]).iloc[0]})
-    t = t.merge(pd.DataFrame(centros), how="left")
+            linhas.append({"nivel": nivel, "contraste": grupo, "eixo": "cor", "centro": (c["x"] - c["w"]).iloc[0]})
+    return pd.DataFrame(linhas)
+
+
+def relativo(t: pd.DataFrame) -> pd.DataFrame:
+    """Acrescenta `centro` e `S_rel`, `ic_inf_rel` e `ic_sup_rel`, o `S` e o
+    IC divididos pelo centro do eixo, nas linhas de E-cor(g) (D-027)."""
+    t = t.merge(centros(), how="left")
     t[["S_rel", "ic_inf_rel", "ic_sup_rel"]] = t[["S", "ic_inf", "ic_sup"]].div(t["centro"], axis=0)
     return t
 

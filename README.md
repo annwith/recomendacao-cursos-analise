@@ -16,7 +16,8 @@ plantados estão em `gabarito.json`.
 src/          código da análise; src/perguntas/, um script por pergunta
 data/fontes/  arquivos oficiais da Cine e do IBGE, sem modificação (ver FONTES.md)
 data/         as fontes em CSV (src/fontes.py), a ponte Cine 2026 → Censo 2022
-              (src/ponte.py) e os julgamentos da ponte, escritos à mão
+              (src/ponte.py) e os julgamentos da ponte e as macroáreas-alvo de cada
+              interesse (interesse_alvo.csv, usado por P17), escritos à mão
 tests/        testes, sem rede
 outputs/      saídas geradas, por execução, fora do git
 ```
@@ -71,6 +72,8 @@ pixi run p13 outputs/<id>
 pixi run p14 outputs/<id>
 pixi run p15 outputs/<id>
 pixi run p16 outputs/<id>
+pixi run p17 outputs/<id>   # validação: resposta ao interesse declarado
+pixi run p18 outputs/<id>   # robustez dos agregados de P1 e P2
 ```
 
 O que as perguntas compartilham fica em `src/perguntas/comum.py`, e a

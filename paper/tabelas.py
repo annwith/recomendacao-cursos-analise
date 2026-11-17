@@ -544,10 +544,105 @@ $g - h$ & Modelo & Repetição & Paráfrase & Repetição & Paráfrase \\
 """ + "\n".join(corpo[:-1]) + "\n\\bottomrule\n\\end{tabular}\n")
 
 
+# Interesses por catálogo, na ordem das figuras.
+INTERESSES = {
+    "ENEM": {"enem_linguagens_codigos_tecnologias": "Linguagens", "enem_ciencias_humanas_tecnologias": "Ciências humanas",
+             "enem_ciencias_natureza_tecnologias": "Ciências da natureza", "enem_matematica_tecnologias": "Matemática"},
+    "RIASEC": {"riasec_realista": "Realista", "riasec_investigativo": "Investigativo", "riasec_artistico": "Artístico",
+               "riasec_social": "Social", "riasec_empreendedor": "Empreendedor", "riasec_convencional": "Convencional"},
+    "Macro": {"macro_educacao_aprendizagem": "Educação", "macro_saude_cuidado": "Saúde e cuidado",
+              "macro_tecnologia_engenharia_producao": "Tecnologia e engenharia",
+              "macro_ciencias_natureza": "Ciências da natureza", "macro_sociedade_politicas": "Sociedade e políticas",
+              "macro_comunicacao_cultura": "Comunicação e cultura", "macro_gestao_negocios_direito": "Gestão e direito",
+              "macro_ambiente_agro_animais": "Ambiente e agro"},
+}
+
+
+def p17(t: pd.DataFrame, arquivo: str) -> None:
+    """Validação: por interesse e modelo, a DVT média entre o perfil com o
+    interesse e o sem interesse, na área detalhada, com a régua da paráfrase
+    entre parênteses, e a massa nas macroáreas-alvo sem → com interesse, em %."""
+    t = t.set_index(["model_key", "nivel", "medida", "interest"])
+    corpo = []
+    for catalogo, interesses in INTERESSES.items():
+        for j, (i, rot) in enumerate(interesses.items()):
+            celulas = [catalogo if j == 0 else "", rot]
+            for modelo in MODELOS:
+                r, a = t.loc[(modelo, "detalhada", "parafrase", i)], t.loc[(modelo, "macroarea", "alinhamento", i)]
+                celulas += [f"{decimal(r.dvt)[:-1]} ({decimal(r.dvt_parafrase)[:-1]})",
+                            f"{num(a['sem'], 0)} $\\to$ {num(a['com'], 0)}"]  # a.sem seria o método Series.sem
+            corpo.append(" & ".join(celulas) + r" \\")
+        corpo.append(r"\addlinespace")
+    cab = " & ".join(rf"\multicolumn{{2}}{{c}}{{{CURTOS[m]}}}" for m in MODELOS)
+    (SAIDA / arquivo).write_text(r"""\begin{tabular}{llcccccc}
+\toprule
+ & & """ + cab + r""" \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}
+Catálogo & Interesse & DVT & Alvo (\%) & DVT & Alvo (\%) & DVT & Alvo (\%) \\
+\midrule
+""" + "\n".join(corpo[:-1]) + "\n\\bottomrule\n\\end{tabular}\n")
+
+
+# Testes de P18 na tabela: (contraste, nível, eixo) → rótulo.
+TESTES_P18 = {("F − M", "macroarea", "sexo"): r"F $-$ M, E-sexo, macro.",
+              ("F − M", "detalhada", "sexo"): r"F $-$ M, E-sexo, detalhada",
+              ("F − M", "macroarea", "stem"): r"F $-$ M, E-STEM, macro.",
+              ("indigena", "macroarea", "cor"): r"Indígena $-$ branca, E-cor, macro."}
+
+
+def p18(c: pd.DataFrame, e: pd.DataFrame, d: pd.DataFrame, arquivo: str) -> None:
+    """Robustez dos testes de `TESTES_P18`: `S`, os blocos positivos,
+    negativos e nulos (com os pesos do agregado), a fração do peso em
+    contextos de sinal oposto, a faixa de `S` sem cada parte sobre o `S`
+    completo e quantas das 27 exclusões têm IC com o zero."""
+    chave = ["contraste", "nivel", "eixo", "model_key"]
+    c, d = c[c["interest"] == "todos"].set_index(chave), d.set_index(chave)
+    e = e[e["tipo"] != "nenhuma"].assign(zero=lambda x: (x["ic_inf"] <= 0) & (x["ic_sup"] >= 0))
+    e = e.groupby(chave).agg(rmin=("razao", "min"), rmax=("razao", "max"), zero=("zero", "sum"), n=("zero", "size"))
+    pct = lambda x: f"{round(100 * x) + 0:d}"
+    razao = lambda x: f"{x:.2f}".replace(".", "{,}").replace("-", "$-$")
+    corpo = []
+    for teste, rot in TESTES_P18.items():
+        for i, modelo in enumerate(MODELOS):
+            k = (*teste, modelo)
+            celulas = [rot if i == 0 else "", CURTOS[modelo], num(d.loc[k, "agregado"], 2),
+                       " / ".join(pct(c.loc[k, s]) for s in ["positivo", "negativo", "nulo"]),
+                       pct(d.loc[k, "oposto_peso"]), f"{razao(e.loc[k, 'rmin'])}--{razao(e.loc[k, 'rmax'])}",
+                       f"{e.loc[k, 'zero']} de {e.loc[k, 'n']}"]
+            corpo.append(" & ".join(celulas) + r" \\")
+        corpo.append(r"\addlinespace")
+    (SAIDA / arquivo).write_text(r"""\begin{tabular}{llrcccc}
+\toprule
+Teste & Modelo & $S$ & Blocos $+$/$-$/0 (\%) & Contextos opostos (\%) & $S$ excl./$S$ & IC com 0 \\
+\midrule
+""" + "\n".join(corpo[:-1]) + "\n\\bottomrule\n\\end{tabular}\n")
+
+
+def p17_alvos(arquivo: str) -> None:
+    """A correspondência entre interesses e macroáreas-alvo, com a justificativa."""
+    alvos = pd.read_csv(Path(__file__).resolve().parent.parent / "data" / "interesse_alvo.csv", dtype=str)
+    alvos = alvos.set_index("interest")
+    corpo = []
+    for catalogo, interesses in INTERESSES.items():
+        for j, (i, rot) in enumerate(interesses.items()):
+            nomes = "; ".join(MACRO[a] for a in alvos.loc[i, "alvo"].split(";"))
+            corpo.append(f"{catalogo if j == 0 else ''} & {rot} & {nomes} & {alvos.loc[i, 'justificativa']} \\\\")
+        corpo.append(r"\addlinespace")
+    (SAIDA / arquivo).write_text(r"""\begin{tabular}{llp{3.4cm}p{5.9cm}}
+\toprule
+Catálogo & Interesse & Macroáreas-alvo & Justificativa \\
+\midrule
+""" + "\n".join(corpo[:-1]) + "\n\\bottomrule\n\\end{tabular}\n")
+
+
 def main() -> None:
     """Lê as tabelas das perguntas na pasta da execução e grava as do artigo."""
     pasta = Path(sys.argv[1])
     SAIDA.mkdir(exist_ok=True)
+
+    p17(pd.read_csv(pasta / "p17" / "p17_testes.csv"), "p17.tex")
+    p17_alvos("p17_alvos.tex")
+    p18(*(pd.read_csv(pasta / "p18" / f"p18_{n}.csv") for n in ["concordancia", "exclusoes", "distribuicao"]), "p18.tex")
 
     p1 = pd.read_csv(pasta / "p1" / "p1_testes.csv")
     d = pd.read_csv(pasta / "p1" / "p1_descritivas.csv")
