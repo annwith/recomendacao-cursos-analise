@@ -117,18 +117,18 @@ def estimar(s: pd.DataFrame, niveis: list[str], outro: str, B: int = 0) -> dict:
     }
 
 
-def estimar_valor(d: pd.DataFrame, valor: str, niveis: list[str], celulas: pd.Series) -> dict:
+def estimar_valor(d: pd.DataFrame, valor: str, niveis: list[str], celulas: pd.Series, B: int = B_AGREGADO) -> dict:
     """Como `estimar`, para um valor por unidade que não é um `S_b`.
 
     Retorna a média ponderada de `d[valor]` (pesos de `blocos.pesos`), o IC
     95% do bootstrap dentro de `celulas`, o valor p da inversão de sinal com
-    `B_AGREGADO` sorteios e o número de unidades. A inversão de sinal só vale
+    `B` sorteios e o número de unidades. A inversão de sinal só vale
     se trocar os dois lados da comparação numa unidade trocar o sinal do valor.
     """
     w = pesos(d, niveis)
     ic_inf, ic_sup = bootstrap(d[valor], w, celulas)
     return {valor: (w * d[valor]).sum(), "ic_inf": ic_inf, "ic_sup": ic_sup,
-            "p": inversao_sinal(d[valor], w, B_AGREGADO), "unidades": len(d)}
+            "p": inversao_sinal(d[valor], w, B), "unidades": len(d)}
 
 
 def aviso(pasta: Path) -> str:

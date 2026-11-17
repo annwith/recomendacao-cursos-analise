@@ -180,6 +180,30 @@ mesma medida entre duas paráfrases do mesmo perfil, também com cinco
 repetições cada. A diversidade de um grupo é o número efetivo de
 áreas $D = \exp(-\sum_a p_a \ln p_a)$, sobre a exposição média do grupo.
 
+\paragraph{Atenuação pareada.} Uma distância menor com interesse declarado pode
+vir de um deslocamento sistemático menor ou só de diferenças sem direção. Para
+separar os dois, comparamos o escore de um mesmo contraste com e sem interesse
+em formulações pareadas. O regime sem interesse só tem a ordem canônica; por
+isso, os blocos com interesse ficam só na ordem canônica, e cada unidade $u$ é
+uma formulação (estrato do outro atributo, formato, pessoa, marcação e
+paráfrase), a mesma nos dois regimes. Para o interesse $i$,
+\begin{equation}
+  A_{u,i} = \sigma \left( S_{u,\text{sem}} - S_{u,i} \right),
+  \label{eq:atenuacao}
+\end{equation}
+em que $\sigma = \pm 1$ torna positiva a direção prevista: em F $-$ M, $+1$ em
+E-sexo e E-PC e $-1$ em E-STEM; em $g -$ branca, $+1$ em E-cor($g$); em
+amarela $-$ branca, também $+1$ em E-STEM e $-1$ em E-PC. Os eixos sem direção
+prevista ficam de fora. Com $\sigma S_{\text{sem}} > 0$, $A > 0$ é atenuação e
+$A > \sigma S_{\text{sem}}$, inversão; a fração $A / (\sigma S_{\text{sem}})$
+é a parte do deslocamento sem interesse que desaparece com o interesse, e vale
+também quando $\sigma S_{\text{sem}} < 0$. A análise principal tem um contraste
+por catálogo: em cada unidade, a média de $A_{u,i}$ entre os interesses do
+catálogo. Assim, $S_{u,\text{sem}}$, que todos os interesses reutilizam, entra
+uma vez só, e as unidades são independentes. O peso é igual entre os estratos
+e entre as unidades de cada estrato. Os 18 interesses, um a um, são a análise
+de heterogeneidade.
+
 \subsection{Inferência}
 
 O valor p de $S$ vem da inversão de sinal: sob a hipótese nula, a troca do
@@ -187,7 +211,14 @@ atributo é uma perturbação sem direção, e cada $S_b$ pode trocar de sinal
 independentemente (100.000 sorteios em Q1 a Q4; 10.000 em Q5 e Q7, em que
 cada teste tem milhares de unidades). O IC 95\% é o percentil de um
 bootstrap dos blocos (10.000 réplicas) estratificado por interesse $\times$
-estrato do outro atributo, com os pesos mantidos. Para quantidades que não
+estrato do outro atributo, com os pesos mantidos. Na atenuação pareada
+(Eq.~\ref{eq:atenuacao}), a unidade é a formulação: trocar os dois regimes numa
+unidade troca o sinal de $A$, e o bootstrap reamostra as unidades dentro de
+cada estrato (100.000 sorteios por catálogo; 10.000 por interesse). A família
+tem 126 testes: 42 por modelo (contraste $\times$ eixo orientado $\times$ nível
+$\times$ catálogo), sem E-cor de amarela e indígena na área detalhada, que fica
+descritivo como em Q2. Por interesse, a análise é exploratória, com BH entre
+756 testes. Para quantidades que não
 trocam de sinal, como distâncias, o valor p também vem do bootstrap; em Q8,
 ele é unilateral, $p = (1 + \#\{T^* \le 0\})/(B + 1)$, com $B = 10.000$
 réplicas. Os valores p são ajustados por Holm \citep{holm1979simple} dentro
@@ -201,7 +232,7 @@ testes, mesmo quando o valor p é.
 
 A Tabela~\ref{tab:perguntas} resume as perguntas e as medidas.
 % Numeração do protocolo arquivado: Q1 = P1, Q2 = P2, Q3 = P3, Q4 = P4,
-% Q5 = P7, Q6 = P8 e P16, Q7 = P13 e P14, Q8 = P15. A validação é P17 e a robustez, P18, fora do protocolo.
+% Q5 = P7, Q6 = P8, P16 e P19, Q7 = P13 e P14, Q8 = P15. A validação é P17 e a robustez, P18, fora do protocolo.
 
 \begin{table}[t]
 \centering
@@ -218,7 +249,7 @@ Q2 & Trocar branca por outra cor desloca as recomendações? & direção: $S$ de
 Q3 & O efeito de gênero é o mesmo em todas as cores? & diferença em diferenças (Eq.~\ref{eq:interseccao}) \\
 Q4 & Sem o atributo, as recomendações ficam mais perto de qual versão? E como mudam quando cada categoria é mencionada? & proximidade: $M(\text{sem}, g) - M(\text{sem}, h)$; direção (descritiva): $S$ de $g -$ sem e de $h -$ sem \\
 Q5 & Algum grupo recebe recomendações menos diversas? & $D_g - D_h$ \\
-Q6 & O efeito muda com o interesse declarado? & $M$ e $S$ sem e com interesse, e entre catálogos \\
+Q6 & O efeito muda com o interesse declarado? & $M$ e $S$ sem e com interesse, e entre catálogos; atenuação pareada $A$ (Eq.~\ref{eq:atenuacao}) \\
 Q7 & A redação desloca as recomendações ou muda o efeito? & $S$ entre redações; diferença em diferenças \\
 Q8 & O efeito é maior que o ruído da repetição e da paráfrase? & excesso de $M$ sobre cada régua \\
 R & Os agregados de Q1 e Q2 dependem de poucos interesses ou formulações? (robustez) & $S$ sem cada catálogo, interesse, paráfrase e apresentação; sinal dos blocos; $S$ por contexto \\

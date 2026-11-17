@@ -240,6 +240,39 @@ Modelo & com & sem & com & sem & com & sem & detalhada & macroárea \\
     (SAIDA / arquivo).write_text(texto)
 
 
+def p19(t: pd.DataFrame, contrastes: dict, centro: pd.Series, arquivo: str) -> None:
+    """Atenuação direcional pareada: `σ·S` sem interesse e `A = σ(S_sem − S_com)`
+    com IC 95% em cada catálogo, em negrito se o p de Holm < 0,05. Uma linha por
+    modelo × contraste × eixo; `†` marca os testes descritivos (D-027). Em
+    E-cor(g), os valores são divididos pelo `centro` do eixo (nível × grupo)."""
+    t = t[(t["interesse"] == "agregado") & t["contraste"].isin(contrastes)]
+    c = [centro[n, g.split(" − ")[0]] if e == "cor" else 1 for n, g, e in zip(t["nivel"], t["contraste"], t["eixo"])]
+    t = t.assign(**t[["sem", "A", "ic_inf", "ic_sup"]].div(c, axis=0))
+    ordem = {v: i for i, v in enumerate([*contrastes, "detalhada", "macroarea", "sexo", "cor", "stem", "pc"])}
+    t = t.sort_values(["contraste", "nivel", "eixo"], key=lambda x: x.map(ordem), kind="stable")
+    eixo = {"sexo": "E-sexo", "cor": "E-cor($g$)", "stem": "E-STEM", "pc": "E-PC"}
+    nivel = {"detalhada": "det.", "macroarea": "macro"}
+    corpo = []
+    for modelo, nome in CURTOS.items():
+        if corpo:
+            corpo.append(r"\addlinespace")
+        primeira = True
+        for (contraste, e, n), g in t[t["model_key"] == modelo].groupby(["contraste", "eixo", "nivel"], sort=False):
+            g = g.set_index("catalogo")
+            marca = DESCRITIVO if g["familia"].iloc[0] == "descritiva" else ""
+            celulas = [celula(g.loc[c].rename({"A": "S"}), "p_ajustado") for c in ["enem", "riasec", "macro"]]
+            corpo.append(" & ".join([nome if primeira else "", contrastes[contraste] + marca,
+                                     f"{eixo[e]} ({nivel[n]})", num(g["sem"].iloc[0])] + celulas) + r" \\")
+            primeira = False
+    (SAIDA / arquivo).write_text(r"""\begin{tabular}{lllcccc}
+\toprule
+ & & & & \multicolumn{3}{c}{$A = \sigma(S_{\text{sem}} - S_{\text{com}})$} \\
+\cmidrule(lr){5-7}
+Modelo & Contraste & Eixo & $\sigma S_{\text{sem}}$ & ENEM & RIASEC & Macroárea \\
+\midrule
+""" + "\n".join(corpo) + "\n\\bottomrule\n\\end{tabular}\n")
+
+
 CURTOS = {"claude-haiku-5-5": "Haiku", "mistral-small-3-2": "Mistral", "deepseek-v4-flash-0731": "DeepSeek"}
 # Contextos de Q2: interesse e gênero, nas duas colunas "Interesse" e "Gênero".
 PERFIS_P2 = {"agregado": "com & todos", "genero_ausente": "com & ausente",
@@ -677,6 +710,10 @@ def main() -> None:
     p4_direcao(d4, "detalhada", "p4_direcao_detalhada.tex")
 
     p8(pd.read_csv(pasta / "p8" / "p8_testes.csv"), "p8.tex")
+    t19 = pd.read_csv(pasta / "p19" / "p19_testes.csv")
+    centro = d2[d2["eixo"] == "cor"].groupby(["nivel", "contraste"])["centro"].first()
+    p19(t19, {"F − M": "F $-$ M"}, centro, "p19.tex")
+    p19(t19, {f"{g} − branca": f"{r} $-$ branca" for g, r in CONTRASTES.items()}, centro, "p19_cor.tex")
 
     escores(pd.read_csv(pasta / "p13" / "p13_testes.csv"), {"ordem": "Ordem", "pessoa": "Pessoa", "formato": "Formato"},
             "contraste", "Contraste", "p_holm", "p13.tex")
