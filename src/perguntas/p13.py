@@ -27,8 +27,8 @@ Passos:
    catálogo e entre as unidades de cada interesse, com as versões
    demográficas juntas. O regime sem interesse fica fora: não tem ordem.
 4. Trocar A e B troca o sinal de `S_b`: inversão de sinal, com B = 10.000
-   (ver `B`), e bootstrap por interesse (`comum.estimar`). A família de P13: Holm entre 3 contrastes × 3
-   eixos × 2 níveis de análise × modelos.
+   (ver `B`), e bootstrap por interesse (`comum.estimar`). A família de P13: Holm entre 3 contrastes × 5
+   eixos × níveis (E-STEM só na macroárea, D-026) × modelos.
 
 Tabelas:
 
@@ -53,8 +53,8 @@ from inferencia import holm
 from p1 import EIXOS
 from p12 import formato
 
-# Trocas de sinal por teste. Com 8 modelos, a família tem 144 testes, e o primeiro passo do Holm
-# pede p < 0,05/144 ≈ 3,5 × 10⁻⁴; o menor p com B = 10.000 é 10⁻⁴. B = 100.000, como em P1 e P2,
+# Trocas de sinal por teste. Com 8 modelos, a família tem 120 testes, e o primeiro passo do Holm
+# pede p < 0,05/120 ≈ 4,2 × 10⁻⁴; o menor p com B = 10.000 é 10⁻⁴. B = 100.000, como em P1 e P2,
 # levaria mais de 10 minutos, porque a ordem e a pessoa têm milhares de pares por teste.
 B = 10_000
 CONTRASTES = pd.Series({"ordem": "invertida − canônica", "pessoa": "3ª − 1ª", "formato": "formulário − narrativa"},
@@ -73,7 +73,7 @@ def escores(respostas: pd.DataFrame, Y: dict) -> pd.DataFrame:
     for contraste, b in blocos.items():
         b = b[b["interest_catalog"] != "absent"]
         for nivel in NIVEIS:
-            for eixo in EIXOS.index:
+            for eixo in EIXOS.index.drop("stem") if nivel == "detalhada" else EIXOS.index:  # D-026
                 s = escores_eixo(b, Y[nivel], nivel, eixo).assign(contraste=contraste, eixo=eixo)
                 if contraste == "formato":  # a unidade é a célula, com a média dos seus pares
                     s = s.groupby(CELULA + ["model_key", "nivel", "contraste", "eixo"], as_index=False)[["s", "dE"]].mean()
