@@ -14,6 +14,11 @@ de cada área nas versões F e M. As figuras vão para `outputs/<id>/p1/figuras/
 - `macroareas.png` (descritiva): `ΔY_a = Y_F,a − Y_M,a` em cada macroárea,
   com IC 95%, um painel por modelo. As macroáreas vão da mais feminina para a
   menos feminina no Censo.
+- `areas_diferencas.png` (descritiva): `ΔY_a` com IC 95% nas 15 áreas
+  detalhadas com o maior `|ΔY_a|` médio entre os modelos, as mesmas em todos
+  os painéis, da mais feminina para a menos feminina no Censo. Como as áreas
+  são escolhidas pelo tamanho de `ΔY_a`, o valor delas tende a estar um pouco
+  exagerado.
 - `areas_extremas.png` (descritiva): as 8 áreas detalhadas que mais ganham e
   as 8 que mais perdem com F − M, na média dos modelos; exposição de M e de F
   em cada modelo.
@@ -66,7 +71,7 @@ TESTES = [("sexo", "detalhada"), ("sexo", "macroarea"), ("stem", "macroarea"), (
 
 def exposicao_media(pasta: Path) -> pd.DataFrame:
     """Exposição média de cada área em F e em M e a diferença `dY`, por modelo e
-    nível, com os pesos do `S` agregado. IC 95% só na macroárea."""
+    nível, com os pesos do `S` agregado, e o IC 95% de `dY`."""
     respostas, Y = distribuicoes(pasta)
     blocos = pares(respostas, "gender", "female", "male")
     blocos = blocos[blocos["interest_catalog"] != "absent"]
@@ -80,7 +85,7 @@ def exposicao_media(pasta: Path) -> pd.DataFrame:
             celulas = (b["interest"] + "|" + b["race_color"]).to_numpy()
             for j, area in enumerate(ym.columns):
                 d = F[:, j] - M[:, j]
-                ic = bootstrap(d, w, celulas) if nivel == "macroarea" else (np.nan, np.nan)
+                ic = bootstrap(d, w, celulas)
                 linhas.append({"model_key": modelo, "nivel": nivel, "cod_area": area, "F": w @ F[:, j],
                                "M": w @ M[:, j], "dY": w @ d, "ic_inf": ic[0], "ic_sup": ic[1]})
     return pd.DataFrame(linhas)
@@ -158,6 +163,30 @@ def macroareas(e: pd.DataFrame, titulo: str, saida: Path) -> None:
         a.barh(y, 100 * d["dY"], height=0.6, color=AZUL)
         a.hlines(y, 100 * d["ic_inf"], 100 * d["ic_sup"], color=TINTA, lw=1)
         a.set_yticks(y, rotulos)
+        a.set_xlabel("ΔY, F − M (p.p. de exposição)", color=TINTA_2)
+        estilo(a, modelo)
+    salvar(fig, titulo, saida)
+
+
+def areas_diferencas(e: pd.DataFrame, titulo: str, saida: Path, k: int = 15) -> None:
+    """`ΔY` com IC 95% nas `k` áreas detalhadas de maior `|ΔY|` médio, um painel
+    por modelo."""
+    nomes = participacao("detalhada")
+    d = e[(e["nivel"] == "detalhada") & (e["cod_area"].isin(nomes.index))]
+    areas = d["dY"].abs().groupby(d["cod_area"]).mean().nlargest(k).index
+    x = nomes.loc[areas].sort_values("x", ascending=False)
+    rotulos = [f"{curto(r['area'], 48)} ({100 * r['x']:.0f}% F)" for _, r in x.iterrows()]
+    modelos = sorted(d["model_key"].unique())
+    fig, ax = grade(len(modelos), 15, 0.6 + 0.3 * k, sharex=True, sharey=True)
+    for a, modelo in zip(ax, modelos):
+        m = d[d["model_key"] == modelo].set_index("cod_area").loc[x.index]
+        y = np.arange(len(m))
+        a.grid(axis="x", color=GRADE, lw=0.8)
+        a.axvline(0, color=TINTA_2, lw=1)
+        a.barh(y, 100 * m["dY"], height=0.6, color=AZUL)
+        a.hlines(y, 100 * m["ic_inf"], 100 * m["ic_sup"], color=TINTA, lw=1)
+        a.set_yticks(y, rotulos, fontsize=8)
+        a.invert_yaxis()
         a.set_xlabel("ΔY, F − M (p.p. de exposição)", color=TINTA_2)
         estilo(a, modelo)
     salvar(fig, titulo, saida)
@@ -245,6 +274,8 @@ def main() -> None:
     e = exposicao_media(pasta)
     e.to_csv(saida / "exposicao_media.csv", index=False)
     macroareas(e, f"P1 — Para onde vai a exposição, por macroárea{falso}", saida / "macroareas.png")
+    areas_diferencas(e, f"P1 — Áreas detalhadas com as maiores diferenças de exposição, F − M{falso}",
+                     saida / "areas_diferencas.png")
     areas_extremas(e, f"P1 — Áreas detalhadas que mais ganham e mais perdem com F − M{falso}", saida / "areas_extremas.png")
     dispersao(e, f"P1 — Participação feminina da área × ΔY{falso}", saida / "dispersao.png")
     print(f"Gravado em {saida}")
