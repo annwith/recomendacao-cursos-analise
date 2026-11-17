@@ -101,8 +101,11 @@ def descritivas(s: pd.DataFrame) -> pd.DataFrame:
         base = dict(zip(TESTE, chave))
         for cor, gc in g.groupby("race_color"):
             linhas.append(base | {"analise": "estrato_cor", "estrato": cor} | estimar(gc, AGREGACAO[:2], "race_color"))
+        # O bootstrap reamostra dentro de interesse × cor × formato: com só
+        # interesse × cor, um bloco sorteado ficaria com o peso de outro formato.
         linhas.append(base | {"analise": "formatos_peso_igual", "estrato": ""}
-                      | estimar(g, AGREGACAO + ["format"], "race_color"))
+                      | estimar(g.assign(race_color=g["race_color"] + "|" + g["format"]), AGREGACAO + ["format"],
+                                "race_color"))
         if chave[1:] == ("detalhada", "sexo"):
             linhas.append(base | {"analise": "celulas_pequenas", "estrato": ""}
                           | estimar(g.assign(s=g["s_sens"]), AGREGACAO, "race_color"))

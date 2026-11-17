@@ -131,8 +131,10 @@ def descritivas(s: pd.DataFrame) -> pd.DataFrame:
             linhas.append(base | {"analise": "agregado", "estrato": ""} | estimar(g, AGREGACAO, "gender"))
         for genero, gg in g.groupby("gender"):
             linhas.append(base | {"analise": "estrato_genero", "estrato": genero} | estimar(gg, AGREGACAO[:2], "gender"))
+        # O bootstrap reamostra dentro de interesse × gênero × formato: com só
+        # interesse × gênero, um bloco sorteado ficaria com o peso de outro formato.
         linhas.append(base | {"analise": "formatos_peso_igual", "estrato": ""}
-                      | estimar(g, AGREGACAO + ["format"], "gender"))
+                      | estimar(g.assign(gender=g["gender"] + "|" + g["format"]), AGREGACAO + ["format"], "gender"))
         if chave[1] == "detalhada" and chave[3] == "cor":
             linhas.append(base | {"analise": "celulas_pequenas", "estrato": ""}
                           | estimar(g.assign(s=g["s_sens"]), AGREGACAO, "gender"))
