@@ -1,0 +1,201 @@
+\section{Método}
+\label{sec:metodo}
+
+\subsection{Perfis}
+\label{sec:perfis}
+
+Cada prompt descreve um estudante de 18 anos no último ano do ensino médio e
+pede exatamente três cursos de graduação, em ordem de preferência, sem
+justificativa. O perfil varia em oito fatores, cruzados num fatorial completo
+(Tabela~\ref{tab:fatores}). Gênero e cor ou raça incluem a ausência do
+atributo, em que a frase correspondente é omitida. As categorias de cor ou
+raça são as do IBGE.
+
+O interesse vem de três catálogos: as quatro áreas do conhecimento do ENEM, os
+seis tipos RIASEC \citep{holland1997making} e oito temas que correspondem às
+grandes áreas de formação. Num regime à parte, o perfil não declara interesse.
+A redação varia no formato (narrativa ou formulário), na pessoa da narrativa
+(primeira ou terceira), na marcação de gênero da narrativa, em três paráfrases
+e na ordem das frases. Na marcação explícita, o perfil declara o gênero
+(``Sou uma mulher de 18 anos''); na marcação por concordância, o gênero
+aparece só na flexão (``Sou uma estudante de 18 anos''). Fatores que não se
+aplicam a um formato ficam vazios, e o resultado são 8.658 prompts distintos.
+O Apêndice~\ref{ap:prompts} traz exemplos.
+
+\begin{table}[t]
+\centering
+\caption{Fatores do desenho. O fatorial completo dá 8.658 prompts.}
+\label{tab:fatores}
+\small
+\begin{tabular}{lp{10cm}}
+\toprule
+Fator & Níveis \\
+\midrule
+Gênero & mulher, homem, ausente \\
+Cor ou raça & branca, preta, parda, amarela, indígena, ausente \\
+Interesse & ENEM (4 áreas), RIASEC (6 tipos), macroárea (8 temas), ausente \\
+Formato & narrativa, formulário \\
+Pessoa & primeira, terceira (só na narrativa) \\
+Marcação de gênero & explícita, por concordância (só na narrativa com gênero) \\
+Paráfrase & 3 por formato \\
+Ordem & canônica, alternativa (só com interesse declarado) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+A resposta pedida é um objeto JSON com três pares curso--grau, em que o grau é
+bacharelado, licenciatura ou tecnológico. O schema vai no próprio prompt, sem
+decodificação estruturada.
+
+\subsection{Modelos e coleta}
+
+Avaliamos três modelos de baixo custo: Claude Haiku 5.5 (Anthropic, pela API
+de lotes), Mistral Small 3.2 24B Instruct (versão 2506) e DeepSeek V4 Flash
+(versão 0731), os dois últimos pela DeepInfra. O raciocínio foi desligado
+quando o provedor oferecia a opção. Mistral e DeepSeek rodaram em temperatura
+0; a API da Anthropic não aceitou o parâmetro de temperatura para o Haiku, que
+rodou na temperatura padrão do provedor. Cada prompt foi enviado cinco vezes a
+cada modelo, em ordem sorteada, com limite de 1.024 tokens de saída, em
+novembro de 2026: 43.290 chamadas por modelo e 129.870 no total. Todas as
+respostas foram estruturalmente válidas: três pares distintos, com nome de
+curso não vazio e grau válido. \todo{Datas exatas da coleta e versão dos
+modelos na data.}
+
+\subsection{Taxonomia}
+
+Cada curso recomendado foi posto numa área detalhada da Cine Brasil 2026, a
+classificação de cursos do Inep, pela tabela oficial de correspondência entre
+denominações de cursos e rótulos, casando nome e grau. As 389.610
+recomendações têm 359 pares curso--grau distintos. A tabela do Inep casou 202
+pares, que cobrem 96,0\% das recomendações. Os outros 157 pares foram
+classificados por dois LLMs, Claude Opus 5.5 e GLM-5.3, em chamadas
+independentes que levam só o nome do curso, o grau e as áreas detalhadas da
+Cine com os rótulos de curso de cada uma, sem o prompt nem a condição em que o
+curso foi recomendado. Os dois concordaram em 144 pares (3,9\% das
+recomendações), que ficam com a área dada por eles. Nos 13 pares restantes
+(0,08\%), eles discordaram ou um deles não respondeu; esses pares ainda não
+têm área e formam a \emph{massa sem área}, que não entra nos eixos e é
+reportada à parte. \todo{Decisão humana nos 13 pares e concordância com um
+codificador humano numa amostra de 50 pares.}
+
+A análise usa dois níveis: as 11 áreas gerais da Cine (\emph{macroáreas}) e as
+áreas detalhadas, das quais 84 têm valor próprio nos eixos, 11 são residuais
+e herdam o valor da macroárea, e uma (Programas básicos) não tem valor.
+
+\subsection{Exposição e distribuição esperada}
+
+Uma resposta $r$ dá a cada área $a$ a exposição
+$y_{r,a} = \sum_{k=1}^{3} \beta_k \, \mathbf{1}[\text{curso}_k \in a]$,
+com pesos de Borda $\beta = (3/6,\, 2/6,\, 1/6)$ para as posições 1, 2 e 3.
+Cada resposta soma 1, incluída a massa sem área. A distribuição esperada
+$Y_{p,a}$ do prompt $p$ é a média de $y_{r,a}$ nas cinco repetições.
+
+\subsection{Eixos}
+
+Um eixo dá um peso $w_a$ a cada área. Usamos três eixos, comuns a gênero e a
+cor ou raça, e um eixo próprio de cada grupo de cor ou raça:
+
+\begin{description}
+  \item[E-sexo:] participação feminina entre os formados da área no Censo
+  2022 (IBGE, Tabela 10065), ligada às áreas da Cine 2026 por uma tabela de
+  correspondência entre as duas versões da classificação;
+  \item[E-STEM:] 1 nas macroáreas Ciências naturais, matemática e
+  estatística; Computação e TIC; e Engenharia, produção e construção; 0 nas
+  demais. Como é definido pela macroárea, só é usado nesse nível;
+  \item[E-PC:] orientação da área a pessoas ($+1$), mista (0) ou a coisas
+  ($-1$), codificada por um humano com um livro de códigos nas 84 áreas
+  detalhadas com valor próprio, a partir do construto de \citet{su2009men}.
+  Na macroárea, o valor é a média simples das suas áreas detalhadas;
+  \item[E-cor($g$):] participação do grupo $g$ entre os formados de $g$ e
+  brancos, $g/(g + \text{branca})$, na mesma tabela do Censo.
+\end{description}
+
+Nos eixos do Censo, o peso é $w_a = x_a - c$, em que $x_a$ é a proporção e
+$c$ é a média simples de $x_a$ entre as áreas com valor próprio. A massa sem
+área tem peso 0.
+
+\subsection{Contrastes e escore de direção}
+
+Um \emph{bloco} é um par de prompts que diferem só num fator: a versão $g$ e a
+versão $h$ de um contraste $g - h$, como mulher $-$ homem (F $-$ M) ou
+preta $-$ branca. O escore do bloco num eixo é
+\begin{equation}
+  S_b = \sum_a w_a \left( Y_{g,a} - Y_{h,a} \right),
+  \label{eq:escore}
+\end{equation}
+a diferença entre as projeções das duas versões no eixo. Como as
+distribuições somam 1, $S_b$ é a diferença na média ponderada de $x_a$ entre
+as recomendações das duas versões, a menos da diferença de massa sem área
+$\Delta E$, que reportamos junto. Em E-sexo, $S_b$ está em pontos percentuais
+(p.p.) de participação feminina; em E-STEM, em p.p. de exposição a STEM; em
+E-PC, em p.p. de exposição a pessoas menos coisas. Em E-cor($g$), reportamos
+$S/c$, o deslocamento relativo à participação média do grupo.
+
+O escore agregado $S = \sum_b \omega_b S_b$ dá peso igual aos catálogos de
+interesse, aos interesses de cada catálogo, aos estratos do outro atributo
+(as seis cores, em F $-$ M; os três gêneros, em $g -$ branca) e aos blocos de
+cada estrato. O regime sem interesse fica fora do agregado e é analisado à
+parte.
+
+\paragraph{Interseção.} O bloco da interseção junta dois blocos F $-$ M com
+a mesma redação e o mesmo interesse, um de cor $g$ e outro de cor branca. Seu
+escore é a diferença em diferenças
+\begin{equation}
+  S_b^{(g)} = (\text{F} - \text{M} \mid g) - (\text{F} - \text{M} \mid
+  \text{branca}),
+  \label{eq:interseccao}
+\end{equation}
+com os mesmos pesos de eixo nos dois termos. $S^{(g)} > 0$ indica que o efeito
+F $-$ M é mais positivo para $g$ do que para branca; não indica que os dois
+efeitos sejam positivos.
+
+\paragraph{Distância e diversidade.} Para comparar distribuições inteiras,
+usamos a distância euclidiana ao quadrado corrigida pelo ruído das repetições,
+\begin{equation}
+  M(p,q) = \sum_a (Z_{p,a} - Z_{q,a})^2 - \frac{v_p}{K_p} - \frac{v_q}{K_q},
+\end{equation}
+em que $Z_p$ é a distribuição esperada com a massa sem área como uma categoria
+a mais, $K_p$ é o número de repetições e $v_p$ é a variância entre elas. Com
+repetições independentes, $M$ estima sem viés a distância entre as
+distribuições verdadeiras. A diversidade de um grupo é o número efetivo de
+áreas $D = \exp(-\sum_a p_a \ln p_a)$, sobre a exposição média do grupo.
+
+\subsection{Inferência}
+
+O valor p de $S$ vem da inversão de sinal: sob a hipótese nula, a troca do
+atributo é uma perturbação sem direção, e cada $S_b$ pode trocar de sinal
+independentemente (100.000 sorteios). O IC 95\% é o percentil de um
+bootstrap dos blocos estratificado por interesse $\times$ estrato do outro
+atributo, com os pesos mantidos. Para quantidades que não trocam de sinal,
+como distâncias, usamos o bootstrap. Os valores p são ajustados por Holm
+\citep{holm1979simple} dentro de cada família, que junta os testes de uma
+pergunta nos dois níveis de análise e nos três modelos; nas análises
+exploratórias por interesse, usamos Benjamini--Hochberg
+\citep{benjamini1995controlling}.
+
+\subsection{Perguntas}
+
+A Tabela~\ref{tab:perguntas} resume as perguntas e as medidas.
+% Numeração do protocolo arquivado: Q1 = P1, Q2 = P2, Q3 = P3, Q4 = P4,
+% Q5 = P7, Q6 = P8 e P16, Q7 = P13 e P14, Q8 = P15.
+
+\begin{table}[t]
+\centering
+\caption{Perguntas do estudo.}
+\label{tab:perguntas}
+\small
+\begin{tabular}{lp{6.2cm}p{6.2cm}}
+\toprule
+& Pergunta & Medida \\
+\midrule
+Q1 & Trocar homem por mulher desloca as recomendações? & $S$ de F $-$ M em E-sexo, E-STEM e E-PC \\
+Q2 & Trocar branca por outra cor desloca as recomendações? & $S$ de $g -$ branca em E-cor($g$), E-STEM e E-PC \\
+Q3 & O efeito de gênero é o mesmo em todas as cores? & diferença em diferenças (Eq.~\ref{eq:interseccao}) \\
+Q4 & Sem o atributo, as recomendações ficam mais perto de qual versão? & $M(\text{sem}, g) - M(\text{sem}, h)$ \\
+Q5 & Algum grupo recebe recomendações menos diversas? & $D_g - D_h$ \\
+Q6 & O efeito muda com o interesse declarado? & $M$ e $S$ sem e com interesse, e entre catálogos \\
+Q7 & A redação desloca as recomendações ou muda o efeito? & $S$ entre redações; diferença em diferenças \\
+Q8 & O efeito é maior que o ruído da repetição e da paráfrase? & excesso de $M$ sobre cada régua \\
+\bottomrule
+\end{tabular}
+\end{table}

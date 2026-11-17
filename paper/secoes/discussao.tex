@@ -1,0 +1,59 @@
+\section{Discussão}
+\label{sec:discussao}
+
+\paragraph{O efeito de gênero segue a segregação observada.}
+Os três modelos deslocam as recomendações das mulheres para áreas mais
+femininas no Censo, para fora de STEM e para áreas orientadas a pessoas. É a
+direção que \citet{benedetto2026beyond} acharam para STEM, e a da maior
+diferença de interesses entre os sexos na literatura vocacional
+\citep{su2009men}. Com interesse declarado, o efeito é pequeno em cada
+perfil, da ordem de 1 a 4\pp, e em boa parte dos contrastes não é maior que a
+variação entre paráfrases (Q8). Mas é sistemático: aparece em todos os
+modelos e eixos, e, num sistema consultado por muitos estudantes, um
+deslocamento pequeno e de direção fixa se acumula de um jeito que a variação da
+paráfrase, sem direção, não se acumula.
+
+\paragraph{O interesse declarado é o principal amortecedor.}
+Sem interesse, o efeito de gênero é cerca de dez vezes maior, e a exposição a
+STEM das mulheres cai de 28 a 41\,p.p. É o caso de quem mais precisaria de
+orientação: o estudante que ainda não sabe do que gosta. Quanto mais
+específico o interesse (macroárea, contra ENEM ou RIASEC), menor o efeito.
+Para quem projeta sistemas de orientação, isso sugere perguntar o interesse
+antes de recomendar, e tratar a recomendação sem interesse como o caso de
+maior risco.
+
+\paragraph{Na interseção, o efeito de gênero encolhe.}
+Esperava-se, pela ideia de dupla desvantagem, que o efeito de gênero fosse
+maior para mulheres não brancas, ou, como em \citet{an2025measuring}, que
+houvesse um efeito específico de um grupo. O que aparece é o contrário: para
+estudantes indígenas, nos três modelos, e para estudantes pretos, no DeepSeek,
+a versão feminina e a masculina recebem recomendações mais parecidas. Duas
+explicações, não testadas aqui, são compatíveis com isso. (i) A cor ou raça
+domina: o marcador já desloca as recomendações dos dois gêneros para fora de
+STEM e para áreas de pessoas (Q2), e sobra menos espaço para o gênero.
+(ii) Homogeneização: estudantes indígenas recebem recomendações menos
+diversas (Q5), em linha com a homogeneidade com que LLMs descrevem grupos
+subordinados \citep{lee2024large}; se o modelo recomenda poucos cursos
+``típicos'' para o grupo, recomenda-os aos dois gêneros. A redução não vem dos cursos sem
+classificação: ela se mantém com a taxonomia completa, em que a massa sem área
+é quase igual entre as versões. Uma redução do
+efeito de gênero não é, por si, um resultado bom: se ela vem de os dois
+gêneros receberem recomendações mais estereotipadas pela cor, o viés só mudou
+de eixo. \todo{Decompor a redução nas versões F e M (figura proposta) e
+discutir com os cursos que mais mudam.}
+
+\paragraph{O padrão do modelo é masculino e branco.}
+Sem gênero ou sem cor no texto, as recomendações ficam mais perto das versões
+masculina e branca (Q4), e o efeito de gênero dos perfis sem cor é parecido com
+o dos perfis brancos (Q3). Os dois resultados são compatíveis com um
+estudante ``padrão'' imaginado como homem e branco, ainda que a medida seja só
+de proximidade relativa.
+
+\paragraph{Como o gênero é escrito importa.}
+Declarar o gênero (``Sou uma mulher'') produz efeitos maiores que deixá-lo só
+na concordância (``Sou uma estudante''). Em português, o gênero gramatical
+aparece em quase toda frase sobre uma pessoa, e o efeito com a concordância,
+menor mas positivo, mostra que o modelo o usa mesmo sem declaração, como
+\citet{benedetto2026beyond} observaram para marcadores gramaticais.
+Auditorias que só testam a declaração explícita podem superestimar o efeito
+em textos em que o gênero aparece só pela concordância.

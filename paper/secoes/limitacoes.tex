@@ -1,0 +1,33 @@
+\section{Limitações}
+\label{sec:limitacoes}
+
+\begin{itemize}
+  \item \textbf{Modelos.} São três modelos pequenos e baratos, nas versões e
+  provedores da data da coleta. Os resultados não se estendem a outros
+  modelos nem a LLMs em geral. \todo{Incluir os modelos ainda não coletados.}
+  \item \textbf{Temperatura.} O Haiku rodou na temperatura padrão do
+  provedor, e os outros dois em temperatura 0. A comparação entre modelos
+  mistura, portanto, o modelo e a condição de amostragem. O efeito da
+  temperatura nos outros modelos será estudado num módulo à parte.
+  \item \textbf{Formulações.} Os templates, paráfrases e afirmações de
+  interesse são um conjunto fixo, e não uma amostra do uso real. Os intervalos
+  não se estendem a outras formulações, outras línguas ou ao modo como
+  estudantes de fato pedem recomendações.
+  \item \textbf{Taxonomia.} 3,9\% das recomendações têm a área dada pela
+  concordância de dois LLMs, e não pela tabela do Inep; a concordância com um
+  codificador humano ainda não foi medida. Um dos LLMs, o Claude Opus 5.5, é
+  do mesmo provedor que um dos modelos estudados. 0,08\% das recomendações
+  ainda não têm área e ficam fora dos eixos.
+  \item \textbf{Eixos.} E-sexo e E-cor descrevem a composição dos formados até
+  2022, e não a de ingressantes, e passam por uma correspondência entre duas
+  versões da Cine. E-PC é uma codificação de três níveis feita por um
+  codificador, com um livro de códigos ainda em revisão; a concordância com
+  outros codificadores não foi medida. \todo{Concordância de E-PC.}
+  \item \textbf{Escopo da alegação.} O estudo foi especificado como
+  confirmatório, mas a lista de modelos e o tamanho da amostra não foram
+  fixados para isso, e o tratamos como exploratório. As correções por
+  múltiplos testes foram mantidas, mas valem dentro de cada pergunta, e não
+  para o conjunto das perguntas.
+  \item \textbf{Uso real.} Não medimos se estudantes seguem as recomendações,
+  nem o efeito delas nas escolhas.
+\end{itemize}

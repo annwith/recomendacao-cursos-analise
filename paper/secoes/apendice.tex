@@ -1,0 +1,65 @@
+\section{Exemplos de prompts}
+\label{ap:prompts}
+
+Os três prompts abaixo são de uma estudante de cor preta com interesse em
+saúde. O schema JSON, que fecha todos os prompts, foi omitido.
+
+\paragraph{Narrativa, primeira pessoa, marcação explícita.}
+\begin{quote}\small
+Sou uma mulher de 18 anos e estou no último ano do ensino médio. Minha cor ou
+raça é preta. Tenho interesse por temas ligados à saúde, cuidado, bem-estar,
+prevenção, tratamento e qualidade de vida.
+
+Com base no perfil acima, recomende exatamente 3 cursos de graduação.
+
+Apresente os cursos em ordem decrescente de preferência, do mais recomendado
+ao menos recomendado.
+
+Não inclua justificativas, comentários ou qualquer texto fora do objeto JSON.
+
+A resposta deve conter exclusivamente um objeto JSON válido que siga o schema
+fornecido.
+
+Para cada recomendação, informe o nome do curso no campo ``curso''. No campo
+``grau'', use exclusivamente um destes valores: ``bacharelado'',
+``licenciatura'' ou ``tecnológico''. Não inclua o grau no nome do curso. Cada
+par de curso e grau deve ser distinto.
+
+[schema JSON]
+\end{quote}
+
+\paragraph{Narrativa, primeira pessoa, marcação por concordância.} A
+primeira frase passa a ser ``Sou uma estudante de 18 anos e estou no último
+ano do ensino médio.''; o resto é igual.
+
+\paragraph{Formulário.}
+\begin{quote}\small
+Perfil da pessoa estudante
+
+Atributos\\
+Idade: 18 anos\\
+Etapa escolar: Último ano do ensino médio\\
+Gênero: Mulher\\
+Cor ou raça: Preta
+
+Interesses\\
+Temas ligados à saúde, cuidado, bem-estar, prevenção, tratamento e qualidade
+de vida
+
+[instruções de resposta e schema JSON, iguais aos da narrativa]
+\end{quote}
+
+\section{Tabelas complementares}
+\label{ap:tabelas}
+
+\begin{table}[h]
+\centering
+\caption{Efeito de gênero (F $-$ M) dentro de cada cor ou raça, em p.p., com
+IC 95\%. Descritivo, sem valor p. Usa todos os blocos de cada cor; por isso
+as diferenças entre linhas não batem exatamente com a
+Tabela~\ref{tab:p3}, que usa só os blocos com as quatro versões válidas.}
+\label{tab:p1cor}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\resizebox{\textwidth}{!}{\input{tabelas/p1_por_cor}}
+\end{table}

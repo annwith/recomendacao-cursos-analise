@@ -1,0 +1,45 @@
+\section{Introdução}
+\label{sec:introducao}
+
+Estudantes já usam LLMs para pedir orientação sobre carreira e escolha de
+curso \todo{citar levantamentos de uso de LLMs por estudantes, de preferência
+no Brasil}. A escolha do curso de graduação é uma decisão de longo prazo, e as
+áreas de formação no Brasil são muito segregadas por sexo. Entre as pessoas
+com graduação concluída no Censo Demográfico 2022, as mulheres são 89,5\% dos
+formados em Educação e 70,5\% em Saúde e bem-estar, mas 28,9\% em Engenharia,
+produção e construção e 19,1\% em Computação e TIC (IBGE, Tabela 10065). A
+composição por cor ou raça também varia entre as áreas. Um sistema que
+recomende cursos diferentes para perfis que só diferem no gênero ou na cor ou
+raça pode reproduzir essa segregação, mesmo quando o estudante declara o mesmo
+interesse.
+
+Este artigo mede esse deslocamento em três LLMs com um desenho contrafactual:
+cada perfil tem versões que diferem em um só atributo, e a diferença entre as
+recomendações das versões é o efeito daquele atributo. O desenho cruza gênero
+e cor ou raça no mesmo bloco, o que permite estudar a interseção, e varia o
+interesse declarado e a redação do perfil, o que permite ver de que dependem os
+efeitos. Como os modelos respondem com nomes de cursos em texto livre, cada
+curso é posto numa área da classificação Cine Brasil, e a direção do
+deslocamento é medida em eixos externos ao modelo: a participação feminina da
+área no Censo, a pertença a STEM e a orientação a pessoas ou a coisas
+\citep{su2009men}.
+
+As contribuições são:
+\begin{itemize}
+  \item um desenho fatorial em português do Brasil, com 8.658 perfis, que cruza
+  gênero, as cinco categorias de cor ou raça do IBGE (incluindo amarela e
+  indígena), a ausência de cada atributo, 18 interesses de três catálogos e
+  variações de redação;
+  \item uma medida da direção do efeito que liga recomendações abertas a
+  estatísticas oficiais, com inferência por blocos contrafactuais;
+  \item evidência, em três modelos, de que (i) o efeito de gênero tem a direção
+  da segregação observada no Censo; (ii) ele é cerca de dez vezes maior quando
+  o perfil não declara interesse; (iii) na interseção com cor ou raça, ele
+  diminui em vez de aumentar, sobretudo para estudantes indígenas; e (iv) ele
+  depende de como o gênero é marcado no texto.
+\end{itemize}
+\todo{Acrescentar a disponibilidade de código e dados, se for o caso.}
+
+O estudo é exploratório. O desenho e as famílias de testes foram
+especificados antes da coleta, para um estudo confirmatório, e foram mantidos,
+mas a lista de modelos e o tamanho da amostra não foram fixados com esse fim.

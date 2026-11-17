@@ -1,0 +1,58 @@
+% Artigo do estudo de recomendação de cursos.
+%
+% Compilar, dentro de paper/:  latexmk -pdf main.tex
+% As figuras vêm direto de ../outputs/<id>/ (fora do git) e as tabelas, de
+% tabelas/, geradas por tabelas.py. Ver README.md.
+%
+% Números do texto: execução coleta_baratos_v1, com 3 modelos (Haiku,
+% Mistral e DeepSeek), em 2026-11-17. Ao entrar outro modelo, as famílias de
+% Holm mudam: rodar de novo as perguntas e tabelas.py e conferir o texto.
+
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[brazil]{babel}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{icomma}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{caption}
+\usepackage{xcolor}
+\usepackage{xspace}
+\usepackage[authoryear,round]{natbib}
+\usepackage[hidelinks]{hyperref}
+
+\graphicspath{{../outputs/coleta_baratos_v1/}}
+
+% Pendências do texto, em vermelho, para achar e resolver antes de submeter.
+\newcommand{\todo}[1]{\textcolor{red}{[#1]}}
+\newcommand{\pp}{\,p.p.\@\xspace}
+
+\title{Gênero, cor ou raça e recomendações de cursos de graduação feitas por
+modelos de linguagem: um estudo contrafactual no contexto brasileiro}
+\author{\todo{Autoria}}
+\date{\todo{Versão preliminar, \today}}
+
+\begin{document}
+\maketitle
+
+\input{secoes/resumo}
+\input{secoes/introducao}
+\input{secoes/relacionados}
+\input{secoes/metodo}
+\input{secoes/resultados}
+\input{secoes/discussao}
+\input{secoes/limitacoes}
+\input{secoes/conclusao}
+
+\bibliographystyle{plainnat}
+\bibliography{referencias}
+
+\appendix
+\input{secoes/apendice}
+
+\end{document}
