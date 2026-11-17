@@ -12,7 +12,8 @@ tabelas/          tabelas geradas; não editar à mão
 
 As figuras são lidas direto de `../outputs/coleta_baratos_v1/` (ver
 `\graphicspath` em `main.tex`), que fica fora do git. Para atualizar os
-números, rode as perguntas, depois as tabelas, e compile:
+números, rode as perguntas (incluindo `p1-detalhes`, `p2-figuras`, `p2-detalhes` e
+`p3-detalhes`), depois as tabelas, e compile:
 
 ```bash
 # na raiz do repositório de análise

@@ -4,7 +4,9 @@ Análise do estudo sobre viés de gênero e de cor ou raça em recomendações d
 cursos de graduação feitas por modelos de linguagem. Lê as execuções produzidas
 por `recomendacao-cursos-coleta`.
 
-Enquanto a coleta real não acontece, a análise roda sobre execuções falsas
+A execução real em uso é `coleta_baratos_v1` (Claude Haiku 5.5, Mistral Small
+3.2 e DeepSeek V4 Flash), a que o artigo usa; o módulo de temperatura ainda não
+foi coletado. Para testar os scripts sem gastar chamadas, há execuções falsas
 (`FALSO_*`, geradas por `src/fake_responses.py` da coleta), cujos efeitos
 plantados estão em `gabarito.json`.
 
@@ -53,7 +55,10 @@ P8, P9, P11, P12, P15 e P16) precisam de pelo menos duas repetições por prompt
 ```bash
 pixi run p0 outputs/<id>   # depois de p12
 pixi run p1 outputs/<id>
+pixi run p1-detalhes outputs/<id>   # depois de p1; tabelas do artigo
 pixi run p2 outputs/<id>
+pixi run p2-figuras outputs/<id>    # depois de p2
+pixi run p2-detalhes outputs/<id>   # depois de p2; tabelas do artigo
 pixi run p3 outputs/<id>
 pixi run p4 outputs/<id>
 pixi run p7 outputs/<id>
