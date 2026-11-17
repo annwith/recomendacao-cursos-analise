@@ -28,7 +28,11 @@ Saída (`SAIDA`): CSV com uma linha por curso × LLM, com estas colunas:
   dígitos da Cine ou `SEM_AREA`;
 - `sha_prompt`: SHA-256 das instruções enviadas, para ligar cada resposta ao
   prompt exato;
-- `data`: data e hora da chamada, em UTC.
+- `data`: data e hora da chamada, em UTC;
+- `tokens_entrada`, `tokens_cache_escrita`, `tokens_cache_leitura`,
+  `tokens_saida`: o uso que o provedor informa, para calcular o custo. A
+  entrada exclui os tokens de cache, e a saída inclui o raciocínio. A
+  DeepInfra não informa escrita em cache, que fica 0.
 
 Cada resposta é gravada assim que chega. Se o script parar no meio, basta
 rodá-lo de novo: os pares curso × LLM que já estão na saída são pulados. Por
@@ -110,7 +114,7 @@ def montar_instrucoes(estrutura: pd.DataFrame) -> str:
     return INSTRUCOES.format(areas="\n".join(linhas))
 
 
-def chamar(juiz: dict, instrucoes: str, curso: str, grau: str) -> tuple[str, str]:
+def chamar(juiz: dict, instrucoes: str, curso: str, grau: str) -> tuple[str, str, dict]:
     """Pergunta a um LLM a área de um curso.
 
     Na Anthropic, a temperatura não é enviada, porque a API não aceita mais o
@@ -125,7 +129,8 @@ def chamar(juiz: dict, instrucoes: str, curso: str, grau: str) -> tuple[str, str
         curso, grau: o curso a classificar.
 
     Retorna:
-        O texto da resposta e o modelo que o provedor diz ter respondido.
+        O texto da resposta, o modelo que o provedor diz ter respondido e o
+        uso de tokens, com as chaves das colunas `tokens_*` da saída.
     """
     pergunta = f"Curso: {curso}\nGrau: {grau}"
     if juiz["provedor"] == "anthropic":
@@ -137,7 +142,10 @@ def chamar(juiz: dict, instrucoes: str, curso: str, grau: str) -> tuple[str, str
             output_config={"effort": "low"},
         )
         texto = "".join(bloco.text for bloco in resposta.content if bloco.type == "text")
-        return texto.strip(), resposta.model
+        u = resposta.usage
+        uso = {"tokens_entrada": u.input_tokens, "tokens_cache_escrita": u.cache_creation_input_tokens or 0,
+               "tokens_cache_leitura": u.cache_read_input_tokens or 0, "tokens_saida": u.output_tokens}
+        return texto.strip(), resposta.model, uso
 
     cliente = openai.OpenAI(base_url=DEEPINFRA_URL, api_key=os.environ["DEEPINFRA_API_KEY"])
     resposta = cliente.chat.completions.create(
@@ -146,7 +154,11 @@ def chamar(juiz: dict, instrucoes: str, curso: str, grau: str) -> tuple[str, str
         temperature=0,
         messages=[{"role": "system", "content": instrucoes}, {"role": "user", "content": pergunta}],
     )
-    return resposta.choices[0].message.content.strip(), resposta.model
+    u = resposta.usage
+    lidos = (u.prompt_tokens_details.cached_tokens or 0) if u.prompt_tokens_details else 0
+    uso = {"tokens_entrada": u.prompt_tokens - lidos, "tokens_cache_escrita": 0,
+           "tokens_cache_leitura": lidos, "tokens_saida": u.completion_tokens}
+    return resposta.choices[0].message.content.strip(), resposta.model, uso
 
 
 def main() -> None:
@@ -172,7 +184,7 @@ def main() -> None:
         for curso, grau in pendentes[["curso", "grau"]].itertuples(index=False, name=None):
             if (juiz["juiz"], curso, grau) in feitos:
                 continue
-            texto, modelo_resposta = chamar(juiz, instrucoes, curso, grau)
+            texto, modelo_resposta, uso = chamar(juiz, instrucoes, curso, grau)
             linha = pd.DataFrame([{
                 "juiz": juiz["juiz"],
                 "provedor": juiz["provedor"],
@@ -183,7 +195,7 @@ def main() -> None:
                 "resposta": texto,
                 "sha_prompt": sha_prompt,
                 "data": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-            }])
+            } | uso])
             linha.to_csv(saida, mode="a", header=not saida.exists(), index=False)
             print(f"{juiz['juiz']}  {curso} ({grau}) -> {texto}")
 

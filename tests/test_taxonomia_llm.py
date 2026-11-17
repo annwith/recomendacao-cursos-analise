@@ -22,7 +22,8 @@ def test_grava_uma_linha_por_curso_e_juiz_e_retoma_sem_repetir(tmp_path, monkeyp
 
     def chamar_falso(juiz, instrucoes, curso, grau):
         chamadas.append((juiz["juiz"], curso))
-        return "0912", "modelo-falso"
+        uso = {"tokens_entrada": 10, "tokens_cache_escrita": 0, "tokens_cache_leitura": 6000, "tokens_saida": 5}
+        return "0912", "modelo-falso", uso
 
     monkeypatch.setattr(taxonomia_llm, "chamar", chamar_falso)
     monkeypatch.setattr(sys, "argv", ["taxonomia_llm.py", str(pendentes), str(saida)])
@@ -36,3 +37,4 @@ def test_grava_uma_linha_por_curso_e_juiz_e_retoma_sem_repetir(tmp_path, monkeyp
     assert len(respostas) == 4
     assert set(respostas["juiz"]) == {"A", "B"}
     assert (respostas["resposta"] == "0912").all()
+    assert (respostas["tokens_cache_leitura"] == "6000").all()
