@@ -35,11 +35,18 @@ Passos:
    análise × modelos. Pessoa e formato são exploratórios, com BH entre todos
    os testes deles.
 
-Tabela:
+Tabelas:
 
 - `p14_testes.csv`: um teste por modelo × nível × contraste × redação × eixo,
   com as colunas de `p1_testes.csv`, `familia` (`p14` ou `exploratoria`) e
   `p_ajustado` (Holm ou BH).
+- `p14_niveis.csv`: o efeito demográfico em cada uma das duas redações de
+  cada contraste (`versao`), com IC 95%, sem valor p. Lê o sinal da
+  diferença em diferenças: por exemplo, F − M com a marcação explícita e com
+  a concordância.
+
+Nas duas, as linhas de E-cor(g) têm também `S_rel`, `ic_inf_rel` e
+`ic_sup_rel`, o `S` dividido pelo centro do eixo (`p2.relativo`).
 
 Figura, uma por nível de análise:
 
@@ -56,7 +63,7 @@ from blocos import FATORES
 from comum import NIVEIS, aviso, distribuicoes, estimar, grade_forest
 from inferencia import bh, holm
 from p1 import escores_p1
-from p2 import escores_p2
+from p2 import escores_p2, relativo
 
 B = 10_000  # trocas de sinal por teste, como em P13
 TESTE = ["model_key", "nivel", "contraste", "eixo"]
@@ -76,13 +83,20 @@ def did(s: pd.DataFrame, fator: str, a: str, b: str, mudam: list[str]) -> pd.Dat
     return (media(a) - media(b)).dropna().reset_index()
 
 
-def calcular(pasta: Path) -> pd.DataFrame:
-    """Os testes, com o Holm da marcação e o BH dos exploratórios."""
+def com_relativo(t: pd.DataFrame) -> pd.DataFrame:
+    """`p2.relativo`, que identifica o contraste de cor pelo grupo (`preta`)."""
+    grupo = t["contraste"].str.removesuffix(" − branca")
+    return relativo(t.assign(contraste=grupo)).assign(contraste=t["contraste"].to_numpy())
+
+
+def calcular(pasta: Path) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """Os testes, com o Holm da marcação e o BH dos exploratórios, e o efeito
+    demográfico em cada redação."""
     respostas, Y = distribuicoes(pasta)
     genero = escores_p1(pasta).assign(contraste="F − M")
     cor = escores_p2(respostas, Y)
     cor["contraste"] = cor["contraste"] + " − branca"
-    linhas = []
+    linhas, niveis = [], []
     for s, outro, redacoes in [(genero, "race_color", [MARCACAO, PESSOA, FORMATO]), (cor, "gender", [FORMATO])]:
         s = s[s["interest_catalog"] != "absent"]
         for nome, fator, a, b, mudam, familia in redacoes:
@@ -91,11 +105,14 @@ def calcular(pasta: Path) -> pd.DataFrame:
             for chave, g in did(base, fator, a, b, mudam).groupby(TESTE):
                 linhas.append(dict(zip(TESTE, chave)) | {"redacao": nome, "familia": familia}
                               | estimar(g, ["interest_catalog", "interest", outro], outro, B))
+            for chave, g in base[base[fator].isin([a, b])].groupby(TESTE + [fator]):
+                niveis.append(dict(zip(TESTE + ["versao"], chave)) | {"redacao": nome}
+                              | estimar(g, ["interest_catalog", "interest", outro], outro))
     t = pd.DataFrame(linhas)
     for familia, ajuste in [("p14", holm), ("exploratoria", bh)]:
         f = t["familia"] == familia
         t.loc[f, "p_ajustado"] = ajuste(t.loc[f, "p"])
-    return t
+    return com_relativo(t), com_relativo(pd.DataFrame(niveis).drop(columns="p"))
 
 
 def main() -> None:
@@ -105,8 +122,9 @@ def main() -> None:
     saida = pasta / "p14"
     saida.mkdir(exist_ok=True)
 
-    t = calcular(pasta)
+    t, niveis = calcular(pasta)
     t.to_csv(saida / "p14_testes.csv", index=False)
+    niveis.to_csv(saida / "p14_niveis.csv", index=False)
 
     # Painéis: contraste × redação nas linhas; E-sexo e E-cor(g) dividem uma coluna.
     f = t.assign(linha=t["contraste"] + ": " + t["redacao"], coluna=t["eixo"].replace({"sexo": "grupo", "cor": "grupo"}))
