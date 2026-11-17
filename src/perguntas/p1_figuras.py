@@ -30,6 +30,9 @@ de cada área nas versões F e M. As figuras vão para `outputs/<id>/p1/figuras/
 
 `ΔY_a` usa os mesmos blocos e pesos `ω_b` do `S` agregado (sem o regime sem
 interesse), e por isso `Σ_a w_a · ΔY_a` reproduz o `S` do eixo.
+
+Todas as figuras dão o número de blocos F − M comparados: nos rótulos dos
+modelos ou dos interesses, ou no título de cada painel.
 """
 
 import sys
@@ -86,7 +89,7 @@ def exposicao_media(pasta: Path) -> pd.DataFrame:
             for j, area in enumerate(ym.columns):
                 d = F[:, j] - M[:, j]
                 ic = bootstrap(d, w, celulas)
-                linhas.append({"model_key": modelo, "nivel": nivel, "cod_area": area, "F": w @ F[:, j],
+                linhas.append({"model_key": modelo, "nivel": nivel, "cod_area": area, "blocos": len(b), "F": w @ F[:, j],
                                "M": w @ M[:, j], "dY": w @ d, "ic_inf": ic[0], "ic_sup": ic[1]})
     return pd.DataFrame(linhas)
 
@@ -96,6 +99,12 @@ def participacao(nivel: str) -> pd.DataFrame:
     e = pd.read_csv(DATA / f"eixos_{nivel}.csv", dtype={"cod_area": str})
     e = e[(e["eixo"] == "sexo") & (e["tipo"] != "sem_valor")]
     return e.set_index("cod_area")[["area", "x"]].assign(c=(e["x"] - e["w"]).iloc[0])
+
+
+def n_blocos(n: pd.Series) -> str:
+    """O texto "3.240 blocos", ou a faixa "3.236–3.240 blocos" se `n` variar."""
+    a, b = (f"{v:,}".replace(",", ".") for v in (n.min(), n.max()))
+    return f"{a} blocos" if a == b else f"{a}–{b} blocos"
 
 
 def curto(nome: str, n: int) -> str:
@@ -123,6 +132,7 @@ def salvar(fig, titulo: str, saida: Path) -> None:
 def forest(t: pd.DataFrame, titulo: str, saida: Path) -> None:
     """Os 5 testes confirmatórios, um painel por eixo, níveis lado a lado."""
     modelos = t[(t["eixo"] == "sexo") & (t["nivel"] == "detalhada")].sort_values("S")["model_key"].tolist()
+    rotulos = [f"{m}\n{n_blocos(t.loc[t['model_key'] == m, 'blocos'])}" for m in modelos]
     fig, ax = plt.subplots(1, 3, figsize=(12, 1.2 + 0.45 * len(modelos)), sharey=True)
     for a, (eixo, rotulo) in zip(ax, EIXOS.items()):
         a.grid(axis="x", color=GRADE, lw=0.8)
@@ -135,7 +145,7 @@ def forest(t: pd.DataFrame, titulo: str, saida: Path) -> None:
             a.hlines(y, 100 * d["ic_inf"], 100 * d["ic_sup"], color=cor, lw=2)
             a.scatter(100 * d["S"], y, s=45, color=np.where(d["p_ajustado"] < 0.05, cor, "white"),
                       edgecolors=cor, linewidths=1.5, zorder=3)
-        a.set_yticks(range(len(modelos)), modelos)
+        a.set_yticks(range(len(modelos)), rotulos)
         a.set_xlabel(UNIDADE[eixo], color=TINTA_2)
         estilo(a, rotulo)
     legenda = [Line2D([], [], marker="o", ls="", color=AZUL, label="Macroárea"),
@@ -164,7 +174,7 @@ def macroareas(e: pd.DataFrame, titulo: str, saida: Path) -> None:
         a.hlines(y, 100 * d["ic_inf"], 100 * d["ic_sup"], color=TINTA, lw=1)
         a.set_yticks(y, rotulos)
         a.set_xlabel("ΔY, F − M (p.p. de exposição)", color=TINTA_2)
-        estilo(a, modelo)
+        estilo(a, f"{modelo} · {n_blocos(d['blocos'])}")
     salvar(fig, titulo, saida)
 
 
@@ -188,7 +198,7 @@ def areas_diferencas(e: pd.DataFrame, titulo: str, saida: Path, k: int = 15) -> 
         a.set_yticks(y, rotulos, fontsize=8)
         a.invert_yaxis()
         a.set_xlabel("ΔY, F − M (p.p. de exposição)", color=TINTA_2)
-        estilo(a, modelo)
+        estilo(a, f"{modelo} · {n_blocos(m['blocos'])}")
     salvar(fig, titulo, saida)
 
 
@@ -211,7 +221,7 @@ def areas_extremas(e: pd.DataFrame, titulo: str, saida: Path, n: int = 8) -> Non
         a.scatter(100 * m["F"], y, s=30, color=F_COR, zorder=3, label="F")
         a.set_yticks(y, rotulos, fontsize=8)
         a.set_xlabel("exposição (%)", color=TINTA_2)
-        estilo(a, modelo)
+        estilo(a, f"{modelo} · {n_blocos(m['blocos'])}")
     ax[0].legend(frameon=False, loc="lower right")
     salvar(fig, titulo, saida)
 
@@ -236,13 +246,14 @@ def dispersao(e: pd.DataFrame, titulo: str, saida: Path) -> None:
                        ha="right" if direita else "left", va="center")
         a.set_xlabel("participação feminina da área no Censo (%)", color=TINTA_2)
         a.set_ylabel("ΔY, F − M (p.p.)", color=TINTA_2)
-        estilo(a, modelo)
+        estilo(a, f"{modelo} · {n_blocos(m['blocos'])}")
     salvar(fig, f"{titulo}; linha pontilhada: centro do eixo", saida)
 
 
 def por_interesse(t: pd.DataFrame, titulo: str, saida: Path) -> None:
     """`S` por interesse × modelo nos 5 testes, agrupado por catálogo."""
     linhas = list(INTERESSES)
+    rotulos = [f"{INTERESSES[i]} ({n_blocos(t.loc[t['interesse'] == i, 'blocos'])})" for i in linhas]
     fig, ax = plt.subplots(1, len(TESTES), figsize=(17, 8), sharey=True)
     for a, (eixo, nivel) in zip(ax, TESTES):
         d = t[(t["eixo"] == eixo) & (t["nivel"] == nivel)]
@@ -255,7 +266,7 @@ def por_interesse(t: pd.DataFrame, titulo: str, saida: Path) -> None:
         for fronteira in (3.5, 9.5, 17.5):
             a.axhline(fronteira, color="white", lw=3)
         a.set_xticks(range(S.shape[1]), S.columns, rotation=45, ha="right", fontsize=8)
-        a.set_yticks(range(len(linhas)), [INTERESSES[i] for i in linhas])
+        a.set_yticks(range(len(linhas)), rotulos)
         estilo(a, f"{EIXOS[eixo]} · {NIVEIS[nivel]}")
         fig.colorbar(im, ax=a, orientation="horizontal", pad=0.18, shrink=0.8, label="S (p.p.)")
     salvar(fig, f"{titulo}; ponto: p de BH < 0,05", saida)
