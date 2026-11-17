@@ -41,6 +41,7 @@ Tabelas:
 - `p1_descritivas.csv`: o agregado recalculado de outro jeito, sem valor p. A
   coluna `analise` diz como:
     - `estrato_cor`: F − M dentro de cada cor, incluindo a ausente (D-011);
+    - `sem_interesse_estrato_cor`: o mesmo no regime sem interesse;
     - `formatos_peso_igual`: peso igual entre narrativa e formulário, abaixo
       da cor (regras comuns);
     - `celulas_pequenas`: E-sexo na área detalhada com os pesos da
@@ -95,8 +96,13 @@ def testes(s: pd.DataFrame) -> pd.DataFrame:
 
 def descritivas(s: pd.DataFrame) -> pd.DataFrame:
     """O agregado por estrato de cor, com peso igual entre formatos e com os
-    pesos de células pequenas, sem valor p."""
+    pesos de células pequenas, e o regime sem interesse por estrato de cor,
+    sem valor p."""
     linhas = []
+    for chave, g in s[s["interest_catalog"] == "absent"].groupby(TESTE):
+        for cor, gc in g.groupby("race_color"):
+            linhas.append(dict(zip(TESTE, chave)) | {"analise": "sem_interesse_estrato_cor", "estrato": cor}
+                          | estimar(gc, ["race_color"], "race_color"))
     for chave, g in s[s["interest_catalog"] != "absent"].groupby(TESTE):
         base = dict(zip(TESTE, chave))
         for cor, gc in g.groupby("race_color"):
