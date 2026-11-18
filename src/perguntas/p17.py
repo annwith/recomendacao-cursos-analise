@@ -58,20 +58,21 @@ Tabelas:
 
 Figuras:
 
-- `p17_delta_<nivel>.png`: o mapa de `Δ_{i,a}`, um painel por modelo. Na
-  macroárea, todas as áreas, com um quadrado nas macroáreas-alvo; na área
-  detalhada, as 30 áreas com o maior `|Δ|` em algum modelo e interesse.
+- `p17_delta_<nivel>.png`: o mapa de `Δ_{i,a}`, como a Figura 4 do piloto:
+  áreas nas linhas, um painel por catálogo, um grupo de colunas por interesse
+  e uma coluna por modelo. Na macroárea, todas as áreas; na área detalhada, as
+  30 com o maior `|Δ|` em algum modelo e interesse.
 """
 
 import math
 import sys
+import textwrap
 from itertools import combinations
 from pathlib import Path
 
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
-from matplotlib.patches import Rectangle
 
 from blocos import DATA, FATORES, pares
 from comum import DIVERGENTE, NIVEIS, TINTA, TINTA_2, aviso, exposicoes, estilo
@@ -82,6 +83,8 @@ from p1_figuras import INTERESSES, MACRO
 
 B = 10_000  # réplicas do bootstrap e trocas de sinal por teste
 TOPO = 30  # áreas detalhadas no mapa
+CATALOGOS = {"enem": "ENEM", "riasec": "RIASEC", "macro": "Macroárea"}
+CURTO = {"claude": "Haiku", "deepseek": "DeepSeek", "mistral": "Mistral"}  # rótulo das colunas
 # O que identifica o par, além do interesse: tudo, menos o interesse e a ordem.
 FIXOS = [f for f in FATORES if f not in ("interest_catalog", "interest", "order")]
 CELULA = [f for f in FIXOS if f != "profile_paraphrase"]  # a unidade da régua da paráfrase
@@ -181,8 +184,11 @@ def calcular(pasta: Path) -> tuple[pd.DataFrame, pd.DataFrame]:
     return delta, testes
 
 
-def mapa(d: pd.DataFrame, nivel: str, alvos: dict, titulo: str, saida: Path) -> None:
-    """O mapa de `Δ_{i,a}` em p.p., um painel por modelo, com escala comum."""
+def mapa(d: pd.DataFrame, nivel: str, titulo: str, saida: Path) -> None:
+    """O mapa de `Δ_{i,a}` em p.p., como a Figura 4 do piloto: áreas nas
+    linhas e, em cada catálogo, um grupo de colunas por interesse, com uma
+    coluna por modelo. Sem os pontos de significância do piloto: com 234 pares
+    por célula, quase toda diferença passa no BH."""
     nomes = pd.read_csv(DATA / "cine_estrutura.csv", dtype=str)
     if nivel == "macroarea":
         areas = sorted(d["cod_area"].unique())
@@ -191,26 +197,36 @@ def mapa(d: pd.DataFrame, nivel: str, alvos: dict, titulo: str, saida: Path) -> 
         areas = sorted(d.groupby("cod_area")["delta"].apply(lambda v: v.abs().max()).nlargest(TOPO).index)
         rotulo = nomes.drop_duplicates("cod_detalhada").set_index("cod_detalhada")["area_detalhada"]
         rotulo = {a: rotulo[a][:40] for a in areas}
-    linhas = [i for i in INTERESSES if i != "absent"]
     modelos = sorted(d["model_key"].unique())
-    limite = 100 * d.loc[d["cod_area"].isin(areas), "delta"].abs().max()
+    m = len(modelos)
+    grupos = {c: [i for i in INTERESSES if i.startswith(c + "_")] for c in CATALOGOS}
+    largura = max(len(g) for g in grupos.values()) * (m + 1) - 1  # colunas, com um vão entre interesses
+    D = 100 * d.pivot_table(index="cod_area", columns=["interest", "model_key"], values="delta").loc[areas]
+    limite = np.abs(D.to_numpy()).max()
 
-    fig, ax = plt.subplots(len(modelos), 1, figsize=(0.32 * len(areas) + 4.5, 5.5 * len(modelos) + 2), squeeze=False)
-    for k, modelo in enumerate(modelos):
+    c = 0.17  # lado da célula, em polegadas
+    fig, ax = plt.subplots(len(grupos), 1, figsize=(c * largura + 4, (c * len(areas) + 1.3) * len(grupos) + 0.4),
+                           squeeze=False, layout="constrained")
+    for k, (cat, interesses) in enumerate(grupos.items()):
         a = ax[k, 0]
-        D = 100 * d[d["model_key"] == modelo].pivot(index="interest", columns="cod_area", values="delta").loc[linhas, areas]
-        im = a.imshow(D, cmap=DIVERGENTE, vmin=-limite, vmax=limite, aspect="auto")
-        if nivel == "macroarea":  # as macroáreas-alvo de cada interesse
-            for r, i in enumerate(linhas):
-                for alvo in alvos[i]:
-                    a.add_patch(Rectangle((areas.index(alvo) - 0.5, r - 0.5), 1, 1, fill=False, ec=TINTA, lw=1.2))
-        a.set_yticks(range(len(linhas)), [INTERESSES[i] for i in linhas])
-        a.set_xticks(range(len(areas)), [rotulo[x] for x in areas], rotation=60, ha="right", fontsize=8)
-        estilo(a, modelo)
-        fig.colorbar(im, ax=a, shrink=0.8, label="Δ (p.p.)")
-    fig.suptitle(titulo, color=TINTA, x=0.01, ha="left")
-    fig.tight_layout(rect=(0, 0, 1, 1 - 0.4 / fig.get_figheight()))  # espaço para o título geral
-    fig.savefig(saida, dpi=200)
+        M = np.full((len(areas), largura), np.nan)
+        for g, i in enumerate(interesses):
+            x0 = g * (m + 1)
+            for j, modelo in enumerate(modelos):
+                M[:, x0 + j] = D[(i, modelo)]
+            a.text(x0 + (m - 1) / 2, -0.8, textwrap.fill(INTERESSES[i].split(" · ")[1], 12, break_long_words=False),
+                   ha="center", va="bottom", fontsize=6.5, color=TINTA)
+        im = a.imshow(M, cmap=DIVERGENTE, vmin=-limite, vmax=limite, aspect="equal")
+        colunas = [g * (m + 1) + j for g in range(len(interesses)) for j in range(m)]
+        a.set_xticks(colunas, [CURTO.get(x.split("-")[0], x) for x in modelos] * len(interesses), rotation=90, fontsize=6)
+        a.set_yticks(range(len(areas)), [rotulo[x] for x in areas], fontsize=7)
+        a.set_xlim(-0.5, largura - 0.5)
+        a.tick_params(length=0, colors=TINTA_2, labelcolor=TINTA)
+        a.spines[:].set_visible(False)
+        a.set_title(CATALOGOS[cat], color=TINTA, fontsize=9, loc="left", pad=24)
+    fig.colorbar(im, ax=ax[:, 0], shrink=0.4, label="com interesse − sem interesse (p.p.)")
+    fig.suptitle(titulo, color=TINTA, x=0.01, ha="left", fontsize=10)
+    fig.savefig(saida, dpi=200, bbox_inches="tight")
     plt.close(fig)
 
 
@@ -225,11 +241,11 @@ def main() -> None:
     delta.to_csv(saida / "p17_delta.csv", index=False)
     t.to_csv(saida / "p17_testes.csv", index=False)
 
-    alvos = pd.read_csv(DATA / "interesse_alvo.csv", dtype=str).set_index("interest")["alvo"].str.split(";").to_dict()
     for nivel, rotulo in NIVEIS.items():
-        quadrado = "; quadrado: macroárea-alvo" if nivel == "macroarea" else f"; as {TOPO} áreas com maior |Δ|"
-        mapa(delta[delta["nivel"] == nivel], nivel, alvos,
-             f"P17 — com interesse − sem interesse, {rotulo}{quadrado}{aviso(pasta)}", saida / f"p17_delta_{nivel}.png")
+        topo = "" if nivel == "macroarea" else f"; as {TOPO} áreas com maior |Δ|"
+        mapa(delta[delta["nivel"] == nivel], nivel,
+             f"P17 — com interesse − sem interesse, {rotulo}{topo}{aviso(pasta)}",
+             saida / f"p17_delta_{nivel}.png")
 
     colunas = ["valor", "ic_inf", "ic_sup", "p_holm", "dvt", "dvt_parafrase", "com", "sem"]
     print(t.set_index(["medida", "nivel", "interest", "model_key"]).sort_index()[colunas].round(4).to_string())

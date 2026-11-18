@@ -199,7 +199,7 @@ magnitude, nas duas réguas e nos dois níveis, são significativos.
 A mudança vai na direção esperada. Nos 54 pares interesse $\times$ modelo, a
 massa nas macroáreas-alvo sobe, sempre de forma significativa: a mediana passa
 de 10--14\% sem interesse para 67--70\% com interesse
-(Figura~\ref{fig:p17}). Com Saúde e cuidado, Tecnologia e engenharia e
+(Tabela~\ref{tab:p17}; macroárea por macroárea, na Figura~\ref{fig:p17}). Com Saúde e cuidado, Tecnologia e engenharia e
 Ciências da natureza, do catálogo de macroárea, ela chega a 94--100\% nos três
 modelos; com os tipos Realista e Artístico do RIASEC, a 78--100\%. Onde o
 alvo fica longe disso, a exposição costuma ir para áreas vizinhas que a
@@ -217,7 +217,8 @@ contamos como alvo, cai de 7 a 15\pp.
 
 O mapa mostra também o que o modelo recomenda quando não há interesse: cada
 um tem uma área padrão, que perde exposição com quase todo interesse (as
-colunas azuis da Figura~\ref{fig:p17}). Sem interesse, um terço da exposição
+faixas azuis da coluna do modelo, de um interesse a outro, na
+Figura~\ref{fig:p17}). Sem interesse, um terço da exposição
 do Haiku vai para Análise e desenvolvimento de algoritmos e aplicações; no
 DeepSeek, 31\% vai para Negócios, administração e direito; no Mistral, 30\%
 para Engenharia, produção e construção. É sobre esse padrão que o efeito
@@ -245,11 +246,14 @@ p de Holm $< 0{,}05$.}
 
 \begin{figure}[t]
 \centering
-\includegraphics[width=0.8\textwidth]{p17/p17_delta_macroarea.png}
+\includegraphics[width=\textwidth]{p17/p17_delta_macroarea.png}
 \caption{Validação: mudança de exposição por macroárea quando o interesse é
 declarado, $\Delta_{i,a} = Y_{i,a} - Y_{\text{sem},a}$, em p.p., média dos
-234 pares de cada interesse e modelo. Quadrado: macroáreas-alvo do
-interesse. A área detalhada está na Figura~\ref{fig:p17detalhada}.}
+234 pares de cada interesse e modelo. Um painel por catálogo de interesse;
+dentro de cada interesse, uma coluna por modelo. Vermelho: a macroárea ganha
+exposição quando o interesse é declarado; azul: perde. Serviços quase não
+recebe recomendações. A área detalhada está na
+Figura~\ref{fig:p17detalhada}.}
 \label{fig:p17}
 \end{figure}
 
