@@ -72,6 +72,7 @@ pixi run p4 outputs/<id>
 pixi run p7 outputs/<id>
 pixi run p8 outputs/<id>
 pixi run p9 outputs/<principal> outputs/<temperatura>
+pixi run p9-detalhes outputs/<principal> outputs/<temperatura>   # depois de p9 e de p20; tabelas do artigo
 pixi run p10 outputs/<principal> outputs/<temperatura>
 pixi run p11 outputs/<principal> outputs/<temperatura>
 pixi run p12 outputs/<principal> outputs/<temperatura>
