@@ -84,6 +84,7 @@ pixi run p18 outputs/<id>   # robustez dos agregados de P1 e P2
 pixi run p19 outputs/<id>   # atenuação direcional pareada, com × sem interesse
 pixi run p20 outputs/<id>   # estabilidade entre as repetições de um mesmo prompt
 pixi run p21 outputs/<id>   # panorama: vocabulário, variantes de nome e onde as menções caem
+pixi run p22 outputs/<id>   # resposta ao interesse: TVD por fator e exposição por interesse
 ```
 
 O que as perguntas compartilham fica em `src/perguntas/comum.py`, e a
