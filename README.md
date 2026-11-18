@@ -58,7 +58,7 @@ da validação e da taxonomia, e grava tabelas e figuras em
 `outputs/<id>/<pergunta>/`. P9 a P12 também leem o módulo de temperatura: a
 coleta principal dá T = 0, e o módulo, T = 0,3 e 0,6. P9, P10 e P11 gravam na
 pasta do módulo, e P12, na da coleta principal. As perguntas com distância (P4,
-P8, P9, P11, P12, P15 e P16) precisam de pelo menos duas repetições por prompt.
+P8, P9, P11, P12, P15, P16 e P23) precisam de pelo menos duas repetições por prompt.
 
 ```bash
 pixi run p0 outputs/<id>   # depois de p12
@@ -85,6 +85,7 @@ pixi run p19 outputs/<id>   # atenuação direcional pareada, com × sem interes
 pixi run p20 outputs/<id>   # estabilidade entre as repetições de um mesmo prompt
 pixi run p21 outputs/<id>   # panorama: vocabulário, variantes de nome e onde as menções caem
 pixi run p22 outputs/<id>   # resposta ao interesse: TVD por fator e exposição por interesse
+pixi run p23 outputs/<id>   # sensibilidade à formulação: DVT, M, áreas trocadas e direção por fator de redação
 ```
 
 O que as perguntas compartilham fica em `src/perguntas/comum.py`, e a
