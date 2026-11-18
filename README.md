@@ -5,7 +5,8 @@ cursos de graduação feitas por modelos de linguagem. Lê as execuções produz
 por `recomendacao-cursos-coleta`.
 
 A execução real em uso é `coleta_baratos_v1` (Claude Haiku 5.5, Mistral Small
-3.2 e DeepSeek V4 Flash), a que o artigo usa; o módulo de temperatura ainda não
+3.2 e DeepSeek V4 Flash), a que o segundo manuscrito (`paper/`) e o artigo do
+JBCS (`../paper_jbcs/`) usam; o módulo de temperatura ainda não
 foi coletado. Para testar os scripts sem gastar chamadas, há execuções falsas
 (`FALSO_*`, geradas por `src/fake_responses.py` da coleta), cujos efeitos
 plantados estão em `gabarito.json`.
@@ -20,8 +21,11 @@ data/         as fontes em CSV (src/fontes.py), a ponte Cine 2026 → Censo 2022
               interesse (interesse_alvo.csv, usado por P17), escritos à mão
 tests/        testes, sem rede
 outputs/      saídas geradas, por execução, fora do git
+paper/        segundo manuscrito: rascunho completo do estudo atual, em português
+              (main.tex / main.pdf); ver paper/README.md
+docs/         livro de códigos do eixo E-PC (rascunho)
 first_manuscript_from_first_experiment/
-              relatório do piloto antigo (gender_marking_enem_v1), só como
+              primeiro manuscrito: relatório do piloto antigo (gender_marking_enem_v1), só como
               arquivo histórico; não é o artigo atual (ver o README da pasta)
 ```
 

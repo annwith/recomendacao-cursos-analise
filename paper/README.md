@@ -1,6 +1,10 @@
-# Artigo
+# Segundo manuscrito
 
-Rascunho do artigo, em LaTeX.
+Rascunho completo do estudo atual (`coleta_baratos_v1`), em português e em
+LaTeX, organizado pelas perguntas Q1–Q9. Resultados de perguntas novas entram
+primeiro aqui. É a fonte dos resultados do artigo do JBCS
+(`../../paper_jbcs/`), que é onde o texto para submissão está sendo escrito. O primeiro manuscrito é o do piloto,
+em `../first_manuscript_from_first_experiment/`.
 
 ```
 main.tex          preâmbulo e ordem das seções
