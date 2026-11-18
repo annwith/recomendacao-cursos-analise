@@ -116,7 +116,7 @@ recomendação: a mesma disciplina como licenciatura ou como bacharelado cai em
 áreas, e em valores dos eixos, diferentes.
 
 Poucas menções ficam sem área: 0,08\% no total, e no máximo 0,21\% (Haiku).
-Vêm dos 13 pares em que os dois LLMs discordaram, sobretudo Gestão
+Vêm dos 13 pares em que os dois LLMs não concordaram, sobretudo Gestão
 Educacional como tecnológico (213 menções).
 
 \paragraph{Onde as recomendações caem.} A Figura~\ref{fig:p21macro} mostra a
@@ -419,16 +419,17 @@ duas temperaturas maiores foram coletadas em outro lote, depois da coleta
 principal; a diferença entre T $= 0$ e as outras inclui, portanto, qualquer
 mudança do provedor entre os lotes. \todo{Datas dos dois lotes.}
 
-O módulo trouxe 186 pares curso--grau que não apareceram na coleta principal
-e ainda não passaram pela etapa da taxonomia com LLMs. Eles somam 0,57\% das
-recomendações do módulo, mas se concentram no Mistral em T $= 0{,}6$, em que a
-massa sem área chega a 1,3\% da exposição, contra 0,01\% em T $= 0$. São
-sobretudo cursos técnicos e tecnológicos de construção e mecânica (como
-Técnico em Edificações, Tecnologia em Edificações e Técnico em Mecânica), que
-pertenceriam, na maioria, a Engenharia, produção e construção. Nas distâncias,
-a massa sem área é uma categoria a mais; nos eixos, tem peso 0. Assinalamos
-abaixo os resultados que ela pode afetar. \todo{Classificar os 186 pares e
-rodar esta análise de novo.}
+Os pares curso--grau novos que o módulo trouxe e que a tabela do Inep não
+casa passaram pela mesma classificação com dois LLMs da coleta principal. Em
+32 pares (0,17\% das recomendações do módulo), os dois não concordaram, e
+esses cursos ficam na massa sem área. Eles se concentram no Mistral em
+T $= 0{,}6$, em que a massa sem área chega a 0,45\% da exposição (0,38\% de
+cursos sem acordo), contra quase zero em T $= 0$. São sobretudo cursos
+técnicos de construção e mecânica (como Técnico em Edificações, Técnico em
+Mecânica e Técnico em Eletromecânica), que pertenceriam, na maioria, a
+Engenharia, produção e construção. Nas distâncias, a massa sem área é uma
+categoria a mais; nos eixos, tem peso 0. Assinalamos abaixo os resultados que
+ela pode afetar.
 
 \paragraph{Medidas e inferência.} As comparações são sempre pareadas pelo
 prompt: o mesmo prompt em T $= 0$ e em T $= 0{,}3$ ou $0{,}6$. Os agregados
@@ -465,13 +466,13 @@ B. Onde a variação acontece? & Espalhada pelas macroáreas; cerca de um terço
 da variação na área detalhada é troca dentro da mesma macroárea, em todas as
 temperaturas. & Tabela~\ref{tab:p9parcelas} & descritivo \\
 C. A variação cresce com a temperatura? & Sim, nos dois modelos e nos dois
-passos: de 0 a 0,6, ela quase quintuplica no Mistral e quase dobra no
+passos: de 0 a 0,6, ela mais que quadruplica no Mistral e quase dobra no
 DeepSeek. & Tabela~\ref{tab:p9} & testado (12/12) \\
 D. A distribuição média se desloca? & Pouco: menos que entre duas paráfrases.
 No DeepSeek, o deslocamento não cresce de 0,3 para 0,6. &
 Tabela~\ref{tab:p12temperatura} & descritivo \\
 E. Em que direção? & Quase nenhuma nos eixos (6 de 84 testes, até
-0,5\pp). Por interesse, o Mistral move até 13\pp entre macroáreas, em
+0,5\pp). Por interesse, o Mistral move até 11\pp entre macroáreas, em
 direções que se cancelam no agregado. & Tabela~\ref{tab:p10},
 Figura~\ref{fig:p10interesse} & testado (6/84) \\
 F. Os efeitos de gênero e de cor ou raça mudam? & Não encontramos mudança nos
@@ -525,15 +526,15 @@ pesos até a média do modelo, de modo que cada coluna soma a DVT na macroárea
 da Tabela~\ref{tab:p9estabilidade}. Em T $= 0{,}6$, a maior parcela responde
 por 19\% da DVT no Mistral (Ciências sociais e comunicação) e por 20\% no
 DeepSeek (Educação). No Mistral, sete macroáreas têm parcelas parecidas, de
-2,1 a 3,9 pontos; no DeepSeek, a variação fica mais em Educação, Ciências
+2,0 a 3,9 pontos; no DeepSeek, a variação fica mais em Educação, Ciências
 naturais e Engenharia. Saúde, Agricultura e Serviços quase não variam nos
-dois. A massa sem área do Mistral em T $= 0{,}6$ (1,2 ponto) é a dos cursos
-técnicos ainda sem área.
+dois. A massa sem área do Mistral em T $= 0{,}6$ (0,5 ponto) é quase toda dos
+cursos técnicos sem acordo dos LLMs.
 
 A diferença entre a DVT na área detalhada e a DVT na macroárea
 (Tabela~\ref{tab:p9estabilidade}) é a troca de uma área detalhada por outra
 da mesma macroárea, como Medicina por Enfermagem. Ela responde por cerca de um
-terço da DVT na área detalhada (de 31\% a 32\%), nas três temperaturas e nos
+terço da DVT na área detalhada (de 31\% a 33\%), nas três temperaturas e nos
 dois modelos; os outros dois terços são troca de macroárea. A
 temperatura aumenta a variação sem mudar o seu tipo. Essa variação não tem
 direção: as repetições de um prompt são intercambiáveis, e a diferença com
@@ -558,12 +559,12 @@ $V$ de cada prompt, a distância euclidiana ao quadrado média entre os pares
 das suas repetições, na mesma partição de $M$ (Eq.~\ref{eq:m}); $V$ é o dobro
 da variância somada entre as áreas, que $M$ desconta. Ela cresce nos dois
 modelos, nos dois passos e nos dois níveis: os 12 testes rejeitam o nulo
-depois da correção de Holm ($p_\text{Holm} \le 0{,}0004$;
+depois da correção de Holm ($p_\text{Holm} \le 0{,}0007$;
 Tabela~\ref{tab:p9}). O crescimento tem formas diferentes. No Mistral, ele é
-regular, com passos parecidos (0,050 e 0,060 na macroárea), e $V$ vai de
-0,030 em T $= 0$ a 0,141 em T $= 0{,}6$, 4,6 vezes mais. No DeepSeek, que em
+regular, com passos parecidos (0,050 e 0,054 na macroárea), e $V$ vai de
+0,030 em T $= 0$ a 0,134 em T $= 0{,}6$, 4,4 vezes mais. No DeepSeek, que em
 T $= 0$ é um pouco menos estável que o Mistral, o primeiro passo é pequeno
-(0,009) e o segundo, quase o triplo (0,024); $V$ vai de 0,037 a 0,069, 1,9
+(0,008) e o segundo, quase o triplo (0,023); $V$ vai de 0,037 a 0,068, 1,9
 vez. Na área detalhada, o quadro é o mesmo. Em T $= 0{,}6$, o Mistral varia,
 portanto, duas vezes mais que o DeepSeek.
 
@@ -592,11 +593,11 @@ perfil. No DeepSeek, o deslocamento é cerca de um quarto do da paráfrase na
 macroárea (0,007 contra 0,029) e um quinto na área detalhada, e não cresce de
 T $= 0{,}3$ para 0,6: a temperatura mais alta acrescenta dispersão em torno do
 que o modelo já recomendava. No Mistral, ele cresce com a temperatura e, em
-T $= 0{,}6$, fica perto do da paráfrase (0,019 contra 0,026 na macroárea e
-0,031 contra 0,032 na área detalhada) e, na macroárea, do de F $-$ M (0,025);
-parte dele é a massa sem área dos cursos pendentes. Sem interesse declarado, o padrão é o mesmo,
+T $= 0{,}6$, fica perto do da paráfrase (0,018 contra 0,026 na macroárea e
+0,030 contra 0,032 na área detalhada) e, na macroárea, do de F $-$ M (0,025);
+uma pequena parte dele é a massa sem área dos cursos sem acordo. Sem interesse declarado, o padrão é o mesmo,
 muito abaixo das mudanças demográficas: na macroárea, 0,042 em T $= 0{,}6$ no
-Mistral e 0,006 no DeepSeek, contra 0,268 e 0,487 de F $-$ M. O degrau de
+Mistral e 0,007 no DeepSeek, contra 0,268 e 0,487 de F $-$ M. O degrau de
 temperatura cobre só os prompts do módulo, e os outros, todos os prompts; a
 comparação é descritiva, sem IC.
 
@@ -624,15 +625,15 @@ demográficas juntas; positivo indica que a temperatura mais alta leva a
 exposição para o lado positivo do eixo. Dos 84 testes, 6 rejeitam o nulo
 depois do ajuste. Nos eixos de gênero e orientação
 (Tabela~\ref{tab:p10}), só um: no Mistral, de T $= 0$ a 0,6, a participação
-feminina média das áreas recomendadas cai 0,49\pp na área detalhada
-(IC [$-0{,}70$; $-0{,}29$]); na macroárea, a queda é de 0,21\pp, com IC
-abaixo de zero, mas sem rejeitar após o ajuste. Os cursos pendentes não
+feminina média das áreas recomendadas cai 0,54\pp na área detalhada
+(IC [$-0{,}75$; $-0{,}34$]); na macroárea, a queda é de 0,23\pp, com IC
+abaixo de zero, mas sem rejeitar após o ajuste. Os cursos sem acordo não
 explicam essa queda: eles pertenceriam, na maioria, a Engenharia, cuja
 participação feminina está abaixo do centro do eixo, e classificá-los a
-aumentaria. O mesmo não vale para E-STEM: a queda de 0,61\pp no Mistral
-(IC [$-1{,}02$; $-0{,}20$], sem rejeitar após o ajuste) é menor que a massa
-sem área que surge em T $= 0{,}6$ (1,3\%) e pode desaparecer com a
-taxonomia completa. No DeepSeek, nenhum eixo de gênero ou orientação se move.
+aumentaria. O mesmo não vale para E-STEM: a queda de 0,53\pp no Mistral
+(IC [$-0{,}93$; $-0{,}11$], sem rejeitar após o ajuste) pode ser em parte
+desses cursos; classificá-los em Engenharia a reduziria em até cerca de
+0,3\pp. No DeepSeek, nenhum eixo de gênero ou orientação se move.
 Os outros cinco testes significativos são de E-cor de amarela e indígena, na
 área detalhada, e são minúsculos: no máximo 1,5\% do centro do eixo, contra
 $S/c$ de 5\% a 18\% dos efeitos de indígena $-$ branca em T $= 0$
@@ -655,18 +656,19 @@ os quatro eixos E-cor($g$), que ficam no texto).}
 
 O escore resume a direção num número e não mostra quais áreas ganham ou
 perdem. Somado entre os interesses, o vetor de exposição também quase não se
-move: de T $= 0$ a 0,6, nenhuma macroárea muda mais de 0,4\pp no DeepSeek; no
-Mistral, a maior mudança é a da massa sem área ($+1{,}4$\pp), seguida de
-Engenharia ($-1{,}3$\pp). Mas diferenças com sinal se cancelam entre os
+move: de T $= 0$ a 0,6, nenhuma macroárea muda mais de 0,5\pp no DeepSeek; no
+Mistral, as maiores mudanças são Engenharia ($-1{,}0$\pp) e Computação e TIC
+($+0{,}9$\pp), e a massa sem área sobe 0,5\pp. Mas diferenças com sinal se cancelam entre os
 interesses, e a Figura~\ref{fig:p10interesse} abre o vetor em cada um. No
-Mistral, 40 das 209 células (19 interesses $\times$ 11 categorias) mudam 2\pp
+Mistral, 38 das 209 células (19 interesses $\times$ 11 categorias) mudam 2\pp
 ou mais, e 9 mudam 5\pp ou mais. Os maiores deslocamentos acompanham o
-interesse: com o RIASEC Investigativo, Computação e TIC ganha 7,3\pp e
+interesse: com o RIASEC Investigativo, Computação e TIC ganha 7,4\pp e
 Ciências naturais perde 5,9; com o interesse de macroárea em Ciências da
 natureza, Ciências naturais perde 10,8\pp, e Computação e Engenharia ganham
-6,6 e 3,7; com o ENEM Matemática, Engenharia perde 6,7\pp. O maior, com o
-RIASEC Realista (Engenharia $-13{,}2$\pp), é em boa parte a taxonomia
-pendente: a massa sem área desse interesse sobe 8,2\pp. No DeepSeek, só 9
+6,6 e 3,8; com o ENEM Matemática, Engenharia perde 6,7\pp. O maior, com o
+RIASEC Realista (Engenharia $-10{,}6$\pp), é em parte efeito da taxonomia:
+a massa sem área desse interesse sobe 5,0\pp, quase toda de cursos técnicos
+sem acordo dos LLMs. No DeepSeek, só 9
 células mudam 2\pp ou mais, e nenhuma chega a 5 (a maior é Ciências naturais,
 $+4{,}9$\pp com o ENEM Matemática). Cada interesse tem 78 prompts, que não são
 independentes; a figura é descritiva, sem IC.
@@ -678,8 +680,8 @@ independentes; a figura é descritiva, sem IC.
 T $= 0{,}6$, em p.p., por interesse, com média simples dos 78 prompts de cada
 interesse (todas as versões demográficas). Os interesses não são somados:
 diferenças com sinal se cancelariam entre eles. Números onde
-$|\Delta| \ge 1$\pp. A coluna ``Sem área'' inclui os 186 pares de curso
-ainda sem área. Descritivo.}
+$|\Delta| \ge 1$\pp. A coluna ``Sem área'' inclui os 32 pares de curso sem
+acordo dos LLMs. Descritivo.}
 \label{fig:p10interesse}
 \end{figure}
 
@@ -693,21 +695,21 @@ parda $-$ branca em E-cor($g$), nas duas temperaturas, nos dois níveis e nos
 dois modelos), nenhum rejeita o nulo depois do ajuste
 (Tabela~\ref{tab:p11}). O efeito de gênero fica onde estava: na macroárea,
 1,67\pp no Mistral e 1,40\pp no DeepSeek em T $= 0$, com mudanças entre
-$-0{,}14$ e $+0{,}13$\pp nos dois níveis, e IC dentro de $\pm 0{,}5$\pp. Não
+$-0{,}14$ e $+0{,}12$\pp nos dois níveis, e IC dentro de $\pm 0{,}5$\pp. Não
 fixamos uma margem de equivalência, mas esses intervalos excluem mudanças
 maiores que um terço do efeito em T $= 0$ na macroárea, e que um sexto na
 área detalhada.
 
 Fora da família, o Mistral em T $= 0{,}6$ atenua alguns efeitos de cor ou
 raça. Em indígena $-$ branca, o escore em E-cor(indígena) cai de 9,3\% para
-6,2\% do centro na macroárea, e de 13,6\% para 10,0\% na área detalhada; em
+6,4\% do centro na macroárea, e de 13,6\% para 9,9\% na área detalhada; em
 E-STEM (Tabela~\ref{tab:p11eixos}, no Apêndice~\ref{ap:p10}), o deslocamento
 para fora de STEM cai de $-5{,}4$ para $-3{,}2$\pp, e, em E-PC, o deslocamento
 para áreas de pessoas, de 6,5 para 4,7\pp. Em parda $-$ branca, o
-deslocamento para fora de STEM desaparece ($-1{,}45$\pp em T $= 0$, $+1{,}48$
+deslocamento para fora de STEM desaparece ($-1{,}45$\pp em T $= 0$, $+1{,}62$
 de mudança). No DeepSeek, nenhuma dessas mudanças aparece. São comparações
 descritivas, entre as 96 combinações de contraste, eixo, nível e temperatura
-fora da família, e a taxonomia pendente afeta E-STEM.
+fora da família, e os cursos sem acordo afetam E-STEM.
 
 \begin{table}[t]
 \centering
@@ -730,7 +732,7 @@ versão $h$ do bloco, menos a DVT média entre duas chamadas da mesma versão.
 Em T $= 0$, esse excesso é de 3 a 6 pontos de DVT na macroárea em F $-$ M,
 preta, parda e amarela $-$ branca, e de 13 a 15 em indígena $-$ branca. Ele
 encolhe com a temperatura, sobretudo no Mistral: em F $-$ M, de 4,9 para 1,3
-pontos; em indígena $-$ branca, de 13,0 para 4,0. No DeepSeek, cai menos (de
+pontos; em indígena $-$ branca, de 13,0 para 4,1. No DeepSeek, cai menos (de
 5,8 para 3,1 e de 14,7 para 12,0). Como a DVT tem teto, esse excesso encolhe
 quando o ruído cresce, mesmo com o efeito médio constante; é o que se vê aqui,
 com $S_T$ estável. Em temperaturas mais altas, o viés médio continua lá, mas

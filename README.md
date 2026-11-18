@@ -53,6 +53,21 @@ chaves `ANTHROPIC_API_KEY` e `DEEPINFRA_API_KEY` do `.env` na raiz do repositór
 pixi run python src/taxonomia_llm.py pendentes.csv respostas_llm.csv
 ```
 
+Depois da etapa 2, rodar `src/taxonomy.py` de novo aplica as concordâncias. A
+etapa 3 (adjudicação humana) não é feita (D-028, 2026-11-18): um curso em que
+os dois LLMs não concordam, ou em que um deles não respondeu, fica com
+`origem` = `sem_acordo` e vai para a massa sem área, que tem peso 0 nos eixos.
+Nenhuma classificação é imputada e nada é renormalizado. A lista fica em
+`sem_acordo.csv`, com a resposta de cada LLM; a coluna `origem` de
+`taxonomia.csv` separa essa parcela da massa sem área dos cursos que os LLMs
+põem fora da Cine. Antes de comparar, cada resposta é reduzida ao código que
+traz, para que um código com texto em volta não conte como discordância.
+
+| Execução | Pares sem acordo | Recomendações sem acordo |
+|---|---|---|
+| `coleta_baratos_v1` | 13 de 359 | 300 (0,08%; 0,21% no Haiku) |
+| `coleta_temperatura_baratos_v1` | 32 de 500 | 152 (0,17%; 0,5% no Mistral a T = 0,6) |
+
 As perguntas ficam em `src/perguntas/`, um script por pergunta, com o que cada
 uma faz e as escolhas dela na docstring. Cada um lê a pasta da execução, depois
 da validação e da taxonomia, e grava tabelas e figuras em

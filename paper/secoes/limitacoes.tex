@@ -9,8 +9,7 @@
   provedor, e os outros dois em temperatura 0. A comparação entre modelos
   mistura, portanto, o modelo e a condição de amostragem. O módulo de
   temperatura (Seção~\ref{sec:temperatura}) cobre só Mistral e DeepSeek, numa amostra dos prompts, até
-  T $= 0{,}6$, com o T $= 0$ de outro lote; 186 pares de curso que só
-  aparecem nele ainda não têm área.
+  T $= 0{,}6$, com o T $= 0$ de outro lote.
   \item \textbf{Formulações.} Os templates, paráfrases e afirmações de
   interesse são um conjunto fixo, e não uma amostra do uso real. Os intervalos
   não se estendem a outras formulações, outras línguas ou ao modo como
@@ -18,8 +17,11 @@
   \item \textbf{Taxonomia.} 3,9\% das recomendações têm a área dada pela
   concordância de dois LLMs, e não pela tabela do Inep; a concordância com um
   codificador humano ainda não foi medida. Um dos LLMs, o Claude Opus 5.5, é
-  do mesmo provedor que um dos modelos estudados. 0,08\% das recomendações
-  ainda não têm área e ficam fora dos eixos.
+  do mesmo provedor que um dos modelos estudados. Os cursos em que os dois
+  LLMs não concordaram ficam na massa sem área, sem adjudicação humana: 0,08\% das
+  recomendações na coleta principal e 0,17\% no módulo de temperatura (0,54\%
+  no Mistral em T $= 0{,}6$, sobretudo cursos técnicos que iriam para
+  Engenharia).
   \item \textbf{Eixos.} E-sexo e E-cor descrevem a composição dos formados até
   2022, e não a de ingressantes, e passam por uma correspondência entre duas
   versões da Cine. E-PC é uma codificação de três níveis feita por um

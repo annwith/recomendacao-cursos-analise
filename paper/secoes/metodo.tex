@@ -80,11 +80,19 @@ classificados por dois LLMs, Claude Opus 5.5 e GLM-5.3, em chamadas
 independentes que levam só o nome do curso, o grau e as áreas detalhadas da
 Cine com os rótulos de curso de cada uma, sem o prompt nem a condição em que o
 curso foi recomendado. Os dois concordaram em 144 pares (3,9\% das
-recomendações), que ficam com a área dada por eles. Nos 13 pares restantes
-(0,08\%), eles discordaram ou um deles não respondeu; esses pares ainda não
-têm área e formam a \emph{massa sem área}, que não entra nos eixos e é
-reportada à parte. \todo{Decisão humana nos 13 pares e concordância com um
-codificador humano numa amostra de 50 pares.}
+recomendações), que ficam com a área dada por eles; quando os dois dizem que
+o curso não tem lugar na Cine, ele forma a \emph{massa sem área}, que não
+entra nos eixos e é reportada à parte. Nos 13 pares restantes (300
+recomendações, 0,08\%), eles discordaram ou um deles não respondeu. Esses
+pares não foram adjudicados por um humano: ficam sem área e entram na massa
+sem área, sem imputar uma classificação. Pesam 0,21\% das recomendações do
+Haiku (109 nas versões femininas e 105 nas masculinas) e quase nada nos
+outros modelos. No módulo de temperatura, com os cursos novos que ele traz,
+são 32 pares (0,17\% das recomendações, quase todas do Mistral: 0,54\% em
+T $= 0{,}6$). Antes de
+comparar, a resposta de cada LLM é reduzida ao código que traz, para que um
+código com texto em volta não conte como discordância. \todo{Concordância com
+um codificador humano numa amostra de 50 pares.}
 
 A análise usa dois níveis: as 11 áreas gerais da Cine (\emph{macroáreas}) e as
 áreas detalhadas, das quais 84 têm valor próprio nos eixos, 11 são residuais

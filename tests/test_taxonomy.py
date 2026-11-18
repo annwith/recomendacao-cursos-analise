@@ -12,6 +12,7 @@ def inep():
 
 
 SEM_LLM = pd.DataFrame(columns=["curso", "grau", "cod_detalhada"])
+SEM_DISCORDANCIA = pd.DataFrame(columns=["curso", "grau"])
 
 
 def recomendacoes(*cursos):
@@ -24,6 +25,7 @@ def test_inep_casa_denominacao_e_grau_ignorando_maiusculas_e_espacos(inep):
         inep,
         pd.DataFrame(columns=["curso", "grau", "cod_detalhada", "justificativa"]),
         SEM_LLM,
+        SEM_DISCORDANCIA,
     )
     assert dict(zip(tabela["curso"], tabela["cod_detalhada"])) == {"Medicina": "0912", " direito ": "0421", "Gastronomia": "1013"}
     assert (tabela["origem"] == "inep").all()
@@ -35,6 +37,7 @@ def test_o_grau_decide_a_area(inep):
         inep,
         pd.DataFrame(columns=["curso", "grau", "cod_detalhada", "justificativa"]),
         SEM_LLM,
+        SEM_DISCORDANCIA,
     )
     assert dict(zip(tabela["grau"], tabela["cod_detalhada"])) == {"licenciatura": "0114", "bacharelado": "0541"}
 
@@ -49,13 +52,14 @@ def test_o_que_o_inep_nao_casa_vem_da_tabela_manual_ou_fica_pendente(inep):
         inep,
         manual,
         SEM_LLM,
+        SEM_DISCORDANCIA,
     ).set_index("curso")
     assert tabela.loc["Economia", ["cod_detalhada", "origem"]].tolist() == ["0311", "manual"]
     assert tabela.loc["Medicna", ["cod_detalhada", "origem"]].tolist() == ["", "pendente"]
     assert tabela.loc["Medicina", ["cod_detalhada", "origem", "n"]].tolist() == ["0912", "inep", 2]
 
 
-def test_concordancia_dos_llms_vem_antes_da_tabela_manual_e_discordancia_fica_pendente(inep):
+def test_concordancia_dos_llms_vem_antes_da_tabela_manual_e_discordancia_fica_sem_area(inep):
     respostas = pd.DataFrame(
         [("A", "Economia", "bacharelado", "0311"), ("B", "Economia", "bacharelado", "0311"),
          ("A", "Ciência e Tecnologia", "tecnológico", "0788"), ("B", "Ciência e Tecnologia", "tecnológico", "SEM_AREA"),
@@ -71,8 +75,26 @@ def test_concordancia_dos_llms_vem_antes_da_tabela_manual_e_discordancia_fica_pe
         inep,
         manual,
         taxonomy.concordancias(respostas),
+        taxonomy.discordancias(respostas),
     ).set_index("curso")
     assert tabela.loc["Economia", ["cod_detalhada", "origem"]].tolist() == ["0311", "llm"]
     assert tabela.loc["Curso Livre", ["cod_detalhada", "origem"]].tolist() == ["", "llm"]
-    assert tabela.loc["Ciência e Tecnologia", ["cod_detalhada", "origem"]].tolist() == ["", "pendente"]
-    assert tabela.loc["Gestão Educacional", ["cod_detalhada", "origem"]].tolist() == ["", "pendente"]
+    assert tabela.loc["Ciência e Tecnologia", ["cod_detalhada", "origem"]].tolist() == ["", "sem_acordo"]
+    assert tabela.loc["Gestão Educacional", ["cod_detalhada", "origem"]].tolist() == ["", "sem_acordo"]
+
+
+def test_codigo_tira_o_texto_em_volta_de_um_codigo_so():
+    assert taxonomy.codigo("Produção de Moda (tecnológico) — Moda está em 0212.\n\n0212") == "0212"
+    assert taxonomy.codigo("**0188**") == "0188"
+    assert taxonomy.codigo("SEM_AREA") == "SEM_AREA"
+    assert taxonomy.codigo("0212 ou 0214") == "0212 ou 0214"  # dois códigos: fica como veio
+    assert pd.isna(taxonomy.codigo(None))
+
+
+def test_codigo_igual_com_texto_em_volta_e_concordancia():
+    respostas = pd.DataFrame(
+        [("A", "Moda", "tecnológico", "Moda está em 0212.\n\n0212"), ("B", "Moda", "tecnológico", "0212")],
+        columns=["juiz", "curso", "grau", "resposta"],
+    )
+    assert taxonomy.concordancias(respostas)["cod_detalhada"].tolist() == ["0212"]
+    assert taxonomy.discordancias(respostas).empty
