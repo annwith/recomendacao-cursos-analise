@@ -223,7 +223,7 @@ trocam de sinal, como distâncias, o valor p também vem do bootstrap; em Q8,
 ele é unilateral, $p = (1 + \#\{T^* \le 0\})/(B + 1)$, com $B = 10.000$
 réplicas. Os valores p são ajustados por Holm \citep{holm1979simple} dentro
 de cada família, que junta os testes de uma pergunta nos dois níveis de
-análise e nos três modelos; as famílias de Q7 e Q8 estão descritas junto aos
+análise e nos três modelos; as famílias de Q7 a Q9 estão descritas junto aos
 resultados. Nas análises exploratórias, usamos Benjamini--Hochberg
 \citep{benjamini1995controlling}. Os ICs não são ajustados para múltiplos
 testes, mesmo quando o valor p é.
@@ -232,7 +232,7 @@ testes, mesmo quando o valor p é.
 
 A Tabela~\ref{tab:perguntas} resume as perguntas e as medidas.
 % Numeração do protocolo arquivado: Q1 = P1, Q2 = P2, Q3 = P3, Q4 = P4,
-% Q5 = P7, Q6 = P8, P16 e P19, Q7 = P13 e P14, Q8 = P15. A validação é P17 e a robustez, P18, fora do protocolo.
+% Q5 = P7, Q6 = P8, P16 e P19, Q7 = P13 e P14, Q8 = P15, Q9 = P20. A validação é P17 e a robustez, P18, fora do protocolo.
 
 \begin{table}[t]
 \centering
@@ -252,6 +252,7 @@ Q5 & Algum grupo recebe recomendações menos diversas? & $D_g - D_h$ \\
 Q6 & O efeito muda com o interesse declarado? & $M$ e $S$ sem e com interesse, e entre catálogos; atenuação pareada $A$ (Eq.~\ref{eq:atenuacao}) \\
 Q7 & A redação desloca as recomendações ou muda o efeito? & $S$ entre redações; diferença em diferenças \\
 Q8 & O efeito é maior que o ruído da repetição e da paráfrase? & excesso de $M$ sobre cada régua \\
+Q9 & Quão estáveis são as repetições de um mesmo prompt, e isso varia entre grupos? & listas idênticas, 1º curso e DVT entre repetições; diferença $g - h$ nos blocos \\
 R & Os agregados de Q1 e Q2 dependem de poucos interesses ou formulações? (robustez) & $S$ sem cada catálogo, interesse, paráfrase e apresentação; sinal dos blocos; $S$ por contexto \\
 \bottomrule
 \end{tabular}

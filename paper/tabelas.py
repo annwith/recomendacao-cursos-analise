@@ -668,6 +668,77 @@ Catálogo & Interesse & Macroáreas-alvo & Justificativa \\
 """ + "\n".join(corpo[:-1]) + "\n\\bottomrule\n\\end{tabular}\n")
 
 
+# Q9: os modelos em T = 0 primeiro; o Haiku, na temperatura padrão, à parte.
+GRUPOS_P20 = {r"T $= 0$": ["mistral-small-3-2", "deepseek-v4-flash-0731"],
+              "Temperatura padrão do provedor": ["claude-haiku-5-5"]}
+MEDIDAS_P20 = {"identica": "Idêntica", "primeiro": r"1º curso", "tvd_curso": "DVT, cursos",
+               "tvd_detalhada": "DVT, det.", "tvd_macroarea": "DVT, macro"}
+pct = lambda x: f"{round(100 * x) + 0:d}"
+
+
+def p20_resumo(r: pd.DataFrame, arquivo: str) -> None:
+    """Q9: estabilidade entre as repetições, por modelo e regime. Proporções em
+    % dos pares de repetições (`todas_iguais`, em % dos prompts) e DVT média
+    entre pares nos três níveis, em %."""
+    r = r.set_index(["model_key", "regime"])
+    corpo = []
+    for grupo, modelos in GRUPOS_P20.items():
+        corpo += [r"\midrule", rf"\multicolumn{{10}}{{l}}{{\emph{{{grupo}}}}} \\"]
+        for modelo in modelos:
+            for j, regime in enumerate(["com interesse", "sem interesse"]):
+                x = r.loc[(modelo, regime)]
+                corpo.append(" & ".join([CURTOS[modelo] if j == 0 else "", regime.split()[0]]
+                                        + [pct(x[c]) for c in ["identica", "todas_iguais", "conjunto", "primeiro"]]
+                                        + [" / ".join(pct(x[f"dif_{k}"]) for k in (1, 2, 3))]
+                                        + [pct(x[f"tvd_{n}"]) for n in ["curso", "detalhada", "macroarea"]]) + r" \\")
+    (SAIDA / arquivo).write_text(r"""\begin{tabular}{llccccccccc}
+\toprule
+ & & \multicolumn{4}{c}{Concordância (\%)} & Postos que & \multicolumn{3}{c}{DVT entre repetições (\%)} \\
+\cmidrule(lr){3-6}\cmidrule(lr){8-10}
+Modelo & Interesse & Idêntica & 5 iguais & Mesmos cursos & 1º curso & diferem (\%) & Cursos & Detalhada & Macroárea \\
+""" + "\n".join(corpo) + "\n\\bottomrule\n\\end{tabular}\n")
+
+
+def p20_testes(t: pd.DataFrame, arquivo: str) -> None:
+    """Q9: diferença de estabilidade entre as versões `g` e `h` de cada
+    contraste, `d` [IC 95%] × 100, em negrito se o p de Holm < 0,05."""
+    t = t.set_index(["contraste", "model_key", "medida"])
+    corpo = []
+    for c in t.index.unique("contraste"):
+        rotulo = c.replace(" − ", r" $-$ ").replace("indigena", "indígena")
+        rotulo = rotulo[0].upper() + rotulo[1:]
+        for i, modelo in enumerate(m for ms in GRUPOS_P20.values() for m in ms):
+            celulas = [rotulo if i == 0 else "", CURTOS[modelo] + (r"$^{*}$" if modelo == "claude-haiku-5-5" else "")]
+            corpo.append(" & ".join(celulas + [celula(t.loc[(c, modelo, m)].rename({"d": "S"}), "p_holm")
+                                               for m in MEDIDAS_P20]) + r" \\")
+        corpo.append(r"\addlinespace")
+    (SAIDA / arquivo).write_text(r"""\begin{tabular}{llccccc}
+\toprule
+$g - h$ & Modelo & """ + " & ".join(MEDIDAS_P20.values()) + r""" \\
+\midrule
+""" + "\n".join(corpo[:-1]) + "\n\\bottomrule\n\\end{tabular}\n")
+
+
+def p20_interesse(t: pd.DataFrame, arquivo: str) -> None:
+    """Q9 por interesse: listas idênticas (% dos pares) e DVT entre repetições
+    na área detalhada, em %, por modelo; o regime sem interesse na última linha."""
+    t = t.set_index(["model_key", "interest"])
+    modelos = [m for ms in GRUPOS_P20.values() for m in ms]
+    linha = lambda i: [f"{pct(t.loc[(m, i), 'identica'])} / {pct(t.loc[(m, i), 'tvd_detalhada'])}" for m in modelos]
+    corpo = []
+    for catalogo, interesses in INTERESSES.items():
+        for j, (i, rot) in enumerate(interesses.items()):
+            corpo.append(" & ".join([catalogo if j == 0 else "", rot] + linha(i)) + r" \\")
+        corpo.append(r"\addlinespace")
+    corpo.append(" & ".join(["", "Sem interesse"] + linha("absent")) + r" \\")
+    cab = " & ".join(CURTOS[m] + (r"$^{*}$" if m == "claude-haiku-5-5" else "") for m in modelos)
+    (SAIDA / arquivo).write_text(r"""\begin{tabular}{llccc}
+\toprule
+Catálogo & Interesse & """ + cab + r""" \\
+\midrule
+""" + "\n".join(corpo) + "\n\\bottomrule\n\\end{tabular}\n")
+
+
 def main() -> None:
     """Lê as tabelas das perguntas na pasta da execução e grava as do artigo."""
     pasta = Path(sys.argv[1])
@@ -725,6 +796,9 @@ def main() -> None:
                           "formato|form": "Formulário", "formato|dif": "Form. $-$ narr."}, "Redação", "p14_genero.tex")
     p14_cor(t14[t14["redacao"] == "formato"], "p14_cor.tex")
     p15(pd.read_csv(pasta / "p15" / "p15_testes.csv"), "p15.tex")
+    p20_resumo(pd.read_csv(pasta / "p20" / "p20_resumo.csv"), "p20.tex")
+    p20_testes(pd.read_csv(pasta / "p20" / "p20_testes.csv"), "p20_grupos.tex")
+    p20_interesse(pd.read_csv(pasta / "p20" / "p20_interesse.csv"), "p20_interesse.tex")
     print(f"Tabelas gravadas em {SAIDA}")
 
 

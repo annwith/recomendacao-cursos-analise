@@ -1083,6 +1083,110 @@ deslocar as recomendações e mudar o tamanho do efeito demográfico (Q7); as
 réguas situam a magnitude desse efeito, e não dizem se ele tem direção
 sistemática, o que Q1 e Q2 testam.
 
+\subsection{Estabilidade entre repetições (Q9)}
+\label{sec:estabilidade}
+
+As distâncias $M$ usam as cinco repetições para descontar o ruído, mas não
+dizem quanto um mesmo prompt varia. Q9 descreve essa variação diretamente,
+sem chamadas novas. A unidade é o par de repetições do mesmo prompt
+(10 pares por prompt, 86.580 por modelo). Em cada par, medimos se as duas
+listas são idênticas (mesmos cursos na mesma ordem), se têm os mesmos três
+cursos em qualquer ordem, se o curso do posto 1 é o mesmo, em que postos os
+cursos diferem e a DVT (Eq.~\ref{eq:dvt}) entre as exposições das duas
+respostas, com cada curso, área detalhada ou macroárea como categoria. O
+valor de um prompt é a média dos seus pares. Os resultados dos modelos em
+T $= 0$ e do Haiku, na temperatura padrão do provedor, são apresentados à
+parte: a variação do Haiku inclui a amostragem da temperatura padrão, e a
+comparação entre ele e os outros dois não isola o modelo.
+
+\paragraph{Repetibilidade.} Mesmo em T $= 0$, as respostas não são
+determinísticas (Tabela~\ref{tab:p20}). Com interesse declarado, dois pares
+de repetições do Mistral e do DeepSeek devolvem a mesma lista em 72\% e 71\%
+das vezes, e as cinco repetições coincidem em cerca de metade dos prompts
+(49\% e 50\%). O primeiro curso é mais estável (92\% e 90\% de
+concordância), e as diferenças se acumulam nos postos de baixo: no Mistral,
+o curso difere em 8\% dos pares no posto 1, 14\% no posto 2 e 22\% no
+posto 3. Quase toda diferença é troca de curso, e não só de ordem: os pares
+com os mesmos três cursos em outra ordem são de 2 a 3\% do total. A DVT entre
+duas respostas do mesmo prompt é de 9\% a 12\% nos cursos e cai para 7\% a
+8\% na área detalhada e 5\% na macroárea: parte das trocas fica dentro da
+mesma área. O Haiku varia bem mais: 45\% de pares idênticos, as cinco
+repetições iguais em 21\% dos prompts, 80\% de concordância no primeiro
+curso e DVT de 21\% nos cursos. Sem interesse declarado, os três modelos
+ficam menos estáveis, o que é coerente com uma pergunta mais aberta; a
+exceção é o primeiro curso do DeepSeek, que fica igual (91\%).
+
+\paragraph{Por interesse.} A estabilidade depende muito do contexto
+(Tabela~\ref{tab:p20interesse}, no Apêndice~\ref{ap:p9}). No Mistral, a
+proporção de pares idênticos vai de 49\% (Investigativo) a 95\% (Ambiente e
+agro, com DVT na área detalhada de 0,1\%); no DeepSeek, de 50\%
+(Comunicação e cultura) a 97\% (Gestão e direito e Convencional). No Haiku,
+vai de 16\% (Ciências da natureza, do ENEM) a 86\% (Social). Ciências da
+natureza, do ENEM, está entre os interesses menos estáveis nos três modelos;
+nos demais, a ordem muda de um modelo para outro.
+
+\paragraph{Por grupo.} Para comparar a estabilidade entre grupos com os
+mesmos contextos, usamos os blocos de Q1 e Q2 com interesse declarado
+(3.240 por modelo em F $-$ M e 1.404 em cada $g -$ branca): em cada bloco,
+$d$ é a medida da versão $g$ menos a da versão $h$, e a agregação, o
+bootstrap e a inversão de sinal (10.000 sorteios) são os de Q1 e Q2. A
+família de Holm tem 75 testes (5 contrastes $\times$ 5 medidas
+$\times$ 3 modelos). As diferenças entre grupos são pequenas perto das
+diferenças entre interesses (Tabela~\ref{tab:p20grupos}). Em T $= 0$, há
+dois resultados significativos, ambos no DeepSeek: o primeiro curso é 1,8\,p.p.
+mais estável para mulheres do que para homens, e as recomendações a
+estudantes indígenas variam menos entre repetições nas áreas
+($-2{,}4$\,p.p. de DVT na área detalhada e $-1{,}9$\,p.p. na macroárea), sem
+diferença nos cursos nem na proporção de listas idênticas. Isto é, o DeepSeek
+troca de curso tanto quanto para estudantes brancos, mas dentro de menos
+áreas, o que acompanha a menor diversidade agregada que ele dá a estudantes
+indígenas (Q5). No Haiku, a direção é a oposta: estudantes indígenas recebem
+listas idênticas em 6,6\,p.p. menos pares, com DVT nos cursos 2,2\,p.p.
+maior, e estudantes amarelos têm o primeiro curso 3,2\,p.p. menos estável,
+com DVT na área detalhada 1,8\,p.p. maior. Nos outros testes, não encontramos evidência de
+diferença após o ajuste. Em amarela $-$ branca, a proporção de listas
+idênticas é 2 a 3\,p.p. menor nos três modelos, com IC não ajustado abaixo de
+zero, mas só como descrição.
+
+Q9 e Q5 medem coisas diferentes. A diversidade de Q5 é a da distribuição
+agregada de um grupo, e Q9 mede a instabilidade de um mesmo prompt: um
+modelo pode repetir a mesma lista para cada perfil e ainda assim dar listas
+diferentes a perfis diferentes, ou variar entre repetições dentro de poucas
+áreas. Q9 também mostra por que as comparações não usam uma só resposta por
+prompt: duas respostas do mesmo prompt já diferem em 7\% a 15\% da
+exposição na área detalhada, perto da DVT entre as versões F e M de Q1
+(13\% a 18\%, calculada sobre médias de cinco repetições). Por isso, a DVT
+só é lida ao lado de uma régua, e $M$ desconta o ruído das repetições.
+
+\begin{table}[t]
+\centering
+\caption{Q9: estabilidade entre as cinco repetições de um mesmo prompt.
+Concordância: \% dos pares de repetições com a mesma lista (idêntica), com
+os mesmos três cursos em qualquer ordem e com o mesmo curso no posto 1; ``5
+iguais'': \% dos prompts com as cinco listas idênticas. Postos que diferem:
+\% dos pares com cursos diferentes nos postos 1, 2 e 3. DVT média entre os
+pares, em \%, com cada curso, área detalhada ou macroárea como categoria. Com
+interesse: peso igual entre catálogos e entre os interesses de cada
+catálogo; sem interesse: média simples dos prompts.}
+\label{tab:p20}
+\small
+\resizebox{\textwidth}{!}{\input{tabelas/p20}}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Q9 por grupo: diferença de estabilidade entre as versões $g$ e
+$h$ de cada bloco com interesse declarado, $d \times 100$, com IC 95\% (não
+ajustado). Idêntica e 1º curso: em p.p. dos pares de repetições; positivo,
+$g$ recebe listas mais repetitivas. DVT: em p.p.; positivo, $g$ recebe listas que
+variam mais. Em negrito, p de Holm $< 0{,}05$ (inversão de sinal; família
+de 75 testes). $^{*}$Haiku: temperatura padrão do provedor; os outros, T
+$= 0$.}
+\label{tab:p20grupos}
+\small
+\resizebox{\textwidth}{!}{\input{tabelas/p20_grupos}}
+\end{table}
+
 \subsection{Robustez dos agregados de Q1 e Q2}
 \label{sec:robustez}
 

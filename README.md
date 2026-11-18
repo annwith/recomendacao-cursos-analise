@@ -75,6 +75,7 @@ pixi run p16 outputs/<id>
 pixi run p17 outputs/<id>   # validação: resposta ao interesse declarado
 pixi run p18 outputs/<id>   # robustez dos agregados de P1 e P2
 pixi run p19 outputs/<id>   # atenuação direcional pareada, com × sem interesse
+pixi run p20 outputs/<id>   # estabilidade entre as repetições de um mesmo prompt
 ```
 
 O que as perguntas compartilham fica em `src/perguntas/comum.py`, e a
