@@ -10,3 +10,6 @@ __pycache__/
 
 # Windows download metadata surfaced by WSL
 *:Zone.Identifier
+
+# PDFs do manuscrito do piloto; só o README da pasta é versionado
+/first_manuscript_from_first_experiment/
