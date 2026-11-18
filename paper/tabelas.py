@@ -739,10 +739,42 @@ Catálogo & Interesse & """ + cab + r""" \\
 """ + "\n".join(corpo) + "\n\\bottomrule\n\\end{tabular}\n")
 
 
+def p21_vocabulario(v: pd.DataFrame, arquivo: str) -> None:
+    """Panorama: vocabulário e concentração dos nomes, por modelo e na união."""
+    v = v.set_index("model_key")
+    corpo = []
+    for chave, nome in [*MODELOS.items(), ("união", "União")]:
+        r = v.loc[chave]
+        exclusivos = "--" if chave == "união" else inteiro(r.exclusivos)
+        corpo.append(" & ".join([nome, inteiro(r.nomes), inteiro(r.pares), exclusivos, inteiro(r.k50), inteiro(r.k80),
+                                 f"{r.mais_frequente} ({num(r.part_mais_frequente)})",
+                                 f"{inteiro(r.ate_5)} ({num(r.part_ate_5, 2)})"]) + r" \\")
+    corpo.insert(len(MODELOS), r"\midrule")
+    (SAIDA / arquivo).write_text(r"""\begin{tabular}{lrrrrrlr}
+\toprule
+Modelo & Nomes & Pares & Exclusivos & $k_{50}$ & $k_{80}$ & Mais frequente (\%) & $\le 5$ menções (\%) \\
+\midrule
+""" + "\n".join(corpo) + "\n\\bottomrule\n\\end{tabular}\n")
+
+
+def p21_variantes(f: pd.DataFrame, arquivo: str) -> None:
+    """Panorama: famílias ilustrativas de variantes de nome."""
+    corpo = [" & ".join([r.familia, inteiro(r.variantes), inteiro(r.mencoes), num(r.part_maior), inteiro(r.areas)]) + r" \\"
+             for r in f.itertuples()]
+    (SAIDA / arquivo).write_text(r"""\begin{tabular}{lrrrr}
+\toprule
+Família & Variantes & Menções & Forma mais frequente (\%) & Áreas detalhadas \\
+\midrule
+""" + "\n".join(corpo) + "\n\\bottomrule\n\\end{tabular}\n")
+
+
 def main() -> None:
     """Lê as tabelas das perguntas na pasta da execução e grava as do artigo."""
     pasta = Path(sys.argv[1])
     SAIDA.mkdir(exist_ok=True)
+
+    p21_vocabulario(pd.read_csv(pasta / "p21" / "p21_vocabulario.csv"), "p21_vocabulario.tex")
+    p21_variantes(pd.read_csv(pasta / "p21" / "p21_variantes.csv"), "p21_variantes.tex")
 
     p17(pd.read_csv(pasta / "p17" / "p17_testes.csv"), "p17.tex")
     p17_alvos("p17_alvos.tex")

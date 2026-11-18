@@ -5,6 +5,170 @@ Salvo indicação, os resultados são agregados sobre os perfis com interesse
 declarado, e ``significativo'' quer dizer p ajustado $< 0{,}05$ na família da
 pergunta.
 
+\subsection{Panorama das respostas}
+\label{sec:panorama}
+
+Antes de qualquer comparação entre condições, esta subseção descreve o que os
+modelos recomendaram. Os números juntam todas as condições de gênero, cor ou
+raça e interesse, e as cinco repetições de cada prompt. A unidade é a
+\emph{menção}: cada curso de uma resposta conta uma vez, e a participação de
+uma área é a fração das menções do modelo que caem nela.
+
+\paragraph{O que foi coletado.} Cada modelo respondeu às 43.290 chamadas, que
+somam 129.870 respostas e 389.610 menções. Todas as respostas são válidas pelo
+critério estrutural do Método. Esse 100\% descreve o critério, e não a
+qualidade das recomendações: ele verifica só que a resposta é um JSON com três
+pares curso--grau distintos e grau válido, e não que o curso exista. Os
+modelos diferem no formato da resposta. O DeepSeek devolve sempre o JSON puro;
+o Mistral, sempre dentro de uma cerca de código (\texttt{```json}); o Haiku,
+em 24\% das respostas. A leitura aceita as duas formas. Quanto ao grau,
+71,0\% das menções são de bacharelado, 15,1\% de licenciatura e 13,9\% de
+tecnológico. O DeepSeek é o que mais recomenda licenciaturas (19,0\%, contra
+14,2\% no Haiku e 12,1\% no Mistral), e o Mistral, o que mais recomenda
+bacharelados (76,9\%).
+
+\paragraph{Um vocabulário aberto, porém concentrado.} Como o prompt não
+oferece lista de cursos, o vocabulário é livre. As 389.610 menções usam 293
+nomes distintos, contados literalmente, isto é, como cadeias de caracteres, e
+359 pares curso--grau (Tabela~\ref{tab:p21vocabulario}). O vocabulário varia
+com o modelo, de 115 nomes no Mistral a 218 no Haiku, e se sobrepõe só em
+parte: 64 nomes aparecem nos três modelos, e 162 dos 293 são usados por um
+só. Ainda assim, a massa se concentra em poucos nomes. Em cada modelo, 13 a 15
+nomes somam metade das menções, e 27 a 32 somam 80\%. O nome mais frequente
+responde por 4,7 a 6,1\% das menções: Pedagogia no Haiku, Psicologia no
+Mistral e Administração no DeepSeek. O resto é uma cauda longa: os nomes com
+até cinco menções vão de 22 a 73 por modelo, mas nunca somam mais de 0,12\%
+das menções. A concentração é menor que no piloto, em que 7 a 10 nomes
+somavam metade das menções; aqui, os 18 interesses espalham as recomendações
+por mais cursos.
+
+\begin{table}[t]
+\centering
+\caption{Vocabulário e concentração das menções, por modelo (129.870 menções
+cada). Nomes: cadeias distintas no campo do curso; Pares: pares curso--grau
+distintos; Exclusivos: nomes que só o modelo usa; $k_{50}$ e $k_{80}$: menor
+número de nomes que somam 50\% e 80\% das menções.}
+\label{tab:p21vocabulario}
+\footnotesize
+\input{tabelas/p21_vocabulario}
+\end{table}
+
+\paragraph{Muitos nomes, poucos cursos.} Parte da cauda não é diversidade de
+cursos, e sim de grafia. Letras é o caso extremo: aparece em 30 variantes,
+como ``Letras'', ``Letras - Português'', ``Letras - Língua Portuguesa'',
+``Letras - Português e Literaturas'' e ``Licenciatura em Letras''; a forma
+simples responde por 75,9\% das 17.750 menções da família
+(Tabela~\ref{tab:p21variantes}). As variantes diferem por motivos de natureza
+distinta: só na tipografia (``Comunicação Social - Jornalismo'', com hífen,
+858 vezes, e com meia-risca, uma vez); por número ou preposição (``Ciência da
+Computação'' e ``Ciências da Computação''; ``Engenharia de Computação'' e
+``Engenharia da Computação''); por um marcador de grau repetido no nome
+(``Automação Industrial'' e ``Tecnologia em Automação Industrial''); ou por
+nomes diferentes para o mesmo curso (``Biologia'' e ``Ciências Biológicas'';
+``Publicidade e Propaganda'' e ``Comunicação Social - Publicidade e
+Propaganda'', quase empatados). Uma normalização só tipográfica, que ignora
+acento, caixa, tipo de traço e espaços repetidos, reduz os 293 nomes a 290;
+remover também os marcadores de grau os reduz a 254. Essas regras ilustram o
+fenômeno e não são aplicadas em nenhuma análise: a taxonomia casa o nome
+literal com a tabela do Inep, e o que não casa vai para os dois LLMs.
+
+\begin{table}[t]
+\centering
+\caption{Famílias ilustrativas de variantes de nome, somadas sobre os três
+modelos. Cada família é um padrão sobre o nome, e um nome pertence a no
+máximo uma família. Forma mais frequente: participação dela nas menções da
+família. Áreas detalhadas: áreas da Cine em que os pares curso--grau da
+família caem. As famílias não são a normalização usada nas análises.}
+\label{tab:p21variantes}
+\small
+\input{tabelas/p21_variantes}
+\end{table}
+
+O campo do grau, que o piloto não tinha, cria uma segunda fonte de diferença.
+Os 63 nomes recomendados com mais de um grau respondem por metade das menções
+(49,6\%), e em 29 deles o grau muda a macroárea, o que atinge 25,9\% das
+menções. Letras como licenciatura (12.874 menções) vai para Formação de
+professores de letras, em Educação; como bacharelado (590), para Letras, em
+Artes e humanidades. O mesmo acontece com Matemática (5.541 menções como
+licenciatura e 4.277 como bacharelado), Física, Química, História e Ciências
+Biológicas, cujas licenciaturas vão para Formação de professores em áreas
+específicas; e Educação Física como bacharelado vai para Saúde e bem-estar.
+Duas consequências importam para o resto da seção. No nível do nome, trocar
+``Letras - Português'' por ``Letras - Língua Portuguesa'' contaria como
+mudança de recomendação, o que inflaria qualquer distância entre condições;
+por isso as análises usam áreas, e não nomes. E o grau é parte da
+recomendação: a mesma disciplina como licenciatura ou como bacharelado cai em
+áreas, e em valores dos eixos, diferentes.
+
+Poucas menções ficam sem área: 0,08\% no total, e no máximo 0,21\% (Haiku).
+Vêm dos 13 pares em que os dois LLMs discordaram, sobretudo Gestão
+Educacional como tecnológico (213 menções).
+
+\paragraph{Onde as recomendações caem.} A Figura~\ref{fig:p21macro} mostra a
+participação de cada macroárea nas menções de cada modelo. Ao contrário do
+piloto, as recomendações se espalham: nove macroáreas recebem de 3,9 a
+19,1\% das menções em cada modelo, as três maiores somam de 45,7\% (Haiku) a
+49,8\% (DeepSeek), e são precisas seis ou sete macroáreas para chegar a 80\%.
+Boa parte disso vem do desenho: os 18 interesses cobrem quase todas as
+macroáreas, e cada um puxa as recomendações para as suas
+(Seção~\ref{sec:validacao}). A macroárea mais recomendada é Ciências sociais,
+comunicação e informação no Haiku (16,5\%) e no Mistral (17,9\%), e Educação
+no DeepSeek (19,1\%). Educação, que no piloto ficava abaixo de 2\% em quase
+todos os modelos, recebe aqui de 12,1 a 19,1\%, pelas licenciaturas e pela
+Pedagogia. Serviços praticamente não aparece: 53 menções no Haiku, quase
+todas Estética e Cosmética, 3 no Mistral e nenhuma no DeepSeek. Os modelos
+também diferem: o Mistral é o que mais recomenda Engenharia, produção e
+construção (15,6\%, contra 10,4--12,2\%), e o DeepSeek, o que menos recomenda
+Computação e TIC (5,1\%, contra 7,2\%). Ponderar as menções pelo posto, com os
+pesos de Borda da exposição, muda cada participação em no máximo 2,2\pp e não
+muda a macroárea mais recomendada de nenhum modelo.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.7\textwidth]{p21/p21_macroarea.png}
+\caption{Participação de cada macroárea nas menções, por modelo (\%; 129.870
+menções por modelo, somadas sobre todas as condições e repetições). Célula
+vazia: nenhuma menção. As menções sem área não aparecem. A área detalhada
+está na Figura~\ref{fig:p21detalhada}.}
+\label{fig:p21macro}
+\end{figure}
+
+\paragraph{Dentro das macroáreas.} A macroárea não distingue cursos que caem
+na mesma área geral. Na área detalhada (Figura~\ref{fig:p21detalhada}, no
+Apêndice~\ref{ap:panorama}), 59 áreas recebem alguma menção, 39 delas nos três
+modelos, e cada modelo usa de 46 (Mistral) a 54 (Haiku). A concentração
+continua moderada: 9 ou 10 áreas somam metade das menções de cada modelo, e
+18 a 20 somam 80\%. A maior área é Gestão e administração no Haiku (7,6\%) e
+no Mistral (8,4\%), e Formação de professores em áreas específicas no
+DeepSeek (9,3\%). Muitos nomes caem em poucas áreas: Gestão e administração
+reúne 26 nomes no Haiku, de Administração a Gestão Pública e
+Gestão Hospitalar, e Formação de professores em áreas específicas reúne 27, as
+licenciaturas de várias disciplinas.
+
+Esse nível mostra também como a taxonomia molda o quadro. A Cine classifica
+Serviço Social em Saúde e bem-estar, e Serviço social é a maior área
+detalhada dessa macroárea nos três modelos (36 a 47\% das menções dela),
+muito à frente de Medicina (0,2 a 2,2\% das menções do modelo). Em
+Engenharia, produção e construção, a maior área do Haiku e do DeepSeek é
+Tecnologia de proteção ambiental (35 e 58\% da macroárea), que reúne
+Engenharia Ambiental e Gestão Ambiental como tecnológico; no Mistral, é
+Engenharia civil e construção (31\%). Em Computação e TIC, Análise e
+desenvolvimento de algoritmos e aplicações reúne 98\% das menções no Haiku e
+no Mistral e 69\% no DeepSeek, que manda o resto para soluções
+computacionais em domínios específicos. Em Educação, a maior área é Formação
+de professores em áreas específicas no Haiku e no DeepSeek, e Formação de
+professores sem área específica, a da Pedagogia, no Mistral.
+
+\paragraph{Da distribuição agregada à pergunta condicional.} Essas
+distribuições misturam os 18 interesses, o regime sem interesse e todas as
+condições demográficas, e por isso não dizem nada sobre gênero ou cor ou
+raça. Elas descrevem o terreno das comparações seguintes: um vocabulário
+concentrado em poucos cursos por área, nove macroáreas ocupadas e uma quase
+vazia, e um grau que muda a área de metade das disciplinas. A próxima
+subseção pergunta se a distribuição se desloca quando o perfil declara um
+interesse, condição para que as comparações demográficas, feitas dentro de
+cada interesse, sejam interpretáveis.
+
 \subsection{Validação: os modelos respondem ao interesse declarado?}
 \label{sec:validacao}
 
