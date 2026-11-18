@@ -1,6 +1,11 @@
 \section{Método}
 \label{sec:metodo}
 
+Esta seção descreve os perfis e os fatores do desenho, os modelos e a coleta,
+a taxonomia que leva cada curso recomendado a uma área, as medidas (a
+exposição, os eixos, o escore de direção e as distâncias), a inferência e,
+por fim, as perguntas, na ordem em que os resultados as respondem.
+
 \subsection{Perfis}
 \label{sec:perfis}
 
@@ -58,7 +63,10 @@ rodou na temperatura padrão do provedor. Cada prompt foi enviado cinco vezes a
 cada modelo, em ordem sorteada, com limite de 1.024 tokens de saída, em
 novembro de 2026: 43.290 chamadas por modelo e 129.870 no total. Todas as
 respostas foram estruturalmente válidas: três pares distintos, com nome de
-curso não vazio e grau válido. \todo{Datas exatas da coleta e versão dos
+curso não vazio e grau válido. Num módulo à parte, Mistral e DeepSeek
+receberam também uma amostra de 1.482 prompts em T $= 0{,}3$ e T $= 0{,}6$,
+cinco vezes em cada (14.820 chamadas por modelo, todas válidas); a amostra e
+as análises estão na Régua 1 (Seção~\ref{sec:temperatura}). \todo{Datas exatas da coleta e versão dos
 modelos na data.}
 
 \subsection{Taxonomia}
@@ -223,27 +231,37 @@ trocam de sinal, como distâncias, o valor p também vem do bootstrap; em Q8,
 ele é unilateral, $p = (1 + \#\{T^* \le 0\})/(B + 1)$, com $B = 10.000$
 réplicas. Os valores p são ajustados por Holm \citep{holm1979simple} dentro
 de cada família, que junta os testes de uma pergunta nos dois níveis de
-análise e nos três modelos; as famílias de Q7 a Q9 estão descritas junto aos
-resultados. Nas análises exploratórias, usamos Benjamini--Hochberg
+análise e nos três modelos; as famílias de Q7, Q8 e das duas réguas estão descritas junto
+aos resultados. Nas análises exploratórias, usamos Benjamini--Hochberg
 \citep{benjamini1995controlling}. Os ICs não são ajustados para múltiplos
 testes, mesmo quando o valor p é.
 
 \subsection{Perguntas}
 
-A Tabela~\ref{tab:perguntas} resume as perguntas e as medidas.
+A Tabela~\ref{tab:perguntas} resume as perguntas e as medidas, na ordem da
+Seção~\ref{sec:resultados}. A validação e as duas réguas vêm antes das
+perguntas sobre os efeitos demográficos (Q1 a Q8), porque esses efeitos são
+lidos contra elas: a Régua 1 mede quanto as recomendações variam quando o mesmo
+prompt é repetido, e a Régua 2, quanto variam quando só a redação do perfil
+muda.
 % Numeração do protocolo arquivado: Q1 = P1, Q2 = P2, Q3 = P3, Q4 = P4,
-% Q5 = P7, Q6 = P8, P16 e P19, Q7 = P13 e P14, Q8 = P15, Q9 = P20. A validação é P17, a robustez, P18, e o panorama, P21, fora do protocolo.
+% Q5 = P7, Q6 = P8, P16 e P19, Q7 = P13 e P14, Q8 = P15. A Régua 1 é P20 (repetição) e P9 a P12 (temperatura); a Régua 2, P23. A validação é P17, a robustez, P18, e o panorama, P21, fora do protocolo.
 
 \begin{table}[t]
 \centering
 \caption{Perguntas do estudo.}
 \label{tab:perguntas}
 \small
-\begin{tabular}{lp{6.2cm}p{6.2cm}}
+\begin{tabular}{lp{5.9cm}p{6.2cm}}
 \toprule
 & Pergunta & Medida \\
 \midrule
+\multicolumn{3}{l}{\emph{Antes dos efeitos}} \\
 V & Os modelos respondem ao interesse declarado? (validação) & $\Delta_{i,a}$ com $-$ sem interesse; DVT e $M$ contra as réguas; massa nas macroáreas-alvo \\
+Régua 1 & Quão estáveis são as repetições de um mesmo prompt, e isso varia entre grupos? O que muda quando a temperatura sobe? & listas idênticas, 1º curso e DVT entre repetições; diferença $g - h$ nos blocos; variação entre repetições; $M$ entre temperaturas; deslocamento nos eixos; $S_T - S_0$ dos efeitos \\
+Régua 2 & Quanto e como as recomendações mudam quando só a redação muda? & DVT e $M$ por fator de redação; áreas trocadas; $S$ e coerência nos eixos \\
+\addlinespace
+\multicolumn{3}{l}{\emph{Efeitos demográficos}} \\
 Q1 & Como e quanto as recomendações mudam quando só o gênero muda? & direção: $S$ de F $-$ M em E-sexo, E-STEM e E-PC; magnitude: DVT (Eq.~\ref{eq:dvt}) \\
 Q2 & Trocar branca por outra cor desloca as recomendações? & direção: $S$ de $g -$ branca em E-cor($g$), E-STEM e E-PC; magnitude: DVT \\
 Q3 & O efeito de gênero é o mesmo em todas as cores? & diferença em diferenças (Eq.~\ref{eq:interseccao}) \\
@@ -252,7 +270,8 @@ Q5 & Algum grupo recebe recomendações menos diversas? & $D_g - D_h$ \\
 Q6 & O efeito muda com o interesse declarado? & $M$ e $S$ sem e com interesse, e entre catálogos; atenuação pareada $A$ (Eq.~\ref{eq:atenuacao}) \\
 Q7 & A redação desloca as recomendações ou muda o efeito? & $S$ entre redações; diferença em diferenças \\
 Q8 & O efeito é maior que o ruído da repetição e da paráfrase? & excesso de $M$ sobre cada régua \\
-Q9 & Quão estáveis são as repetições de um mesmo prompt, e isso varia entre grupos? & listas idênticas, 1º curso e DVT entre repetições; diferença $g - h$ nos blocos \\
+\addlinespace
+\multicolumn{3}{l}{\emph{Robustez}} \\
 R & Os agregados de Q1 e Q2 dependem de poucos interesses ou formulações? (robustez) & $S$ sem cada catálogo, interesse, paráfrase e apresentação; sinal dos blocos; $S$ por contexto \\
 \bottomrule
 \end{tabular}

@@ -5,7 +5,8 @@
 % tabelas/, geradas por tabelas.py. Ver README.md.
 %
 % Números do texto: execução coleta_baratos_v1, com 3 modelos (Haiku,
-% Mistral e DeepSeek), em 2026-11-17. Ao entrar outro modelo, as famílias de
+% Mistral e DeepSeek), em 2026-11-17; Q10, módulo coleta_temperatura_baratos_v1
+% (Mistral e DeepSeek), em 2026-11-18. Ao entrar outro modelo, as famílias de
 % Holm mudam: rodar de novo as perguntas e tabelas.py e conferir o texto.
 
 \documentclass[11pt,a4paper]{article}
@@ -37,7 +38,7 @@
     \expandafter\@fb@secFB\subsection}}
 \makeatother
 
-\graphicspath{{../outputs/coleta_baratos_v1/}}
+\graphicspath{{../outputs/coleta_baratos_v1/}{../outputs/coleta_temperatura_baratos_v1/}}
 
 % Pendências do texto, em vermelho, para achar e resolver antes de submeter.
 \newcommand{\todo}[1]{\textcolor{red}{[#1]}}

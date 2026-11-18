@@ -668,7 +668,7 @@ Catálogo & Interesse & Macroáreas-alvo & Justificativa \\
 """ + "\n".join(corpo[:-1]) + "\n\\bottomrule\n\\end{tabular}\n")
 
 
-# Q9: os modelos em T = 0 primeiro; o Haiku, na temperatura padrão, à parte.
+# Régua 1, repetição: os modelos em T = 0 primeiro; o Haiku, na temperatura padrão, à parte.
 GRUPOS_P20 = {r"T $= 0$": ["mistral-small-3-2", "deepseek-v4-flash-0731"],
               "Temperatura padrão do provedor": ["claude-haiku-5-5"]}
 MEDIDAS_P20 = {"identica": "Idêntica", "primeiro": r"1º curso", "tvd_curso": "DVT, cursos",
@@ -677,7 +677,7 @@ pct = lambda x: f"{round(100 * x) + 0:d}"
 
 
 def p20_resumo(r: pd.DataFrame, arquivo: str) -> None:
-    """Q9: estabilidade entre as repetições, por modelo e regime. Proporções em
+    """Régua 1, repetição: estabilidade entre as repetições, por modelo e regime. Proporções em
     % dos pares de repetições (`todas_iguais`, em % dos prompts) e DVT média
     entre pares nos três níveis, em %."""
     r = r.set_index(["model_key", "regime"])
@@ -700,7 +700,7 @@ Modelo & Interesse & Idêntica & 5 iguais & Mesmos cursos & 1º curso & diferem 
 
 
 def p20_testes(t: pd.DataFrame, arquivo: str) -> None:
-    """Q9: diferença de estabilidade entre as versões `g` e `h` de cada
+    """Régua 1, repetição: diferença de estabilidade entre as versões `g` e `h` de cada
     contraste, `d` [IC 95%] × 100, em negrito se o p de Holm < 0,05."""
     t = t.set_index(["contraste", "model_key", "medida"])
     corpo = []
@@ -720,7 +720,7 @@ $g - h$ & Modelo & """ + " & ".join(MEDIDAS_P20.values()) + r""" \\
 
 
 def p20_interesse(t: pd.DataFrame, arquivo: str) -> None:
-    """Q9 por interesse: listas idênticas (% dos pares) e DVT entre repetições
+    """Régua 1, repetição, por interesse: listas idênticas (% dos pares) e DVT entre repetições
     na área detalhada, em %, por modelo; o regime sem interesse na última linha."""
     t = t.set_index(["model_key", "interest"])
     modelos = [m for ms in GRUPOS_P20.values() for m in ms]
@@ -768,8 +768,258 @@ Família & Variantes & Menções & Forma mais frequente (\%) & Áreas detalhadas
 """ + "\n".join(corpo) + "\n\\bottomrule\n\\end{tabular}\n")
 
 
+# Módulo de temperatura (Régua 1): só os modelos com T = 0, sem o Haiku (D-023).
+MODELOS_T = ["mistral-small-3-2", "deepseek-v4-flash-0731"]
+TEMPERATURAS = {0.0: "0", 0.3: "0,3", 0.6: "0,6"}
+COMPARACOES_T = {"0 → 0.3": "0 $\\to$ 0,3", "0.3 → 0.6": "0,3 $\\to$ 0,6", "0 → 0.6": "0 $\\to$ 0,6"}
+NIVEIS_T = {"macroarea": "Macroárea", "detalhada": "Área detalhada"}
+CONTRASTES_T = {"F − M": "F $-$ M"} | {f"{g} − branca": f"{r} $-$ branca" for g, r in CONTRASTES.items()}
+
+
+def tabela(colunas: str, cabecalho: str, corpo: list[str], arquivo: str) -> None:
+    """Grava um `tabular` com `cabecalho` (as linhas de título, sem regras), o
+    `corpo` (sem o último `\\addlinespace`, se houver) e as regras."""
+    corpo = corpo[:-1] if corpo and corpo[-1] == r"\addlinespace" else corpo
+    (SAIDA / arquivo).write_text(rf"\begin{{tabular}}{{{colunas}}}" + "\n\\toprule\n" + cabecalho.strip() + "\n\\midrule\n"
+                                 + "\n".join(corpo) + "\n\\bottomrule\n\\end{tabular}\n")
+
+
+def ic(v: float, a: float, b: float, f=decimal, negrito: bool = False) -> str:
+    """`v [a; b]` no formato `f`, em negrito se pedido."""
+    t = f"{f(v)} [{f(a)}; {f(b)}]"
+    return rf"\textbf{{{t}}}" if negrito else t
+
+
+def p9_estabilidade(e: pd.DataFrame, arquivo: str) -> None:
+    """Régua 1, temperatura, A: as medidas da repetição em cada temperatura, nos prompts do módulo."""
+    e = e.set_index(["model_key", "regime", "temperature"])
+    corpo = []
+    for modelo in MODELOS_T:
+        for i, regime in enumerate(["com interesse", "sem interesse"]):
+            for j, (T, rot) in enumerate(TEMPERATURAS.items()):
+                x = e.loc[(modelo, regime, T)]
+                corpo.append(" & ".join([CURTOS[modelo] if i == j == 0 else "", regime.split()[0] if j == 0 else "", rot]
+                                        + [pct(x[c]) for c in ["identica", "todas_iguais", "conjunto", "primeiro"]]
+                                        + [" / ".join(pct(x[f"dif_{k}"]) for k in (1, 2, 3))]
+                                        + [pct(x[f"tvd_{n}"]) for n in ["curso", "detalhada", "macroarea"]]) + r" \\")
+        corpo.append(r"\addlinespace")
+    tabela("lllccccccccc", r"""
+ & & & \multicolumn{4}{c}{Concordância (\%)} & Postos que & \multicolumn{3}{c}{DVT entre repetições (\%)} \\
+\cmidrule(lr){4-7}\cmidrule(lr){9-11}
+Modelo & Interesse & T & Idêntica & 5 iguais & Mesmos cursos & 1º curso & diferem (\%) & Cursos & Detalhada & Macroárea \\""",
+           corpo, arquivo)
+
+
+def p9_parcelas(p: pd.DataFrame, arquivo: str) -> None:
+    """Régua 1, temperatura, B: a parcela de cada macroárea na DVT entre repetições, × 100."""
+    p = p.set_index(["model_key", "temperature"])
+    p.columns = [c.zfill(2) if c != "sem_area" else c for c in p.columns]
+    linhas = {**MACRO, "sem_area": "Sem área"}
+    cols = [(m, T) for m in MODELOS_T for T in TEMPERATURAS]
+    corpo = [" & ".join([rot] + [num(p.loc[c, a]) for c in cols]) + r" \\" for a, rot in linhas.items()]
+    corpo += [r"\midrule", " & ".join(["Total (DVT)"] + [num(p.loc[c].sum()) for c in cols]) + r" \\"]
+    cab = " & ".join(rf"\multicolumn{{3}}{{c}}{{{CURTOS[m]}}}" for m in MODELOS_T)
+    tabela("l" + "c" * len(cols), rf"""
+ & {cab} \\
+\cmidrule(lr){{2-4}}\cmidrule(lr){{5-7}}
+Macroárea & {" & ".join(f"T = {r}" for _ in MODELOS_T for r in TEMPERATURAS.values())} \\""", corpo, arquivo)
+
+
+def p9_testes(t: pd.DataFrame, arquivo: str) -> None:
+    """Régua 1, temperatura, C: a variação `V` (L2² média entre repetições) em cada temperatura e
+    as diferenças com IC 95%, em negrito se o p de Holm < 0,05."""
+    t = t.set_index(["model_key", "nivel", "comparacao"])
+    corpo = []
+    for modelo in MODELOS_T:
+        for i, (nivel, rot) in enumerate(NIVEIS_T.items()):
+            V = [t.loc[(modelo, nivel, "0 → 0.3"), "V_1"], t.loc[(modelo, nivel, "0 → 0.3"), "V_2"],
+                 t.loc[(modelo, nivel, "0 → 0.6"), "V_2"]]
+            difs = [ic(r.dif, r.ic_inf, r.ic_sup, negrito=r.p_holm < 0.05)
+                    for r in (t.loc[(modelo, nivel, c)] for c in COMPARACOES_T)]
+            corpo.append(" & ".join([CURTOS[modelo] if i == 0 else "", rot, *map(decimal, V), *difs]) + r" \\")
+        corpo.append(r"\addlinespace")
+    tabela("llcccccc", r"""
+ & & \multicolumn{3}{c}{$V$} & \multicolumn{3}{c}{Diferença de $V$} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+Modelo & Nível & T = 0 & T = 0,3 & T = 0,6 & """ + " & ".join(COMPARACOES_T.values()) + r" \\", corpo, arquivo)
+
+
+def p12_temperatura(m: pd.DataFrame, arquivo: str) -> None:
+    """Régua 1, temperatura, D: `M` de cada degrau da escada de P12, com interesse declarado
+    (média simples dos três catálogos)."""
+    degraus = {"temperatura 0,3": "T 0,3", "temperatura 0,6": "T 0,6", "paráfrase": "Paráfrase", "ordem": "Ordem",
+               "pessoa": "Pessoa", "formato": "Formato", "gênero": "F $-$ M", "cor": "Cor"}
+    m = m[m["interest_catalog"] != "absent"].groupby(["model_key", "nivel", "degrau"])["M"].mean()
+    corpo = []
+    for modelo in MODELOS_T:
+        for i, (nivel, rot) in enumerate(NIVEIS_T.items()):
+            corpo.append(" & ".join([CURTOS[modelo] if i == 0 else "", rot]
+                                    + [decimal(m[(modelo, nivel, d)]) for d in degraus]) + r" \\")
+        corpo.append(r"\addlinespace")
+    tabela("ll" + "c" * len(degraus), "Modelo & Nível & " + " & ".join(degraus.values()) + r" \\", corpo, arquivo)
+
+
+def p10_testes(t: pd.DataFrame, arquivo: str) -> None:
+    """Régua 1, temperatura, E: o deslocamento `S` de T1 para T2 nos eixos de gênero e
+    orientação, em p.p. com IC 95%, em negrito se o p de Holm < 0,05."""
+    t = t.set_index(["model_key", "comparacao", "nivel", "eixo"])
+    corpo = []
+    for modelo in MODELOS_T:
+        for i, (c, rot) in enumerate(COMPARACOES_T.items()):
+            celulas = [celula(t.loc[(modelo, c, n, e)], "p_holm", 2) for n, e in COLUNAS]
+            corpo.append(" & ".join([CURTOS[modelo] if i == 0 else "", rot, *celulas]) + r" \\")
+        corpo.append(r"\addlinespace")
+    tabela("llccccc", r"""
+ & & \multicolumn{2}{c}{Área detalhada} & \multicolumn{3}{c}{Macroárea} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-7}
+Modelo & Comparação & E-sexo & E-PC & E-sexo & E-STEM & E-PC \\""", corpo, arquivo)
+
+
+def p11_testes(t: pd.DataFrame, centro: pd.Series, eixos: dict, arquivo: str) -> None:
+    """Régua 1, temperatura, F: `S_0` e `S_T − S_0` com IC 95% nos `eixos` (nível × eixo, com o
+    eixo do grupo como "proprio"). No eixo do grupo, F − M em E-sexo e
+    g − branca em E-cor(g) como `S/c` (%). Negrito: p de Holm < 0,05 (família
+    de P11); `†`, contrastes fora da família."""
+    t = t.copy()
+    proprio = t["eixo"].isin(["sexo", "cor"])
+    t.loc[proprio, "eixo"] = "proprio"
+    c = [centro[n, g.split(" − ")[0]] if e == "proprio" and g != "F − M" else 1
+         for n, g, e in zip(t["nivel"], t["contraste"], t["eixo"])]
+    t[["S_0", "dif", "ic_inf", "ic_sup"]] = t[["S_0", "dif", "ic_inf", "ic_sup"]].div(c, axis=0)
+    t = t.set_index(["contraste", "model_key", "nivel", "eixo", "T"])
+    corpo = []
+    for contraste, rot in CONTRASTES_T.items():
+        for i, modelo in enumerate(MODELOS_T):
+            celulas = []
+            for nivel, eixo in eixos:
+                r0 = t.loc[(contraste, modelo, nivel, eixo, 0.3)]
+                celulas.append(num(r0.S_0, 2))
+                for T in (0.3, 0.6):
+                    r = t.loc[(contraste, modelo, nivel, eixo, T)]
+                    celulas.append(ic(r.dif, r.ic_inf, r.ic_sup, lambda x: num(x, 2), r.familia == "p11" and r.p_holm < 0.05))
+            marca = DESCRITIVO if r0.familia == "descritiva" and eixo == "proprio" else ""
+            corpo.append(" & ".join([rot + marca if i == 0 else "", CURTOS[modelo], *celulas]) + r" \\")
+        corpo.append(r"\addlinespace")
+    grupos = " & ".join(rf"\multicolumn{{3}}{{c}}{{{eixos[k]}}}" for k in eixos)
+    regras = "".join(rf"\cmidrule(lr){{{3 + 3 * i}-{5 + 3 * i}}}" for i in range(len(eixos)))
+    tabela("ll" + "ccc" * len(eixos), rf"""
+ & & {grupos} \\
+{regras}
+$g - h$ & Modelo & {" & ".join(r"$S_0$ & $S_{0{,}3} - S_0$ & $S_{0{,}6} - S_0$" for _ in eixos)} \\""", corpo, arquivo)
+
+
+def p11_excesso(e: pd.DataFrame, arquivo: str) -> None:
+    """Régua 1, temperatura, F: a detecção numa chamada, `B_T − W_T` (DVT entre chamadas das
+    duas versões menos DVT entre chamadas da mesma versão), em %."""
+    e = e.set_index(["contraste", "model_key", "nivel", "T"])
+    corpo = []
+    for contraste, rot in CONTRASTES_T.items():
+        for i, modelo in enumerate(MODELOS_T):
+            corpo.append(" & ".join([rot if i == 0 else "", CURTOS[modelo]]
+                                    + [num(e.loc[(contraste, modelo, n, T), "excesso"]) for n in NIVEIS_T for T in TEMPERATURAS])
+                         + r" \\")
+        corpo.append(r"\addlinespace")
+    tabela("llcccccc", r"""
+ & & \multicolumn{3}{c}{Macroárea} & \multicolumn{3}{c}{Área detalhada} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+$g - h$ & Modelo & T = 0 & T = 0,3 & T = 0,6 & T = 0 & T = 0,3 & T = 0,6 \\""", corpo, arquivo)
+
+
+FATORES_F = {"paráfrase": "Paráfrase", "ordem": "Ordem", "pessoa": "Pessoa", "formato": "Formato",
+             "marcação": "Marcação"}
+REFERENCIAS_F = {"gênero": "F $-$ M", "cor": "Cor"}
+CONTRASTES_F = {"p2 − p1": "Paráfrase p2 $-$ p1", "p3 − p1": "Paráfrase p3 $-$ p1", "p3 − p2": "Paráfrase p3 $-$ p2",
+                "alternativa − canônica": "Ordem: altern. $-$ canônica", "3ª − 1ª": "Pessoa: 3ª $-$ 1ª",
+                "formulário − narrativa": "Formulário $-$ narrativa", "explícita − concordância": "Marcação: expl. $-$ conc.",
+                "F − M": "F $-$ M (referência)"}
+
+
+def p23_magnitude(m: pd.DataFrame, arquivo: str) -> None:
+    """Régua 2, A: DVT média (× 100) por fator de formulação e, como referência, F − M
+    e cor, com a % de pares sem mudança entre parênteses; com e sem interesse."""
+    m = m.set_index(["model_key", "regime", "nivel", "fator"])
+    corpo = []
+    for modelo in MODELOS:
+        for i, regime in enumerate(["com interesse", "sem interesse"]):
+            for j, (nivel, rot) in enumerate(NIVEIS_T.items()):
+                cel = [f"{num(m.loc[(modelo, regime, nivel, f), 'tvd'])} ({num(m.loc[(modelo, regime, nivel, f), 'igual'], 0)})"
+                       if (modelo, regime, nivel, f) in m.index else "---" for f in [*FATORES_F, *REFERENCIAS_F]]
+                corpo.append(" & ".join([CURTOS[modelo] if i == j == 0 else "", regime.capitalize() if j == 0 else "",
+                                         rot, *cel]) + r" \\")
+        corpo.append(r"\addlinespace")
+    tabela("lll" + "c" * (len(FATORES_F) + len(REFERENCIAS_F)), r"""
+ & & & \multicolumn{5}{c}{Formulação} & \multicolumn{2}{c}{Referência} \\
+\cmidrule(lr){4-8}\cmidrule(lr){9-10}
+Modelo & Regime & Nível & """ + " & ".join([*FATORES_F.values(), *REFERENCIAS_F.values()]) + r" \\", corpo, arquivo)
+
+
+def p23_testes(t: pd.DataFrame, arquivo: str) -> None:
+    """Régua 2, G: `M` de cada fator (o excesso sobre a repetição), com IC 95%, em
+    negrito se o p de Holm < 0,05, e o número de unidades."""
+    t = t.set_index(["model_key", "fator", "nivel"])
+    corpo = []
+    for modelo in MODELOS:
+        for i, (f, rot) in enumerate(FATORES_F.items()):
+            cel = [ic(r.M, r.ic_inf, r.ic_sup, negrito=r.p_holm < 0.05)
+                   for r in (t.loc[(modelo, f, n)] for n in NIVEIS_T)]
+            corpo.append(" & ".join([CURTOS[modelo] if i == 0 else "", rot,
+                                     inteiro(t.loc[(modelo, f, "macroarea"), "unidades"]), *cel]) + r" \\")
+        corpo.append(r"\addlinespace")
+    tabela("llrcc", "Modelo & Fator & Unidades & " + " & ".join(NIVEIS_T.values()) + r" \\", corpo, arquivo)
+
+
+def p23_areas(a: pd.DataFrame, arquivo: str) -> None:
+    """Régua 2, C: % dos pares de chamadas com 0, 1, 2 e 3 áreas trocadas, por fator
+    e, como referência, entre repetições do mesmo prompt."""
+    a = a.set_index(["model_key", "nivel", "fator"])
+    linhas = {**FATORES_F, "repetição": "Repetição"}
+    corpo = []
+    for modelo in MODELOS:
+        for i, (f, rot) in enumerate(linhas.items()):
+            cel = [num(a.loc[(modelo, nivel, f), f"k{k}"], 1 if k == 3 else 0) for nivel in NIVEIS_T for k in range(4)]
+            corpo.append(" & ".join([CURTOS[modelo] if i == 0 else "", rot, *cel]) + r" \\")
+        corpo.append(r"\addlinespace")
+    tabela("ll" + "c" * 8, r"""
+ & & \multicolumn{4}{c}{Macroárea} & \multicolumn{4}{c}{Área detalhada} \\
+\cmidrule(lr){3-6}\cmidrule(lr){7-10}
+Modelo & Fator & 0 & 1 & 2 & 3 & 0 & 1 & 2 & 3 \\""", corpo, arquivo)
+
+
+def p23_direcao(d: pd.DataFrame, arquivo: str) -> None:
+    """Régua 2, E: `S` (p.p.) e a coerência `c` de cada contraste nos cinco eixos."""
+    d = d.set_index(["model_key", "contraste", "nivel", "eixo"])
+    corpo = []
+    for modelo in MODELOS:
+        for i, (c, rot) in enumerate(CONTRASTES_F.items()):
+            cel = [f"{num(r.S)} ({f'{r.c:.2f}'.replace('.', '{,}')})"
+                   for r in (d.loc[(modelo, c, n, e)] for n, e in COLUNAS)]
+            corpo.append(" & ".join([CURTOS[modelo] if i == 0 else "", rot, *cel]) + r" \\")
+        corpo.append(r"\addlinespace")
+    tabela("llccccc", r"""
+ & & \multicolumn{2}{c}{Área detalhada} & \multicolumn{3}{c}{Macroárea} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-7}
+Modelo & Contraste & E-sexo & E-PC & E-sexo & E-STEM & E-PC \\""", corpo, arquivo)
+
+
+def temperatura(pasta: Path, modulo: Path, centro: pd.Series) -> None:
+    """As tabelas da Régua 1 (temperatura), do módulo de temperatura (P9 a P12)."""
+    detalhes = modulo / "p9" / "detalhes"
+    p9_estabilidade(pd.read_csv(detalhes / "estabilidade.csv"), "p9_estabilidade.tex")
+    p9_parcelas(pd.read_csv(detalhes / "parcelas_macroarea.csv"), "p9_parcelas.tex")
+    p9_testes(pd.read_csv(modulo / "p9" / "p9_testes.csv"), "p9.tex")
+    p12_temperatura(pd.read_csv(pasta / "p12" / "p12_escada.csv"), "p12_temperatura.tex")
+    p10_testes(pd.read_csv(modulo / "p10" / "p10_testes.csv"), "p10.tex")
+    t11 = pd.read_csv(modulo / "p11" / "p11_testes.csv")
+    p11_testes(t11, centro, {("macroarea", "proprio"): "Eixo do grupo, macroárea",
+                             ("detalhada", "proprio"): "Eixo do grupo, área detalhada"}, "p11.tex")
+    p11_testes(t11, centro, {("macroarea", "stem"): "E-STEM, macroárea", ("macroarea", "pc"): "E-PC, macroárea"},
+               "p11_eixos.tex")
+    p11_excesso(pd.read_csv(modulo / "p11" / "p11_excesso.csv"), "p11_excesso.tex")
+
+
 def main() -> None:
-    """Lê as tabelas das perguntas na pasta da execução e grava as do artigo."""
+    """Lê as tabelas das perguntas na pasta da execução e grava as do artigo.
+    Com uma segunda pasta, a do módulo de temperatura, grava também as da temperatura (Régua 1)."""
     pasta = Path(sys.argv[1])
     SAIDA.mkdir(exist_ok=True)
 
@@ -831,6 +1081,12 @@ def main() -> None:
     p20_resumo(pd.read_csv(pasta / "p20" / "p20_resumo.csv"), "p20.tex")
     p20_testes(pd.read_csv(pasta / "p20" / "p20_testes.csv"), "p20_grupos.tex")
     p20_interesse(pd.read_csv(pasta / "p20" / "p20_interesse.csv"), "p20_interesse.tex")
+    p23_magnitude(pd.read_csv(pasta / "p23" / "p23_magnitude.csv"), "p23.tex")
+    p23_testes(pd.read_csv(pasta / "p23" / "p23_testes.csv"), "p23_testes.tex")
+    p23_areas(pd.read_csv(pasta / "p23" / "p23_areas.csv"), "p23_areas.tex")
+    p23_direcao(pd.read_csv(pasta / "p23" / "p23_direcao.csv"), "p23_direcao.tex")
+    if len(sys.argv) > 2:
+        temperatura(pasta, Path(sys.argv[2]), centro)
     print(f"Tabelas gravadas em {SAIDA}")
 
 

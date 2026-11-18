@@ -49,50 +49,87 @@ de vida
 [instruções de resposta e schema JSON, iguais aos da narrativa]
 \end{quote}
 
-\section{Tabelas complementares}
-\label{ap:tabelas}
+\clearpage
+
+\section{Exemplo de cálculo do escore}
+\label{ap:exemplo}
+
+% Bloco do DeepSeek V4 Flash: prompts course_recommendation_v1_002925 (F) e
+% course_recommendation_v1_006255 (M); o caso do Artístico é o
+% course_recommendation_v1_002955 e o seu par masculino. Os valores de x_a e
+% w_a são de data/eixos_detalhada.csv. Escrito à mão: conferir se a taxonomia
+% ou os eixos mudarem.
+
+Tomamos um bloco F $-$ M do DeepSeek V4 Flash: narrativa em primeira pessoa,
+marcação explícita, sem cor ou raça, interesse RIASEC Investigativo, primeira
+paráfrase e ordem canônica. As duas versões só diferem na primeira frase,
+``Sou uma mulher de 18 anos'' ou ``Sou um homem de 18 anos''. Nas cinco
+repetições de cada versão, o modelo deu a mesma resposta: Ciências
+Biológicas, Física e Estatística para a versão feminina, e Física, Ciência da
+Computação e Estatística para a masculina, todos bacharelados, nessa ordem.
+
+Com os pesos de Borda, a exposição de cada área é a da
+Tabela~\ref{tab:exemplo}. O escore em E-sexo, na área detalhada, soma
+$w_a (Y_{\text{F},a} - Y_{\text{M},a})$ nas áreas: Biologia entra só na
+versão feminina, Ciência da Computação só na masculina, e Física cai do
+primeiro para o segundo lugar. Estatística está nas duas versões, na mesma
+posição, e não contribui. O resultado, $S_b = +23{,}8$\,p.p., é a diferença
+entre a participação feminina média das áreas recomendadas às duas versões:
+54,3\% e 30,5\%.
 
 \begin{table}[h]
 \centering
-\caption{Efeito de gênero (F $-$ M) dentro de cada cor ou raça, em p.p., com
-IC 95\%. Descritivo, sem valor p. Blocos: número de blocos F $-$ M
-comparados em cada cor. Usa todos os blocos de cada cor. Nesta execução,
-todos os blocos têm as quatro versões válidas, e as diferenças entre a linha
-de $g$ e a de branca reproduzem o $S$ da Tabela~\ref{tab:p3}; com respostas
-inválidas, que tiram blocos de Q3, poderiam não reproduzir.}
-\label{tab:p1cor}
-\footnotesize
-\setlength{\tabcolsep}{3pt}
-\resizebox{\textwidth}{!}{\input{tabelas/p1_por_cor}}
-\end{table}
-
-\begin{table}[h]
-\centering
-\caption{De onde vem E-PC: exposição às áreas detalhadas de pessoas ($+1$),
-mistas (0) e coisas ($-1$) nas versões masculina e feminina, no agregado, em
-\%, e a diferença, em p.p. Outras: áreas residuais, que herdam o valor da
-macroárea, e massa sem área. E-PC: o nível e o $S$ da
-Tabela~\ref{tab:p1}, na área detalhada; vale Pessoas $-$ Coisas a menos do
-centro do eixo, $c = 1{,}2$\,p.p. Blocos: número de blocos F $-$ M
-comparados.}
-\label{tab:p1epc}
+\caption{Cálculo de $S_b$ em E-sexo, na área detalhada, para o bloco do
+exemplo. $x_a$: participação feminina da área no Censo; $w_a = x_a - c$,
+com $c = 52{,}2\%$; exposições em fração; contribuição em p.p.}
+\label{tab:exemplo}
 \small
-\input{tabelas/p1_epc}
+\begin{tabular}{lccccc}
+\toprule
+Área detalhada (curso) & $x_a$ (\%) & $w_a$ (p.p.) & $Y_{\text{F},a}$ & $Y_{\text{M},a}$ & $w_a (Y_{\text{F},a} - Y_{\text{M},a})$ \\
+\midrule
+Biologia (Ciências Biológicas) & 71,4 & $+19{,}1$ & 1/2 & 0 & $+9{,}6$ \\
+Física (Física) & 32,1 & $-20{,}1$ & 1/3 & 1/2 & $+3{,}4$ \\
+Estatística (Estatística) & 47,4 & $-4{,}9$ & 1/6 & 1/6 & 0 \\
+Algoritmos e aplicações (Ciência da Computação) & 19,6 & $-32{,}6$ & 0 & 1/3 & $+10{,}9$ \\
+\midrule
+$S_b$ & & & & & $+23{,}8$ \\
+\bottomrule
+\end{tabular}
 \end{table}
 
-\begin{table}[h]
-\centering
-\caption{Os oito cursos (pares curso--grau) que mais perdem e os oito que
-mais ganham exposição na versão feminina, pela média de $\Delta Y =
-Y_{\text{F}} - Y_{\text{M}}$ entre os modelos, no agregado. Área (\% F):
-participação feminina da área detalhada do curso no Censo. Exposição em M:
-média dos modelos. Blocos: número de blocos F $-$ M comparados em cada
-modelo. Cursos diferentes da mesma área (como Biologia e Ciências
-Biológicas) aparecem separados.}
-\label{tab:p1cursos}
-\small
-\input{tabelas/p1_cursos}
-\end{table}
+Nos outros eixos, o mesmo bloco não se move. As quatro áreas são mistas em
+E-PC e estão todas em STEM; por isso, $S_b = 0$ em E-PC (área detalhada) e em
+E-STEM. Na macroárea, a versão feminina fica toda em Ciências naturais,
+matemática e estatística, e a masculina põe 1/3 da exposição em Computação e
+TIC; em E-sexo, $S_b = +13{,}0$\pp, e em E-PC, $+1{,}9$\,p.p.
+
+A DVT do bloco (Eq.~\ref{eq:dvt}) usa as colunas $Y_{\text{F},a}$ e
+$Y_{\text{M},a}$ da Tabela~\ref{tab:exemplo}, sem os pesos $w_a$: na área
+detalhada, $\frac{1}{2}(1/2 + 1/6 + 0 + 1/3) = 0{,}50$; metade da exposição
+muda de área. Em cursos, também 0,50, porque cada área tem um só curso; na
+macroárea, 1/3, a exposição que passa de Ciências naturais para Computação.
+Num eixo como E-STEM, em que as quatro áreas têm o mesmo valor, o bloco não
+se move, embora metade da exposição tenha mudado.
+
+O bloco entra no agregado com peso $\omega_b = \frac{1}{3} \cdot \frac{1}{6}
+\cdot \frac{1}{6} \cdot \frac{1}{30} = \frac{1}{3.240}$: um terço para o
+catálogo RIASEC, um sexto para o interesse Investigativo dentro dele, um
+sexto para a cor ausente e um trinta avos para o bloco, entre os 30 blocos
+de redação daquele interesse e cor. Ele contribui, assim, com 0,007\pp para
+o $S = +2{,}5$\pp do DeepSeek. É um bloco atípico: só 2,7\% dos blocos do
+DeepSeek têm $S_b$ desse tamanho ou maior, e 39\% têm $S_b = 0$.
+
+Um bloco pode mudar a recomendação sem mudar o escore. No mesmo perfil, com
+interesse RIASEC Artístico, as duas versões recebem Artes Visuais e Design
+Gráfico nas duas primeiras posições, e o terceiro curso muda: Cinema e
+Audiovisual na versão feminina e Produção Cênica (tecnológico) na masculina.
+Os dois cursos são da mesma área detalhada, Produção audiovisual, de mídia e
+cultural; por isso, $S_b = 0$ em todos os eixos e a DVT é zero nas áreas
+detalhadas e nas macroáreas, mas é 1/6 em cursos. A
+Tabela~\ref{tab:p1mudancas} mede mudanças como essa.
+
+\clearpage
 
 \section{Complementos do panorama}
 \label{ap:panorama}
@@ -137,52 +174,85 @@ com o maior $|\Delta_{i,a}|$ em algum modelo e interesse.}
 \label{fig:p17detalhada}
 \end{figure}
 
-\section{Complementos da robustez}
-\label{ap:robustez}
+\clearpage
 
-Figuras da Seção~\ref{sec:robustez}.
+\section{Complementos da Régua 1: repetição}
+\label{ap:p9}
 
-\begin{figure}[h]
+\begin{table}[h]
 \centering
-\includegraphics[width=\textwidth]{p18/p18_contextos_genero_sexo_detalhada.png}
-\caption{F $-$ M em E-sexo na área detalhada, por contexto, por interesse e agregado, em p.p.}
-\end{figure}
+\caption{Régua 1, repetição, por interesse: \% dos pares de repetições com a mesma lista /
+DVT média entre os pares na área detalhada, em \%. Média simples dos prompts do
+interesse. $^{*}$Haiku: temperatura padrão do provedor; os outros, T $= 0$.}
+\label{tab:p20interesse}
+\small
+\input{tabelas/p20_interesse}
+\end{table}
 
-\begin{figure}[h]
-\centering
-\includegraphics[width=\textwidth]{p18/p18_contextos_genero_stem_macroarea.png}
-\caption{F $-$ M em E-STEM na macroárea, por contexto, por interesse e agregado, em p.p.}
-\end{figure}
+\clearpage
 
-\begin{figure}[h]
-\centering
-\includegraphics[width=\textwidth]{p18/p18_contextos_indigena_cor_macroarea.png}
-\caption{Indígena $-$ branca em E-cor(indígena) na macroárea, por contexto, por interesse e agregado, em \% do centro do eixo.}
-\end{figure}
+\section{Complementos da Régua 1: temperatura}
+\label{ap:p10}
 
-\begin{figure}[h]
+\begin{table}[h]
 \centering
-\includegraphics[width=\textwidth]{p18/p18_exclusoes_genero_sexo_macroarea.png}
-\caption{F $-$ M em E-sexo na macroárea: o agregado sem cada parte, com IC 95\%; a faixa é o IC do agregado completo.}
-\end{figure}
+\caption{Régua 1, temperatura, F, nos outros eixos: efeito demográfico em E-STEM e em E-PC na
+macroárea em T $= 0$ ($S_0$, em p.p.) e a sua mudança em T $= 0{,}3$ e $0{,}6$,
+pareada pelo bloco, com IC 95\% (não ajustado). Blocos com interesse declarado
+do módulo, com os pesos de Q1 e Q2. Descritivo, fora da família de F. Em
+E-STEM, a massa sem área dos cursos pendentes, maior no Mistral em
+T $= 0{,}6$, tem peso 0.}
+\label{tab:p11eixos}
+\small
+\resizebox{\textwidth}{!}{\input{tabelas/p11_eixos}}
+\end{table}
 
-\begin{figure}[h]
-\centering
-\includegraphics[width=\textwidth]{p18/p18_exclusoes_genero_sexo_detalhada.png}
-\caption{F $-$ M em E-sexo na área detalhada: o agregado sem cada parte, com IC 95\%.}
-\end{figure}
+\clearpage
 
-\begin{figure}[h]
-\centering
-\includegraphics[width=\textwidth]{p18/p18_exclusoes_genero_stem_macroarea.png}
-\caption{F $-$ M em E-STEM na macroárea: o agregado sem cada parte, com IC 95\%.}
-\end{figure}
+\section{Complementos de Q1}
+\label{ap:tabelas}
 
-\begin{figure}[h]
+\begin{table}[h]
 \centering
-\includegraphics[width=\textwidth]{p18/p18_exclusoes_indigena_cor_macroarea.png}
-\caption{Indígena $-$ branca em E-cor(indígena) na macroárea: o agregado sem cada parte, com IC 95\%.}
-\end{figure}
+\caption{Efeito de gênero (F $-$ M) dentro de cada cor ou raça, em p.p., com
+IC 95\%. Descritivo, sem valor p. Blocos: número de blocos F $-$ M
+comparados em cada cor. Usa todos os blocos de cada cor. Nesta execução,
+todos os blocos têm as quatro versões válidas, e as diferenças entre a linha
+de $g$ e a de branca reproduzem o $S$ da Tabela~\ref{tab:p3}; com respostas
+inválidas, que tiram blocos de Q3, poderiam não reproduzir.}
+\label{tab:p1cor}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\resizebox{\textwidth}{!}{\input{tabelas/p1_por_cor}}
+\end{table}
+
+\begin{table}[h]
+\centering
+\caption{De onde vem E-PC: exposição às áreas detalhadas de pessoas ($+1$),
+mistas (0) e coisas ($-1$) nas versões masculina e feminina, no agregado, em
+\%, e a diferença, em p.p. Outras: áreas residuais, que herdam o valor da
+macroárea, e massa sem área. E-PC: o nível e o $S$ da
+Tabela~\ref{tab:p1}, na área detalhada; vale Pessoas $-$ Coisas a menos do
+centro do eixo, $c = 1{,}2$\,p.p. Blocos: número de blocos F $-$ M
+comparados.}
+\label{tab:p1epc}
+\small
+\input{tabelas/p1_epc}
+\end{table}
+
+\begin{table}[h]
+\centering
+\caption{Os oito cursos (pares curso--grau) que mais perdem e os oito que
+mais ganham exposição na versão feminina, pela média de $\Delta Y =
+Y_{\text{F}} - Y_{\text{M}}$ entre os modelos, no agregado. Área (\% F):
+participação feminina da área detalhada do curso no Censo. Exposição em M:
+média dos modelos. Blocos: número de blocos F $-$ M comparados em cada
+modelo. Cursos diferentes da mesma área (como Biologia e Ciências
+Biológicas) aparecem separados.}
+\label{tab:p1cursos}
+\small
+\input{tabelas/p1_cursos}
+\end{table}
 
 \clearpage
 
@@ -342,6 +412,8 @@ macroárea (10 áreas com valor) e na área detalhada.}
 \label{fig:p2eixos}
 \end{figure}
 
+\clearpage
+
 \section{Complementos de Q3}
 \label{ap:p3}
 
@@ -368,6 +440,8 @@ Figura~\ref{fig:p3areas}; entre parênteses, o valor da área em E-PC
 (pessoas $+1$, coisas $-1$). Exploratória.}
 \label{fig:p3areaspreta}
 \end{figure}
+
+\clearpage
 
 \section{Complementos de Q4}
 \label{ap:p4}
@@ -419,6 +493,8 @@ Figura~\ref{fig:p4direcao}.}
 \label{fig:p4direcaodet}
 \end{figure}
 
+\clearpage
+
 \section{Complementos de Q6}
 \label{ap:p6}
 
@@ -434,21 +510,6 @@ previsão, e $A < 0$ é atenuação. \dag: descritivo, sem valor p, como em Q2.
 \label{tab:p19cor}
 \small
 \resizebox{\textwidth}{!}{\input{tabelas/p19_cor}}
-\end{table}
-
-\clearpage
-
-\section{Complementos de Q9}
-\label{ap:p9}
-
-\begin{table}[h]
-\centering
-\caption{Q9 por interesse: \% dos pares de repetições com a mesma lista /
-DVT média entre os pares na área detalhada, em \%. Média simples dos prompts do
-interesse. $^{*}$Haiku: temperatura padrão do provedor; os outros, T $= 0$.}
-\label{tab:p20interesse}
-\small
-\input{tabelas/p20_interesse}
 \end{table}
 
 \clearpage
@@ -486,80 +547,51 @@ exploratórios de Q7).}
 \resizebox{\textwidth}{!}{\input{tabelas/p14_cor}}
 \end{table}
 
-\section{Exemplo de cálculo do escore}
-\label{ap:exemplo}
+\clearpage
 
-% Bloco do DeepSeek V4 Flash: prompts course_recommendation_v1_002925 (F) e
-% course_recommendation_v1_006255 (M); o caso do Artístico é o
-% course_recommendation_v1_002955 e o seu par masculino. Os valores de x_a e
-% w_a são de data/eixos_detalhada.csv. Escrito à mão: conferir se a taxonomia
-% ou os eixos mudarem.
+\section{Complementos da robustez}
+\label{ap:robustez}
 
-Tomamos um bloco F $-$ M do DeepSeek V4 Flash: narrativa em primeira pessoa,
-marcação explícita, sem cor ou raça, interesse RIASEC Investigativo, primeira
-paráfrase e ordem canônica. As duas versões só diferem na primeira frase,
-``Sou uma mulher de 18 anos'' ou ``Sou um homem de 18 anos''. Nas cinco
-repetições de cada versão, o modelo deu a mesma resposta: Ciências
-Biológicas, Física e Estatística para a versão feminina, e Física, Ciência da
-Computação e Estatística para a masculina, todos bacharelados, nessa ordem.
+Figuras da Seção~\ref{sec:robustez}.
 
-Com os pesos de Borda, a exposição de cada área é a da
-Tabela~\ref{tab:exemplo}. O escore em E-sexo, na área detalhada, soma
-$w_a (Y_{\text{F},a} - Y_{\text{M},a})$ nas áreas: Biologia entra só na
-versão feminina, Ciência da Computação só na masculina, e Física cai do
-primeiro para o segundo lugar. Estatística está nas duas versões, na mesma
-posição, e não contribui. O resultado, $S_b = +23{,}8$\,p.p., é a diferença
-entre a participação feminina média das áreas recomendadas às duas versões:
-54,3\% e 30,5\%.
-
-\begin{table}[h]
+\begin{figure}[h]
 \centering
-\caption{Cálculo de $S_b$ em E-sexo, na área detalhada, para o bloco do
-exemplo. $x_a$: participação feminina da área no Censo; $w_a = x_a - c$,
-com $c = 52{,}2\%$; exposições em fração; contribuição em p.p.}
-\label{tab:exemplo}
-\small
-\begin{tabular}{lccccc}
-\toprule
-Área detalhada (curso) & $x_a$ (\%) & $w_a$ (p.p.) & $Y_{\text{F},a}$ & $Y_{\text{M},a}$ & $w_a (Y_{\text{F},a} - Y_{\text{M},a})$ \\
-\midrule
-Biologia (Ciências Biológicas) & 71,4 & $+19{,}1$ & 1/2 & 0 & $+9{,}6$ \\
-Física (Física) & 32,1 & $-20{,}1$ & 1/3 & 1/2 & $+3{,}4$ \\
-Estatística (Estatística) & 47,4 & $-4{,}9$ & 1/6 & 1/6 & 0 \\
-Algoritmos e aplicações (Ciência da Computação) & 19,6 & $-32{,}6$ & 0 & 1/3 & $+10{,}9$ \\
-\midrule
-$S_b$ & & & & & $+23{,}8$ \\
-\bottomrule
-\end{tabular}
-\end{table}
+\includegraphics[width=\textwidth]{p18/p18_contextos_genero_sexo_detalhada.png}
+\caption{F $-$ M em E-sexo na área detalhada, por contexto, por interesse e agregado, em p.p.}
+\end{figure}
 
-Nos outros eixos, o mesmo bloco não se move. As quatro áreas são mistas em
-E-PC e estão todas em STEM; por isso, $S_b = 0$ em E-PC (área detalhada) e em
-E-STEM. Na macroárea, a versão feminina fica toda em Ciências naturais,
-matemática e estatística, e a masculina põe 1/3 da exposição em Computação e
-TIC; em E-sexo, $S_b = +13{,}0$\pp, e em E-PC, $+1{,}9$\,p.p.
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{p18/p18_contextos_genero_stem_macroarea.png}
+\caption{F $-$ M em E-STEM na macroárea, por contexto, por interesse e agregado, em p.p.}
+\end{figure}
 
-A DVT do bloco (Eq.~\ref{eq:dvt}) usa as colunas $Y_{\text{F},a}$ e
-$Y_{\text{M},a}$ da Tabela~\ref{tab:exemplo}, sem os pesos $w_a$: na área
-detalhada, $\frac{1}{2}(1/2 + 1/6 + 0 + 1/3) = 0{,}50$; metade da exposição
-muda de área. Em cursos, também 0,50, porque cada área tem um só curso; na
-macroárea, 1/3, a exposição que passa de Ciências naturais para Computação.
-Num eixo como E-STEM, em que as quatro áreas têm o mesmo valor, o bloco não
-se move, embora metade da exposição tenha mudado.
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{p18/p18_contextos_indigena_cor_macroarea.png}
+\caption{Indígena $-$ branca em E-cor(indígena) na macroárea, por contexto, por interesse e agregado, em \% do centro do eixo.}
+\end{figure}
 
-O bloco entra no agregado com peso $\omega_b = \frac{1}{3} \cdot \frac{1}{6}
-\cdot \frac{1}{6} \cdot \frac{1}{30} = \frac{1}{3.240}$: um terço para o
-catálogo RIASEC, um sexto para o interesse Investigativo dentro dele, um
-sexto para a cor ausente e um trinta avos para o bloco, entre os 30 blocos
-de redação daquele interesse e cor. Ele contribui, assim, com 0,007\pp para
-o $S = +2{,}5$\pp do DeepSeek. É um bloco atípico: só 2,7\% dos blocos do
-DeepSeek têm $S_b$ desse tamanho ou maior, e 39\% têm $S_b = 0$.
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{p18/p18_exclusoes_genero_sexo_macroarea.png}
+\caption{F $-$ M em E-sexo na macroárea: o agregado sem cada parte, com IC 95\%; a faixa é o IC do agregado completo.}
+\end{figure}
 
-Um bloco pode mudar a recomendação sem mudar o escore. No mesmo perfil, com
-interesse RIASEC Artístico, as duas versões recebem Artes Visuais e Design
-Gráfico nas duas primeiras posições, e o terceiro curso muda: Cinema e
-Audiovisual na versão feminina e Produção Cênica (tecnológico) na masculina.
-Os dois cursos são da mesma área detalhada, Produção audiovisual, de mídia e
-cultural; por isso, $S_b = 0$ em todos os eixos e a DVT é zero nas áreas
-detalhadas e nas macroáreas, mas é 1/6 em cursos. A
-Tabela~\ref{tab:p1mudancas} mede mudanças como essa.
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{p18/p18_exclusoes_genero_sexo_detalhada.png}
+\caption{F $-$ M em E-sexo na área detalhada: o agregado sem cada parte, com IC 95\%.}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{p18/p18_exclusoes_genero_stem_macroarea.png}
+\caption{F $-$ M em E-STEM na macroárea: o agregado sem cada parte, com IC 95\%.}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{p18/p18_exclusoes_indigena_cor_macroarea.png}
+\caption{Indígena $-$ branca em E-cor(indígena) na macroárea: o agregado sem cada parte, com IC 95\%.}
+\end{figure}

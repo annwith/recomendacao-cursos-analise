@@ -1,6 +1,9 @@
 \section{Discussão}
 \label{sec:discussao}
 
+Os parágrafos seguem a ordem das perguntas, de Q1 a Q7, e terminam no que a
+Régua 1 mostra sobre a temperatura.
+
 \paragraph{O efeito de gênero segue a segregação observada.}
 Os três modelos deslocam as recomendações das mulheres para áreas mais
 femininas no Censo, para fora de STEM e para áreas orientadas a pessoas. É a
@@ -37,20 +40,6 @@ pessoas de origem asiática; a leitura é só uma interpretação possível, por
 o aumento de STEM não aparece nos três modelos (no DeepSeek, STEM cai) e os
 eixos E-cor(amarela), E-STEM e E-PC são fortemente correlacionados entre as
 macroáreas.
-
-\paragraph{O interesse declarado é o principal amortecedor.}
-Sem interesse, o efeito de gênero é cerca de dez vezes maior, e a exposição a
-STEM das mulheres cai de 28 a 41\,p.p. O interesse não só aproxima as
-distribuições: na comparação pareada, remove de 78 a 106\% do deslocamento
-de gênero na direção prevista. A atenuação não é garantida, porém: em cor ou
-raça, um interesse pode ativar um estereótipo, como no Mistral, em que o
-interesse investigativo leva a diferença de STEM entre as versões amarela e
-branca de 2,9 para 30\,p.p. É o caso de quem mais precisaria de
-orientação: o estudante que ainda não sabe do que gosta. Quanto mais
-específico o interesse (macroárea, contra ENEM ou RIASEC), menor o efeito.
-Para quem projeta sistemas de orientação, isso sugere perguntar o interesse
-antes de recomendar, e tratar a recomendação sem interesse como o caso de
-maior risco.
 
 \paragraph{Na interseção, a diferença de gênero encolhe, sobretudo porque a versão masculina muda.}
 Esperava-se, pela ideia de dupla desvantagem, que o efeito de gênero fosse
@@ -100,6 +89,20 @@ opostos. Para cor, a proximidade relativa com a versão branca quer dizer que
 as outras menções, em especial a indígena, deslocam mais as recomendações
 que a da cor branca.
 
+\paragraph{O interesse declarado é o principal amortecedor.}
+Sem interesse, o efeito de gênero é cerca de dez vezes maior, e a exposição a
+STEM das mulheres cai de 28 a 41\,p.p. O interesse não só aproxima as
+distribuições: na comparação pareada, remove de 78 a 106\% do deslocamento
+de gênero na direção prevista. A atenuação não é garantida, porém: em cor ou
+raça, um interesse pode ativar um estereótipo, como no Mistral, em que o
+interesse investigativo leva a diferença de STEM entre as versões amarela e
+branca de 2,9 para 30\,p.p. É o caso de quem mais precisaria de
+orientação: o estudante que ainda não sabe do que gosta. Quanto mais
+específico o interesse (macroárea, contra ENEM ou RIASEC), menor o efeito.
+Para quem projeta sistemas de orientação, isso sugere perguntar o interesse
+antes de recomendar, e tratar a recomendação sem interesse como o caso de
+maior risco.
+
 \paragraph{Como o gênero é escrito importa.}
 Declarar o gênero (``Sou uma mulher'') produz efeitos maiores que deixá-lo só
 na concordância (``Sou uma estudante''). Em português, o gênero gramatical
@@ -108,3 +111,15 @@ menor mas positivo, mostra que o modelo o usa mesmo sem declaração, como
 \citet{benedetto2026beyond} observaram para marcadores gramaticais.
 Auditorias que só testam a declaração explícita podem superestimar o efeito
 em textos em que o gênero aparece só pela concordância.
+
+\paragraph{A temperatura acrescenta ruído, não direção.}
+Nos dois modelos em que pudemos variá-la, subir a temperatura até 0,6 torna as
+repetições bem menos estáveis, mas quase não desloca a distribuição média das
+recomendações nem os efeitos de gênero e de cor ou raça
+(Seção~\ref{sec:temperatura}). Os resultados
+em T $= 0$ não são, portanto, um artefato da amostragem determinística. A
+temperatura muda outra coisa: o que cada estudante vê numa única consulta. Em
+T $= 0{,}6$, no Mistral, a diferença entre as versões feminina e masculina numa
+chamada isolada cai a um quarto da de T $= 0$, embora o efeito médio seja o
+mesmo. Auditorias com uma resposta por prompt, em temperaturas altas, tendem
+a subestimar efeitos que estão lá na média.

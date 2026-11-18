@@ -1,6 +1,21 @@
 \section{Resultados}
 \label{sec:resultados}
 
+A seção segue a ordem da Tabela~\ref{tab:perguntas}. Começa pelo que os
+modelos recomendaram, sem comparar condições (Seção~\ref{sec:panorama}), e
+pela verificação de que eles respondem ao interesse declarado
+(Seção~\ref{sec:validacao}), condição para que as comparações feitas dentro de
+cada interesse sejam interpretáveis. Em seguida, mede as duas réguas contra
+as quais os efeitos demográficos são lidos: quanto as recomendações variam
+quando o mesmo prompt é repetido, em T $= 0$ e em temperaturas maiores
+(Régua 1, Seção~\ref{sec:regua1}), e quanto variam quando só a redação do
+perfil muda (Régua 2, Seção~\ref{sec:formulacao}). Só então estima os efeitos:
+de gênero (Q1), de cor ou raça (Q2) e da interseção dos dois (Q3); o que
+acontece quando o atributo é omitido (Q4); a diversidade das recomendações de
+cada grupo (Q5); como os efeitos dependem do interesse declarado (Q6) e da
+redação (Q7); e o tamanho deles diante das réguas (Q8). A seção termina com a
+robustez dos agregados de Q1 e Q2 (Seção~\ref{sec:robustez}).
+
 Salvo indicação, os resultados são agregados sobre os perfis com interesse
 declarado, e ``significativo'' quer dizer p ajustado $< 0{,}05$ na família da
 pergunta.
@@ -257,11 +272,817 @@ Figura~\ref{fig:p17detalhada}.}
 \label{fig:p17}
 \end{figure}
 
-\subsection{Gênero (Q1)}
+\subsection{Régua 1: variação sob repetição e temperatura}
+\label{sec:regua1}
 
-A Q1 tem duas partes: a direção da mudança, medida pelos escores nos eixos,
-e a sua magnitude, medida pela DVT. Quanto à direção, nos três modelos, a
-versão feminina recebe recomendações de áreas com maior
+Um mesmo prompt, enviado de novo ao mesmo modelo, nem sempre devolve a mesma
+lista. Essa variação é a primeira régua do estudo: uma diferença entre versões
+demográficas só é informativa se for maior do que a que a própria repetição
+produz. A régua tem duas partes. A primeira descreve a variação entre as cinco
+repetições de cada prompt, na temperatura da coleta principal
+(Seção~\ref{sec:estabilidade}). A segunda pergunta o que muda quando a
+temperatura sobe, num módulo à parte, com Mistral e DeepSeek
+(Seção~\ref{sec:temperatura}). Nos resultados seguintes, a régua entra de duas
+formas: a distância $M$ desconta o ruído das repetições, e a DVT, que não o
+desconta, é sempre lida ao lado de uma régua.
+
+\subsubsection{Variação numa mesma temperatura}
+\label{sec:estabilidade}
+
+As distâncias $M$ usam as cinco repetições para descontar o ruído, mas não
+dizem quanto um mesmo prompt varia. Esta parte descreve essa variação diretamente,
+sem chamadas novas. A unidade é o par de repetições do mesmo prompt
+(10 pares por prompt, 86.580 por modelo). Em cada par, medimos se as duas
+listas são idênticas (mesmos cursos na mesma ordem), se têm os mesmos três
+cursos em qualquer ordem, se o curso do posto 1 é o mesmo, em que postos os
+cursos diferem e a DVT (Eq.~\ref{eq:dvt}) entre as exposições das duas
+respostas, com cada curso, área detalhada ou macroárea como categoria. O
+valor de um prompt é a média dos seus pares. Os resultados dos modelos em
+T $= 0$ e do Haiku, na temperatura padrão do provedor, são apresentados à
+parte: a variação do Haiku inclui a amostragem da temperatura padrão, e a
+comparação entre ele e os outros dois não isola o modelo.
+
+\paragraph{Repetibilidade.} Mesmo em T $= 0$, as respostas não são
+determinísticas (Tabela~\ref{tab:p20}). Com interesse declarado, dois pares
+de repetições do Mistral e do DeepSeek devolvem a mesma lista em 72\% e 71\%
+das vezes, e as cinco repetições coincidem em cerca de metade dos prompts
+(49\% e 50\%). O primeiro curso é mais estável (92\% e 90\% de
+concordância), e as diferenças se acumulam nos postos de baixo: no Mistral,
+o curso difere em 8\% dos pares no posto 1, 14\% no posto 2 e 22\% no
+posto 3. Quase toda diferença é troca de curso, e não só de ordem: os pares
+com os mesmos três cursos em outra ordem são de 2 a 3\% do total. A DVT entre
+duas respostas do mesmo prompt é de 9\% a 12\% nos cursos e cai para 7\% a
+8\% na área detalhada e 5\% na macroárea: parte das trocas fica dentro da
+mesma área. O Haiku varia bem mais: 45\% de pares idênticos, as cinco
+repetições iguais em 21\% dos prompts, 80\% de concordância no primeiro
+curso e DVT de 21\% nos cursos. Sem interesse declarado, os três modelos
+ficam menos estáveis, o que é coerente com uma pergunta mais aberta; a
+exceção é o primeiro curso do DeepSeek, que fica igual (91\%).
+
+\paragraph{Por interesse.} A estabilidade depende muito do contexto
+(Tabela~\ref{tab:p20interesse}, no Apêndice~\ref{ap:p9}). No Mistral, a
+proporção de pares idênticos vai de 49\% (Investigativo) a 95\% (Ambiente e
+agro, com DVT na área detalhada de 0,1\%); no DeepSeek, de 50\%
+(Comunicação e cultura) a 97\% (Gestão e direito e Convencional). No Haiku,
+vai de 16\% (Ciências da natureza, do ENEM) a 86\% (Social). Ciências da
+natureza, do ENEM, está entre os interesses menos estáveis nos três modelos;
+nos demais, a ordem muda de um modelo para outro.
+
+\paragraph{Por grupo.} Para comparar a estabilidade entre grupos com os
+mesmos contextos, usamos os blocos de Q1 e Q2 com interesse declarado
+(3.240 por modelo em F $-$ M e 1.404 em cada $g -$ branca): em cada bloco,
+$d$ é a medida da versão $g$ menos a da versão $h$, e a agregação, o
+bootstrap e a inversão de sinal (10.000 sorteios) são os de Q1 e Q2. A
+família de Holm tem 75 testes (5 contrastes $\times$ 5 medidas
+$\times$ 3 modelos). As diferenças entre grupos são pequenas perto das
+diferenças entre interesses (Tabela~\ref{tab:p20grupos}). Em T $= 0$, há
+dois resultados significativos, ambos no DeepSeek: o primeiro curso é 1,8\,p.p.
+mais estável para mulheres do que para homens, e as recomendações a
+estudantes indígenas variam menos entre repetições nas áreas
+($-2{,}4$\,p.p. de DVT na área detalhada e $-1{,}9$\,p.p. na macroárea), sem
+diferença nos cursos nem na proporção de listas idênticas. Isto é, o DeepSeek
+troca de curso tanto quanto para estudantes brancos, mas dentro de menos
+áreas, o que acompanha a menor diversidade agregada que ele dá a estudantes
+indígenas (Q5). No Haiku, a direção é a oposta: estudantes indígenas recebem
+listas idênticas em 6,6\,p.p. menos pares, com DVT nos cursos 2,2\,p.p.
+maior, e estudantes amarelos têm o primeiro curso 3,2\,p.p. menos estável,
+com DVT na área detalhada 1,8\,p.p. maior. Nos outros testes, não encontramos evidência de
+diferença após o ajuste. Em amarela $-$ branca, a proporção de listas
+idênticas é 2 a 3\,p.p. menor nos três modelos, com IC não ajustado abaixo de
+zero, mas só como descrição.
+
+Esta régua e Q5 medem coisas diferentes. A diversidade de Q5 é a da
+distribuição agregada de um grupo, e a régua mede a instabilidade de um mesmo prompt: um
+modelo pode repetir a mesma lista para cada perfil e ainda assim dar listas
+diferentes a perfis diferentes, ou variar entre repetições dentro de poucas
+áreas. A régua também mostra por que as comparações não usam uma só resposta por
+prompt: duas respostas do mesmo prompt já diferem em 7\% a 15\% da
+exposição na área detalhada, perto da DVT entre as versões F e M de Q1
+(13\% a 18\%, calculada sobre médias de cinco repetições). Por isso, a DVT
+só é lida ao lado de uma régua, e $M$ desconta o ruído das repetições.
+
+\begin{table}[t]
+\centering
+\caption{Régua 1, repetição: estabilidade entre as cinco repetições de um mesmo prompt.
+Concordância: \% dos pares de repetições com a mesma lista (idêntica), com
+os mesmos três cursos em qualquer ordem e com o mesmo curso no posto 1; ``5
+iguais'': \% dos prompts com as cinco listas idênticas. Postos que diferem:
+\% dos pares com cursos diferentes nos postos 1, 2 e 3. DVT média entre os
+pares, em \%, com cada curso, área detalhada ou macroárea como categoria. Com
+interesse: peso igual entre catálogos e entre os interesses de cada
+catálogo; sem interesse: média simples dos prompts.}
+\label{tab:p20}
+\small
+\resizebox{\textwidth}{!}{\input{tabelas/p20}}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Régua 1, repetição, por grupo: diferença de estabilidade entre as versões $g$ e
+$h$ de cada bloco com interesse declarado, $d \times 100$, com IC 95\% (não
+ajustado). Idêntica e 1º curso: em p.p. dos pares de repetições; positivo,
+$g$ recebe listas mais repetitivas. DVT: em p.p.; positivo, $g$ recebe listas que
+variam mais. Em negrito, p de Holm $< 0{,}05$ (inversão de sinal; família
+de 75 testes). $^{*}$Haiku: temperatura padrão do provedor; os outros, T
+$= 0$.}
+\label{tab:p20grupos}
+\small
+\resizebox{\textwidth}{!}{\input{tabelas/p20_grupos}}
+\end{table}
+
+\subsubsection{O que muda quando a temperatura sobe}
+\label{sec:temperatura}
+
+Na coleta principal, Mistral e DeepSeek rodam em T $= 0$. Toda comparação
+deste estudo, inclusive o ruído entre repetições da
+Seção~\ref{sec:estabilidade}, é condicional a essa escolha. Esta parte da
+régua pergunta o que muda quando a temperatura sobe: quanto as
+repetições de um mesmo prompt passam a variar, se a distribuição média das
+recomendações se desloca e em que direção, e se os efeitos de gênero e de
+cor ou raça mudam. Subir a temperatura pode ter dois efeitos distintos: tornar
+o modelo mais instável em torno da mesma distribuição ou deslocar a própria
+distribuição. Um não implica o outro, e por isso os dois são medidos
+separadamente. O Haiku fica de fora, porque a API da Anthropic não aceita o
+parâmetro de temperatura.
+
+\paragraph{Dados.} O módulo de temperatura roda uma amostra dos prompts em
+T $= 0{,}3$ e T $= 0{,}6$, cinco vezes em cada, com o mesmo limite de tokens
+da coleta principal; o T $= 0$ desses prompts vem da coleta principal. A
+unidade de amostragem é o conjunto de prompts que só diferem em gênero, cor ou
+raça e marcação de gênero; ele entra inteiro, e por isso os blocos F $-$ M e
+$g -$ branca ficam completos. Cada interesse (e o regime sem interesse)
+recebe um conjunto por apresentação (formulário, narrativa em primeira e em
+terceira pessoa), com a paráfrase e a ordem escolhidas por rodízio, sem
+sorteio, para que fiquem balanceadas em cada catálogo. São 1.482 prompts por
+modelo, 78 por interesse, e 14.820 chamadas por modelo, todas válidas. As
+duas temperaturas maiores foram coletadas em outro lote, depois da coleta
+principal; a diferença entre T $= 0$ e as outras inclui, portanto, qualquer
+mudança do provedor entre os lotes. \todo{Datas dos dois lotes.}
+
+O módulo trouxe 186 pares curso--grau que não apareceram na coleta principal
+e ainda não passaram pela etapa da taxonomia com LLMs. Eles somam 0,57\% das
+recomendações do módulo, mas se concentram no Mistral em T $= 0{,}6$, em que a
+massa sem área chega a 1,3\% da exposição, contra 0,01\% em T $= 0$. São
+sobretudo cursos técnicos e tecnológicos de construção e mecânica (como
+Técnico em Edificações, Tecnologia em Edificações e Técnico em Mecânica), que
+pertenceriam, na maioria, a Engenharia, produção e construção. Nas distâncias,
+a massa sem área é uma categoria a mais; nos eixos, tem peso 0. Assinalamos
+abaixo os resultados que ela pode afetar. \todo{Classificar os 186 pares e
+rodar esta análise de novo.}
+
+\paragraph{Medidas e inferência.} As comparações são sempre pareadas pelo
+prompt: o mesmo prompt em T $= 0$ e em T $= 0{,}3$ ou $0{,}6$. Os agregados
+usam só os perfis com interesse declarado, com peso igual entre os catálogos,
+entre os interesses de cada catálogo e entre os prompts de cada interesse; o
+regime sem interesse é só descrito. Os IC 95\% vêm do bootstrap dos prompts
+(ou dos blocos, em F) dentro de cada interesse (e estrato, em F). Há três famílias de Holm, cada
+uma com as três comparações (0 $\to$ 0,3, 0,3 $\to$ 0,6 e 0 $\to$ 0,6, ou os
+dois contrastes com T $= 0$, em F), os dois níveis de análise e os dois
+modelos: a variação entre repetições (C, 12 testes, valor p da inversão de
+sinal com 100.000 sorteios), a direção nos sete eixos (E, 84 testes) e o
+deslocamento dos efeitos de gênero e cor ou raça nos três contrastes
+principais (F, 24 testes). Em E e F, o valor p vem da aproximação normal com
+o erro-padrão do bootstrap. A hipótese de E e F é de equivalência (o
+deslocamento é pequeno), mas a margem não foi fixada; o teste é o de
+diferença, e não rejeitar a diferença não demonstra equivalência. O resto é
+descritivo. A Tabela~\ref{tab:q10} resume as perguntas e as respostas.
+
+\begin{table}[t]
+\centering
+\caption{As perguntas da Régua 1 sobre a temperatura, em Mistral e DeepSeek, nos prompts do módulo
+de temperatura com interesse declarado. Status: testado, com Holm na família
+da pergunta; descritivo, sem valor p.}
+\label{tab:q10}
+\small
+\begin{tabular}{p{3.1cm}p{6.6cm}p{2.5cm}p{1.9cm}}
+\toprule
+Pergunta & Resposta & Evidência & Status \\
+\midrule
+A. O mesmo prompt devolve a mesma lista? & Em T $= 0$, em cerca de 70\% dos
+pares de repetições; em T $= 0{,}6$, em 15\% (Mistral) e 44\% (DeepSeek). &
+Tabela~\ref{tab:p9estabilidade} & descritivo \\
+B. Onde a variação acontece? & Espalhada pelas macroáreas; cerca de um terço
+da variação na área detalhada é troca dentro da mesma macroárea, em todas as
+temperaturas. & Tabela~\ref{tab:p9parcelas} & descritivo \\
+C. A variação cresce com a temperatura? & Sim, nos dois modelos e nos dois
+passos: de 0 a 0,6, ela quase quintuplica no Mistral e quase dobra no
+DeepSeek. & Tabela~\ref{tab:p9} & testado (12/12) \\
+D. A distribuição média se desloca? & Pouco: menos que entre duas paráfrases.
+No DeepSeek, o deslocamento não cresce de 0,3 para 0,6. &
+Tabela~\ref{tab:p12temperatura} & descritivo \\
+E. Em que direção? & Quase nenhuma nos eixos (6 de 84 testes, até
+0,5\pp). Por interesse, o Mistral move até 13\pp entre macroáreas, em
+direções que se cancelam no agregado. & Tabela~\ref{tab:p10},
+Figura~\ref{fig:p10interesse} & testado (6/84) \\
+F. Os efeitos de gênero e de cor ou raça mudam? & Não encontramos mudança nos
+contrastes principais. Numa chamada isolada, porém, as versões se distinguem
+cada vez menos do ruído. & Tabelas~\ref{tab:p11} e~\ref{tab:p11excesso} &
+testado (0/24) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{A. Estabilidade em cada temperatura.} A
+Tabela~\ref{tab:p9estabilidade} repete as medidas da Seção~\ref{sec:estabilidade} nos
+prompts do módulo. Em T $= 0$, os valores ficam perto dos de lá: com interesse declarado, 73\%
+(Mistral) e 69\% (DeepSeek) dos pares de repetições devolvem a mesma lista.
+A temperatura derruba esses números de forma muito diferente nos dois
+modelos. No Mistral, a lista idêntica cai para 38\% em T $= 0{,}3$ e para
+15\% em T $= 0{,}6$; as cinco repetições coincidem em 51\%, 11\% e 1\% dos
+prompts; o primeiro curso, em 92\%, 79\% e 62\% dos pares. Em T $= 0{,}3$, o
+Mistral já varia tanto quanto o Haiku na temperatura padrão do provedor (45\%
+de listas idênticas e 80\% de concordância no primeiro curso, na Tabela~\ref{tab:p20}), embora
+essa comparação misture o modelo e a temperatura. O DeepSeek muda pouco no
+primeiro passo (62\% de listas idênticas em T $= 0{,}3$) e mais no segundo
+(44\% em T $= 0{,}6$), e o primeiro curso dele resiste mais (79\% em
+T $= 0{,}6$). Sem interesse declarado, o quadro é o mesmo, a partir de um
+ponto menos estável: em T $= 0{,}6$, só 7\% (Mistral) e 32\% (DeepSeek) dos
+pares repetem a lista. Nesse regime, o primeiro curso do DeepSeek quase não
+muda com a temperatura (89\%, 90\% e 84\%), e as trocas se acumulam nos
+postos 2 e 3.
+
+\begin{table}[t]
+\centering
+\caption{Régua 1, temperatura, A: estabilidade entre as cinco repetições de um mesmo prompt em
+cada temperatura, nos prompts do módulo (1.404 com interesse e 78 sem
+interesse por modelo). Medidas como na Tabela~\ref{tab:p20}: \% dos pares de
+repetições com a mesma lista, com os mesmos três cursos e com o mesmo curso no
+posto 1; ``5 iguais'', \% dos prompts com as cinco listas idênticas; postos
+que diferem, \% dos pares nos postos 1, 2 e 3; DVT média entre os pares, em
+\%. T $= 0$ vem da coleta principal. Com interesse: peso igual entre catálogos
+e entre os interesses de cada catálogo; sem interesse: média simples.
+Descritivo.}
+\label{tab:p9estabilidade}
+\small
+\resizebox{\textwidth}{!}{\input{tabelas/p9_estabilidade}}
+\end{table}
+
+\paragraph{B. Onde a variação acontece.} Nenhuma macroárea concentra a
+variação entre repetições. Num par de repetições, a DVT na macroárea é a soma
+de uma parcela por macroárea, a metade da diferença absoluta da exposição a
+ela; a Tabela~\ref{tab:p9parcelas} dá essas parcelas, levadas pelos mesmos
+pesos até a média do modelo, de modo que cada coluna soma a DVT na macroárea
+da Tabela~\ref{tab:p9estabilidade}. Em T $= 0{,}6$, a maior parcela responde
+por 19\% da DVT no Mistral (Ciências sociais e comunicação) e por 20\% no
+DeepSeek (Educação). No Mistral, sete macroáreas têm parcelas parecidas, de
+2,1 a 3,9 pontos; no DeepSeek, a variação fica mais em Educação, Ciências
+naturais e Engenharia. Saúde, Agricultura e Serviços quase não variam nos
+dois. A massa sem área do Mistral em T $= 0{,}6$ (1,2 ponto) é a dos cursos
+técnicos ainda sem área.
+
+A diferença entre a DVT na área detalhada e a DVT na macroárea
+(Tabela~\ref{tab:p9estabilidade}) é a troca de uma área detalhada por outra
+da mesma macroárea, como Medicina por Enfermagem. Ela responde por cerca de um
+terço da DVT na área detalhada (de 31\% a 32\%), nas três temperaturas e nos
+dois modelos; os outros dois terços são troca de macroárea. A
+temperatura aumenta a variação sem mudar o seu tipo. Essa variação não tem
+direção: as repetições de um prompt são intercambiáveis, e a diferença com
+sinal entre duas delas é nula em média. A direção só é perguntada entre
+temperaturas (D e E).
+
+\begin{table}[t]
+\centering
+\caption{Régua 1, temperatura, B: parcela de cada macroárea na DVT entre repetições do mesmo
+prompt, em pontos de DVT $\times 100$, nos prompts com interesse declarado. Em
+cada par de repetições, a parcela de uma macroárea é a metade da diferença
+absoluta da exposição a ela; depois, a média dos pares do prompt e os pesos da
+Tabela~\ref{tab:p9estabilidade}. Cada coluna soma a DVT na macroárea daquela
+tabela (Total). Descritivo.}
+\label{tab:p9parcelas}
+\small
+\input{tabelas/p9_parcelas}
+\end{table}
+
+\paragraph{C. A variação cresce com a temperatura.} O teste usa a variação
+$V$ de cada prompt, a distância euclidiana ao quadrado média entre os pares
+das suas repetições, na mesma partição de $M$ (Eq.~\ref{eq:m}); $V$ é o dobro
+da variância somada entre as áreas, que $M$ desconta. Ela cresce nos dois
+modelos, nos dois passos e nos dois níveis: os 12 testes rejeitam o nulo
+depois da correção de Holm ($p_\text{Holm} \le 0{,}0004$;
+Tabela~\ref{tab:p9}). O crescimento tem formas diferentes. No Mistral, ele é
+regular, com passos parecidos (0,050 e 0,060 na macroárea), e $V$ vai de
+0,030 em T $= 0$ a 0,141 em T $= 0{,}6$, 4,6 vezes mais. No DeepSeek, que em
+T $= 0$ é um pouco menos estável que o Mistral, o primeiro passo é pequeno
+(0,009) e o segundo, quase o triplo (0,024); $V$ vai de 0,037 a 0,069, 1,9
+vez. Na área detalhada, o quadro é o mesmo. Em T $= 0{,}6$, o Mistral varia,
+portanto, duas vezes mais que o DeepSeek.
+
+\begin{table}[t]
+\centering
+\caption{Régua 1, temperatura, C: variação $V$ entre as repetições de um mesmo prompt (distância
+euclidiana ao quadrado média entre os pares de repetições, na escala de $M$)
+em cada temperatura e as diferenças pareadas pelo prompt, com IC 95\% (não
+ajustado), nos 1.404 prompts com interesse declarado. Em negrito, p de Holm
+$< 0{,}05$ (inversão de sinal; família de 12 testes).}
+\label{tab:p9}
+\small
+\resizebox{\textwidth}{!}{\input{tabelas/p9}}
+\end{table}
+
+\paragraph{D. A distribuição média se desloca pouco.} A variação mede quanto
+as repetições se espalham; o deslocamento mede quanto a distribuição esperada
+$Y$ de um prompt muda de uma temperatura para outra. Medimos o deslocamento
+com $M$ (Eq.~\ref{eq:m}) entre o mesmo prompt em T $= 0$ e em T $= 0{,}3$ ou
+$0{,}6$. Como $M$ desconta o ruído das repetições, $M > 0$ é deslocamento além
+do que a própria variação produziria, e o maior ruído em T $= 0{,}6$ não
+infla a medida. A Tabela~\ref{tab:p12temperatura} põe esse degrau ao lado de
+outras mudanças no prompt, na mesma escala. Nos dois modelos, subir a
+temperatura até 0,6 desloca a distribuição menos que trocar a paráfrase do
+perfil. No DeepSeek, o deslocamento é cerca de um quarto do da paráfrase na
+macroárea (0,007 contra 0,029) e um quinto na área detalhada, e não cresce de
+T $= 0{,}3$ para 0,6: a temperatura mais alta acrescenta dispersão em torno do
+que o modelo já recomendava. No Mistral, ele cresce com a temperatura e, em
+T $= 0{,}6$, fica perto do da paráfrase (0,019 contra 0,026 na macroárea e
+0,031 contra 0,032 na área detalhada) e, na macroárea, do de F $-$ M (0,025);
+parte dele é a massa sem área dos cursos pendentes. Sem interesse declarado, o padrão é o mesmo,
+muito abaixo das mudanças demográficas: na macroárea, 0,042 em T $= 0{,}6$ no
+Mistral e 0,006 no DeepSeek, contra 0,268 e 0,487 de F $-$ M. O degrau de
+temperatura cobre só os prompts do módulo, e os outros, todos os prompts; a
+comparação é descritiva, sem IC.
+
+\begin{table}[t]
+\centering
+\caption{Régua 1, temperatura, D: quanto cada mudança no prompt desloca a distribuição esperada
+das recomendações, em $M$ (Eq.~\ref{eq:m}), com interesse declarado. T 0,3 e
+T 0,6: o mesmo prompt em T $= 0$ e na temperatura indicada, só nos prompts do
+módulo. Os outros degraus comparam prompts que só diferem no fator indicado,
+em T $= 0$: paráfrase, ordem das frases, pessoa da narrativa, formato
+(formulário $\times$ narrativa), F $-$ M e cor ($g -$ branca, os quatro
+grupos juntos). Média dos pares de cada interesse, peso igual entre os
+interesses de cada catálogo e média simples dos três catálogos. Descritivo,
+sem IC.}
+\label{tab:p12temperatura}
+\small
+\resizebox{\textwidth}{!}{\input{tabelas/p12_temperatura}}
+\end{table}
+
+\paragraph{E. Quase sem direção nos eixos.} Quando a distribuição se desloca,
+resta saber para onde. O deslocamento de um prompt num eixo é
+$\sum_a w_a (Y_{T_2,a} - Y_{T_1,a})$, como o escore da
+Eq.~\ref{eq:escore}, mas entre duas temperaturas, com todas as versões
+demográficas juntas; positivo indica que a temperatura mais alta leva a
+exposição para o lado positivo do eixo. Dos 84 testes, 6 rejeitam o nulo
+depois do ajuste. Nos eixos de gênero e orientação
+(Tabela~\ref{tab:p10}), só um: no Mistral, de T $= 0$ a 0,6, a participação
+feminina média das áreas recomendadas cai 0,49\pp na área detalhada
+(IC [$-0{,}70$; $-0{,}29$]); na macroárea, a queda é de 0,21\pp, com IC
+abaixo de zero, mas sem rejeitar após o ajuste. Os cursos pendentes não
+explicam essa queda: eles pertenceriam, na maioria, a Engenharia, cuja
+participação feminina está abaixo do centro do eixo, e classificá-los a
+aumentaria. O mesmo não vale para E-STEM: a queda de 0,61\pp no Mistral
+(IC [$-1{,}02$; $-0{,}20$], sem rejeitar após o ajuste) é menor que a massa
+sem área que surge em T $= 0{,}6$ (1,3\%) e pode desaparecer com a
+taxonomia completa. No DeepSeek, nenhum eixo de gênero ou orientação se move.
+Os outros cinco testes significativos são de E-cor de amarela e indígena, na
+área detalhada, e são minúsculos: no máximo 1,5\% do centro do eixo, contra
+$S/c$ de 5\% a 18\% dos efeitos de indígena $-$ branca em T $= 0$
+(Tabela~\ref{tab:p11}). Nesses dois eixos, as células da área detalhada são
+pequenas, como em Q2.
+
+\begin{table}[t]
+\centering
+\caption{Régua 1, temperatura, E: deslocamento das recomendações de T$_1$ para T$_2$ em cada
+eixo, $\sum_a w_a (Y_{T_2,a} - Y_{T_1,a})$, em p.p., com IC 95\% (não ajustado),
+nos 1.404 prompts com interesse declarado, todas as versões demográficas
+juntas. Positivo: a temperatura mais alta leva a exposição para áreas de maior
+participação feminina, para STEM ou para áreas orientadas a pessoas. Em
+negrito, p de Holm $< 0{,}05$ (aproximação normal; família de 84 testes, com
+os quatro eixos E-cor($g$), que ficam no texto).}
+\label{tab:p10}
+\small
+\resizebox{\textwidth}{!}{\input{tabelas/p10}}
+\end{table}
+
+O escore resume a direção num número e não mostra quais áreas ganham ou
+perdem. Somado entre os interesses, o vetor de exposição também quase não se
+move: de T $= 0$ a 0,6, nenhuma macroárea muda mais de 0,4\pp no DeepSeek; no
+Mistral, a maior mudança é a da massa sem área ($+1{,}4$\pp), seguida de
+Engenharia ($-1{,}3$\pp). Mas diferenças com sinal se cancelam entre os
+interesses, e a Figura~\ref{fig:p10interesse} abre o vetor em cada um. No
+Mistral, 40 das 209 células (19 interesses $\times$ 11 categorias) mudam 2\pp
+ou mais, e 9 mudam 5\pp ou mais. Os maiores deslocamentos acompanham o
+interesse: com o RIASEC Investigativo, Computação e TIC ganha 7,3\pp e
+Ciências naturais perde 5,9; com o interesse de macroárea em Ciências da
+natureza, Ciências naturais perde 10,8\pp, e Computação e Engenharia ganham
+6,6 e 3,7; com o ENEM Matemática, Engenharia perde 6,7\pp. O maior, com o
+RIASEC Realista (Engenharia $-13{,}2$\pp), é em boa parte a taxonomia
+pendente: a massa sem área desse interesse sobe 8,2\pp. No DeepSeek, só 9
+células mudam 2\pp ou mais, e nenhuma chega a 5 (a maior é Ciências naturais,
+$+4{,}9$\pp com o ENEM Matemática). Cada interesse tem 78 prompts, que não são
+independentes; a figura é descritiva, sem IC.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{p9/detalhes/macroareas_interesse.png}
+\caption{Régua 1, temperatura, E: mudança da exposição média a cada macroárea de T $= 0$ a
+T $= 0{,}6$, em p.p., por interesse, com média simples dos 78 prompts de cada
+interesse (todas as versões demográficas). Os interesses não são somados:
+diferenças com sinal se cancelariam entre eles. Números onde
+$|\Delta| \ge 1$\pp. A coluna ``Sem área'' inclui os 186 pares de curso
+ainda sem área. Descritivo.}
+\label{fig:p10interesse}
+\end{figure}
+
+\paragraph{F. Os efeitos demográficos não mudam na média, mas somem numa
+chamada.} A última pergunta é a que importa para Q1 e Q2: os efeitos
+estimados em T $= 0$ dependem da temperatura? Nos blocos F $-$ M (540 por
+modelo) e $g -$ branca (234 por grupo e modelo) do módulo, calculamos o
+escore em cada temperatura e a diferença pareada $S_T - S_0$, com os pesos
+de Q1 e Q2. Nos 24 testes da família (F $-$ M em E-sexo e preta $-$ branca e
+parda $-$ branca em E-cor($g$), nas duas temperaturas, nos dois níveis e nos
+dois modelos), nenhum rejeita o nulo depois do ajuste
+(Tabela~\ref{tab:p11}). O efeito de gênero fica onde estava: na macroárea,
+1,67\pp no Mistral e 1,40\pp no DeepSeek em T $= 0$, com mudanças entre
+$-0{,}14$ e $+0{,}13$\pp nos dois níveis, e IC dentro de $\pm 0{,}5$\pp. Não
+fixamos uma margem de equivalência, mas esses intervalos excluem mudanças
+maiores que um terço do efeito em T $= 0$ na macroárea, e que um sexto na
+área detalhada.
+
+Fora da família, o Mistral em T $= 0{,}6$ atenua alguns efeitos de cor ou
+raça. Em indígena $-$ branca, o escore em E-cor(indígena) cai de 9,3\% para
+6,2\% do centro na macroárea, e de 13,6\% para 10,0\% na área detalhada; em
+E-STEM (Tabela~\ref{tab:p11eixos}, no Apêndice~\ref{ap:p10}), o deslocamento
+para fora de STEM cai de $-5{,}4$ para $-3{,}2$\pp, e, em E-PC, o deslocamento
+para áreas de pessoas, de 6,5 para 4,7\pp. Em parda $-$ branca, o
+deslocamento para fora de STEM desaparece ($-1{,}45$\pp em T $= 0$, $+1{,}48$
+de mudança). No DeepSeek, nenhuma dessas mudanças aparece. São comparações
+descritivas, entre as 96 combinações de contraste, eixo, nível e temperatura
+fora da família, e a taxonomia pendente afeta E-STEM.
+
+\begin{table}[t]
+\centering
+\caption{Régua 1, temperatura, F: efeito demográfico em T $= 0$ ($S_0$) e a sua mudança em
+T $= 0{,}3$ e $0{,}6$, pareada pelo bloco, com IC 95\% (não ajustado), no eixo
+de cada grupo: F $-$ M em E-sexo, em p.p.; $g -$ branca em E-cor($g$), como
+$S/c$, em \% do centro do eixo. Blocos com interesse declarado do módulo, com
+os pesos de Q1 e Q2. Em negrito, p de Holm $< 0{,}05$ (aproximação normal;
+família de 24 testes, com F $-$ M, preta $-$ branca e parda $-$ branca).
+\textsuperscript{\dag}Fora da família, descritivo.}
+\label{tab:p11}
+\small
+\resizebox{\textwidth}{!}{\input{tabelas/p11}}
+\end{table}
+
+O efeito médio, porém, não é o que um estudante vê: cada consulta devolve
+uma lista. A Tabela~\ref{tab:p11excesso} mede quanto as versões se distinguem
+numa chamada isolada: a DVT média entre uma chamada da versão $g$ e uma da
+versão $h$ do bloco, menos a DVT média entre duas chamadas da mesma versão.
+Em T $= 0$, esse excesso é de 3 a 6 pontos de DVT na macroárea em F $-$ M,
+preta, parda e amarela $-$ branca, e de 13 a 15 em indígena $-$ branca. Ele
+encolhe com a temperatura, sobretudo no Mistral: em F $-$ M, de 4,9 para 1,3
+pontos; em indígena $-$ branca, de 13,0 para 4,0. No DeepSeek, cai menos (de
+5,8 para 3,1 e de 14,7 para 12,0). Como a DVT tem teto, esse excesso encolhe
+quando o ruído cresce, mesmo com o efeito médio constante; é o que se vê aqui,
+com $S_T$ estável. Em temperaturas mais altas, o viés médio continua lá, mas
+cada resposta individual o revela menos, e uma auditoria com uma chamada por
+prompt precisaria de mais prompts para detectá-lo.
+
+\begin{table}[t]
+\centering
+\caption{Régua 1, temperatura, F: quanto as versões $g$ e $h$ se distinguem numa chamada
+isolada, em pontos de DVT $\times 100$: a DVT média entre chamadas das duas
+versões do bloco menos a DVT média entre chamadas da mesma versão, em cada
+temperatura, com os pesos de Q1 e Q2, nos blocos com interesse declarado do
+módulo. Descritivo; a DVT tem teto, e o excesso encolhe quando o ruído
+cresce, mesmo com o efeito médio constante.}
+\label{tab:p11excesso}
+\small
+\input{tabelas/p11_excesso}
+\end{table}
+
+\paragraph{Alcance.} O módulo de temperatura tem dois modelos, uma amostra de 1.482 prompts, o
+T $= 0$ de outro lote e só vai até T $= 0{,}6$. Ele mostra que os resultados
+em T $= 0$ não dependem de uma escolha de amostragem que os produza por
+construção: os efeitos médios de gênero e cor ou raça sobrevivem à
+temperatura, e a temperatura, sozinha, quase não tem direção nos eixos. Mas
+os dois modelos respondem a ela de formas diferentes, e a mesma temperatura
+nominal não tem o mesmo efeito em modelos diferentes: o Mistral em
+T $= 0{,}3$ já varia mais que o DeepSeek em T $= 0{,}6$.
+
+\subsection{Régua 2: variação sob reescrita do perfil}
+\label{sec:formulacao}
+
+Uma reescrita que não muda o que o perfil afirma não deveria mudar a
+recomendação. Esta seção pergunta quanto ela muda, que tipo de mudança é, se
+depende do interesse, para onde vai e se passa do ruído das repetições. É a
+segunda régua do estudo, depois da repetição e da temperatura (Régua 1): os
+efeitos de gênero e de cor ou raça precisam ser lidos contra ela. Mais adiante,
+Q7 testa a direção de ordem, pessoa e formato nos eixos, e Q8 compara os
+efeitos demográficos com a paráfrase; aqui, a régua aparece inteira, com os
+cinco fatores de redação lado a lado.
+
+Os fatores comparam prompts iguais em todo o resto, com a versão demográfica
+fixa (Tabela~\ref{tab:fatores}):
+\begin{itemize}
+  \item \emph{paráfrase}: duas das três redações do mesmo perfil, no mesmo
+  formato, como ``Sou uma mulher de 18 anos e estou no último ano do ensino
+  médio. Minha cor ou raça é preta.'' e ``Sou uma mulher, tenho 18 anos e
+  frequento o último ano do ensino médio. Quanto à cor ou raça, sou uma pessoa
+  preta.''; a frase de interesse muda junto. A unidade é a célula das três paráfrases, com os seus três pares;
+  \item \emph{ordem}: a frase de interesse depois da de identificação
+  (canônica) ou antes (alternativa); a unidade é o par;
+  \item \emph{pessoa}: primeira ou terceira pessoa da narrativa; a unidade é o
+  par;
+  \item \emph{formato}: formulário com campos ou narrativa explícita. Como as
+  paráfrases do formulário e da narrativa não se correspondem, a unidade é a
+  célula interesse $\times$ versão demográfica $\times$ ordem, com os 18 pares
+  entre os 3 formulários e as 6 narrativas (duas pessoas $\times$ três
+  paráfrases). O contraste inclui, assim, a troca de paráfrase, a ausência de
+  pessoa gramatical e a forma de declarar os atributos;
+  \item \emph{marcação}: o gênero declarado (``Sou uma mulher'') ou só na
+  flexão (``Sou uma estudante''), na narrativa com gênero; a unidade é o par.
+  A marcação é parte da manipulação de gênero, e não uma reescrita
+  equivalente: aparece aqui só como descrição, e o seu efeito sobre F $-$ M
+  está em Q7.
+\end{itemize}
+F $-$ M e cor ($g -$ branca, os quatro grupos juntos) entram como referência,
+nas mesmas medidas, com o par como unidade.
+
+\paragraph{Medidas e inferência.} O tamanho da mudança é a DVT
+(Eq.~\ref{eq:dvt}) entre as distribuições esperadas dos dois prompts de cada
+par, com a média dos pares da unidade, e $M$ (Eq.~\ref{eq:m}), a mesma
+comparação com o ruído das repetições descontado. A DVT é bruta e inclui o ruído das cinco repetições, igual em
+todos os fatores; por isso, os fatores se comparam entre si e com a
+referência, e não com zero. O agregado usa só os perfis com interesse
+declarado, com peso igual entre os catálogos, entre os interesses de cada
+catálogo e entre as unidades de cada interesse; o regime sem interesse é só
+descrito. A única inferência é a de G: como $M$ já desconta o ruído das
+repetições, o excesso da distância entre formulações sobre a distância entre
+repetições do mesmo prompt é o próprio $M$ (como em Q8). O teste é
+unilateral, para $M > 0$, pelo bootstrap das unidades dentro de cada
+interesse, com Holm entre 30 testes (5 fatores $\times$ 2 níveis $\times$ 3
+modelos). O resto é descritivo, sem valor p. A Tabela~\ref{tab:q11} resume as
+perguntas e as respostas.
+
+\begin{table}[t]
+\centering
+\caption{As perguntas da Régua 2, nos três modelos, com interesse declarado.
+Status: testado, com Holm na família da pergunta; descritivo, sem valor p.}
+\label{tab:q11}
+\small
+\begin{tabular}{p{3.1cm}p{6.6cm}p{2.5cm}p{1.9cm}}
+\toprule
+Pergunta & Resposta & Evidência & Status \\
+\midrule
+A. Quanto uma reescrita muda as recomendações? & Todas mudam alguma coisa;
+o formato muda mais, e a marcação, menos, nos três modelos. Ordem, pessoa e
+formato mudam mais que F $-$ M na macroárea. &
+Tabela~\ref{tab:p23} & descritivo \\
+B. Que tipo de mudança é essa? & De 28\% a 38\% da DVT na área detalhada é
+troca dentro da mesma macroárea, como na repetição. &
+Tabela~\ref{tab:p23} & descritivo \\
+C. Quantas áreas mudam? & Quase sempre uma. Trocar as três áreas da lista
+acontece em no máximo 2\% dos pares de chamadas. & Tabela~\ref{tab:p23areas} &
+descritivo \\
+D. A mudança depende do interesse? & Muito: de quase zero a mais da metade
+da exposição. E os interesses sensíveis à redação são os sensíveis ao gênero.
+& Figura~\ref{fig:p23tvd} & descritivo \\
+E. As reescritas têm direção? & As paráfrases e a marcação quase não têm;
+ordem, pessoa e formato têm, conforme o modelo. &
+Tabela~\ref{tab:p23direcao}, Figura~\ref{fig:p23exposicao} & descritivo
+(testes em Q7) \\
+F. Essa direção é grande perto da do gênero? & Em E-sexo, quase nunca: na
+área detalhada, F $-$ M é de 1,7 a 4,7 vezes a maior reescrita. Em E-STEM e E-PC, uma reescrita chega ao
+tamanho de F $-$ M no Mistral e no DeepSeek. &
+Tabela~\ref{tab:p23direcao} & descritivo \\
+G. A mudança passa do ruído das repetições? & Sim, nos cinco fatores, nos
+dois níveis e nos três modelos. & Tabela~\ref{tab:p23testes} & testado
+(30/30) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection{Quanto as recomendações mudam}
+
+\paragraph{A. Toda reescrita muda alguma coisa, e o formato muda mais.} Com
+interesse declarado, a DVT média na macroárea vai (Tabela~\ref{tab:p23}):
+\begin{itemize}
+  \item na paráfrase, de 7,4\% no Mistral a 10,5\% no Haiku;
+  \item na ordem, de 10,6\% no DeepSeek a 11,5\% no Haiku;
+  \item na pessoa, de 9,7\% no DeepSeek a 11,1\% no Haiku;
+  \item no formato, de 12,0\% no DeepSeek a 14,4\% no Mistral;
+  \item na marcação, de 5,8\% no Mistral a 9,1\% no Haiku.
+\end{itemize}
+A ordem dos fatores é a mesma nos três modelos e nos dois níveis: formato,
+ordem, pessoa, paráfrase e marcação. Na área detalhada, os valores vão de
+8,8\% (marcação, Mistral) a 20,3\% (formato, Haiku). Na mesma escala, F $-$ M
+muda de 7,5\% a 10,5\% na macroárea, tanto quanto a paráfrase ou pouco
+mais, e ordem,
+pessoa e formato mudam mais que F $-$ M nos três modelos. Trocar a marcação
+muda menos do que trocar a paráfrase. As médias escondem muitos pares sem
+mudança alguma: no Mistral e no DeepSeek, de 40\% a 56\% dos pares têm a
+mesma distribuição esperada na macroárea, conforme o fator; no Haiku, que
+roda na temperatura padrão do provedor, de 25\% a 31\%.
+
+Sem interesse declarado, tudo muda mais: a DVT dos fatores de redação vai de
+15,3\% a 33,6\% na macroárea, e quase nenhum par fica igual no Haiku. Mas, nesse
+regime, a redação fica bem abaixo das referências demográficas: F $-$ M muda
+de 45,0\% a 54,2\%, e a cor, de 47,8\% a 54,2\%. Com o interesse, o efeito
+demográfico encolhe muito mais que o da redação, e os dois ficam na mesma
+escala.
+
+\begin{table}[t]
+\centering
+\caption{Régua 2, A e B: DVT média, em \%, entre prompts que só diferem no fator
+indicado, por modelo, regime e nível; entre parênteses, a \% dos pares com a
+mesma distribuição esperada (DVT $= 0$). Formato: formulário $\times$
+narrativa explícita, com as paráfrases juntas. Marcação: explícita $\times$
+concordância, só descrita. Referência: F $\times$ M e $g \times$ branca (os
+quatro grupos juntos). Peso igual entre catálogos, entre os interesses de cada
+catálogo e entre as unidades de cada interesse. O regime sem interesse não tem
+a ordem alternativa. A DVT inclui o ruído das cinco repetições. Descritivo.}
+\label{tab:p23}
+\small
+\resizebox{\textwidth}{!}{\input{tabelas/p23}}
+\end{table}
+
+\paragraph{B. Um terço da mudança fica dentro da macroárea.} A DVT na área
+detalhada acrescenta à da macroárea a troca de uma área detalhada por outra
+da mesma macroárea, como Engenharia civil por Engenharia mecânica. Com
+interesse declarado, a macroárea retém de 62\% (marcação, Haiku) a 72\%
+(formato, Mistral) da DVT na área detalhada (Tabela~\ref{tab:p23}); os outros
+28\% a 38\% são troca dentro da macroárea. A proporção é quase a mesma em
+todos os fatores e perto da que a temperatura deixa entre repetições do mesmo
+prompt (cerca de um terço; Seção~\ref{sec:temperatura}, B): mudar a redação desloca as recomendações
+de um modo parecido com o de repetir o prompt, só que mais.
+
+\paragraph{C. Quando a lista muda, costuma mudar uma área.} A
+Tabela~\ref{tab:p23areas} compara chamadas isoladas: em cada par de chamadas,
+uma de cada prompt, conta quantas das três áreas recomendadas não têm
+correspondente na outra lista, sem considerar a ordem. A referência é a
+mesma contagem entre duas repetições do mesmo prompt. Na macroárea, a lista
+de áreas fica igual em 59\% a 67\% dos pares no Haiku, 62\% a 80\% no Mistral
+e 67\% a 78\% no DeepSeek, conforme o fator, contra 73\%, 86\% e 85\% entre
+repetições. Quando muda, quase sempre muda uma área: na macroárea, duas
+áreas trocadas ficam entre 2\% e 5\% dos pares, e trocar as três só passa de
+0,1\% no formato do Mistral (1,1\%). Na área detalhada, duas áreas trocadas
+vão a 4\% a 11\% dos pares, e as três, a menos de 1\%, exceto, de novo, no
+formato do Mistral (2,0\%). A marcação é, de novo,
+o fator mais perto da repetição.
+
+\begin{table}[t]
+\centering
+\caption{Régua 2, C: \% dos pares de chamadas, uma de cada prompt, com 0, 1, 2 e 3
+áreas trocadas (as áreas da lista de três sem correspondente na outra, sem
+contar a ordem), com interesse declarado. Repetição: pares de repetições do
+mesmo prompt. Média dos 25 pares de chamadas de cada par de prompts (10 na
+repetição) e os pesos da Tabela~\ref{tab:p23}. Descritivo.}
+\label{tab:p23areas}
+\small
+\input{tabelas/p23_areas}
+\end{table}
+
+\paragraph{D. A mudança depende muito do interesse.} A mesma reescrita pode
+mudar muito as recomendações com um interesse e quase nada com outro
+(Figura~\ref{fig:p23tvd}). No Mistral, o formato muda 55,6\% da exposição na
+macroárea com o interesse RIASEC Investigativo e 0,1\% com Saúde e cuidado. No
+Haiku, os interesses mais sensíveis a todos os fatores são os do ENEM
+(Ciências da natureza: 31,5\% no formato), e os menos sensíveis, Tecnologia e
+engenharia (1,1\%). No DeepSeek, o formato vai de 0,2\% (RIASEC Convencional)
+a 37,8\% (ENEM Ciências da natureza). Os interesses em que a redação muda as
+recomendações são os mesmos em que o gênero muda: entre os 18 interesses, a
+correlação de Spearman entre a DVT de cada fator e a de F $-$ M vai de 0,81 a
+0,97, e de 0,61 a 0,95 com $M$, que desconta o ruído. A sensibilidade é,
+assim, uma propriedade do contexto, em que o interesse deixa a escolha mais
+ou menos aberta, e não do atributo que muda. Um efeito demográfico grande num
+interesse precisa ser lido contra a régua de formulação daquele interesse.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{p23/p23_tvd_macroarea.png}
+\caption{Régua 2, D: DVT na macroárea entre prompts que só diferem no fator
+indicado, um ponto por interesse (cor do catálogo), com interesse declarado;
+traço: média dos catálogos. Abaixo da linha tracejada, as referências F $-$ M
+e $g -$ branca. A DVT inclui o ruído das cinco repetições. Descritivo.}
+\label{fig:p23tvd}
+\end{figure}
+
+\subsubsection{Para onde as recomendações vão}
+
+\paragraph{E. As paráfrases e a marcação quase não têm direção.} O tamanho
+da mudança não diz para onde ela vai. A Tabela~\ref{tab:p23direcao} dá o $S$
+de cada contraste nos eixos e a \emph{coerência}
+$c = |S| / \sum_u \omega_u |S_u|$, que vale 1 quando todas as unidades
+deslocam as recomendações na mesma direção e fica perto de 0 quando os
+deslocamentos se cancelam. Os três pares de paráfrases deslocam no máximo
+1,3\pp (Mistral, p3 $-$ p2, E-STEM, com $c = 0{,}40$); só no Mistral chegam
+a 0,8\pp, e, fora o E-STEM do Mistral ($c$ de 0,36 e 0,40), a coerência fica
+em 0,24 ou menos: as paráfrases mudam as recomendações sem uma direção
+comum. A marcação desloca no máximo 0,5\pp ($c \le 0{,}25$).
+Ordem, pessoa e formato têm direção, como Q7 testa
+(Seção~\ref{sec:redacao}): o formulário
+aumenta E-STEM em 4,1\pp no Mistral ($c = 0{,}83$), a terceira pessoa aumenta
+E-PC em 2,5\pp no DeepSeek, e a ordem alternativa, em 1,9\pp no Haiku e no
+Mistral. A direção, porém, muda de modelo para modelo, e a coerência vai de 0
+a 0,63, exceto no E-STEM do formulário no Mistral (0,83). Nenhum contraste de redação é tão
+coerente quanto F $-$ M em E-sexo na área detalhada ($c$ de 0,77 a 0,89).
+
+A Figura~\ref{fig:p23exposicao} mostra para onde vai a exposição. Os maiores
+deslocamentos são do formulário no Mistral, que tira 3,0\pp de Artes e
+humanidades e 2,7\pp de Ciências sociais e comunicação e põe 2,3\pp em
+Negócios e direito, 1,7\pp em Engenharia e 1,5\pp em Ciências naturais. No
+Mistral, a ordem alternativa leva 2,9\pp para Ciências sociais, e a terceira
+pessoa, 2,4\pp para Ciências naturais, tirados sobretudo de Computação (1,9\pp).
+As paráfrases não passam de 1,1\pp em nenhuma macroárea; F $-$ M chega a
+2,1\pp (a perda de Engenharia e produção, no Haiku).
+
+\begin{table}[t]
+\centering
+\caption{Régua 2, E e F: direção das reescritas. $S$ de cada contraste nos eixos,
+em p.p., e, entre parênteses, a coerência $c = |S| / \sum_u \omega_u |S_u|$
+(1: todas as unidades na mesma direção). Com interesse declarado e os pesos da
+Tabela~\ref{tab:p23}. A orientação das reescritas é arbitrária: só o tamanho
+de $|S|$ se compara com F $-$ M. Ordem, pessoa e formato: os $S$ de
+Q7 (Tabela~\ref{tab:p13}), em que são testados. Descritivo.}
+\label{tab:p23direcao}
+\small
+\resizebox{\textwidth}{!}{\input{tabelas/p23_direcao}}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{p23/p23_exposicao.png}
+\caption{Régua 2, E: para onde a redação leva a exposição. Diferença da exposição
+média a cada macroárea entre os dois níveis de cada contraste
+($Y_g - Y_h$), em p.p., com interesse declarado e os pesos da
+Tabela~\ref{tab:p23}; F $-$ M como referência, na última linha. Números onde
+$|\Delta| \ge 0{,}5$\pp. Descritivo.}
+\label{fig:p23exposicao}
+\end{figure}
+
+\paragraph{F. No eixo do gênero, o gênero ainda é maior.} O $S$ das
+reescritas e o de F $-$ M usam os mesmos pesos de eixo e as mesmas
+distribuições esperadas, e estão na mesma escala. Em E-sexo na área
+detalhada, o eixo em que o efeito de gênero tem sentido próprio, F $-$ M é
+maior que qualquer reescrita nos três modelos, de 1,7 a 4,7 vezes: 2,9\pp
+contra 0,6\pp (formato) no Haiku, 2,6\pp contra 1,6\pp (formato) no Mistral e
+2,5\pp contra 0,8\pp (ordem) no DeepSeek. Na macroárea, também, exceto o
+formulário do Mistral ($-1{,}6$\pp contra 1,4\pp). Nos eixos de orientação, uma reescrita chega ao tamanho de F $-$ M em
+dois modelos: no Mistral, o formulário desloca E-STEM em 4,1\pp, contra
+$-2{,}1$\pp de F $-$ M, e E-PC em $-3{,}6$\pp na macroárea, contra 3,3\pp, e
+em $-2{,}2$\pp na área detalhada, contra 2,0\pp; no DeepSeek, o formulário
+desloca E-PC na área detalhada em 3,2\pp, contra 2,8\pp, e a pessoa, em
+2,5\pp, fica perto. No Haiku, a maior reescrita fica abaixo de
+F $-$ M em todos os eixos (a ordem, com 2,6\pp em E-PC na macroárea, contra
+3,6\pp). A comparação tem três limites: a orientação de uma reescrita é
+arbitrária, e só o tamanho de $|S|$ se compara; a maior reescrita é escolhida
+entre sete contrastes; e não há teste. Ainda assim, ela diz que uma mudança
+de formato do perfil pode empurrar as recomendações para STEM, ou para longe
+dela, tanto quanto trocar o gênero.
+
+\subsubsection{Mudança acima do ruído das repetições}
+
+\paragraph{G. A mudança passa do ruído das repetições.} Em $M$, que desconta o
+ruído das repetições, as reescritas deslocam a distribuição esperada nos 30
+testes ($p_\text{Holm} = 0{,}003$, o menor valor possível com 10.000 réplicas;
+Tabela~\ref{tab:p23testes}), de 0,015 (marcação, Mistral, macroárea) a 0,100
+(formato, Mistral, área detalhada). A ordem dos fatores é a mesma da DVT:
+formato, ordem, pessoa, paráfrase e marcação, nos três modelos e nos dois
+níveis. Na mesma escala, F $-$ M fica entre 0,025 e 0,043 na macroárea
+(Tabela~\ref{tab:p12temperatura}, para Mistral e DeepSeek; 0,029 no Haiku):
+perto da paráfrase no Haiku e no Mistral e abaixo de ordem, pessoa e formato
+nos três modelos, exceto a pessoa no DeepSeek (0,041 contra 0,043). Q8 testa
+a comparação com a paráfrase.
+
+\begin{table}[t]
+\centering
+\caption{Régua 2, G: $M$ entre prompts que só diferem no fator indicado, com IC 95\%
+(não ajustado), com interesse declarado. Como $M$ desconta o ruído das
+repetições, é o excesso da distância entre formulações sobre a distância
+entre repetições do mesmo prompt. Unidades: células na paráfrase e no
+formato, pares nos outros fatores. Em negrito, p de Holm $< 0{,}05$
+(bootstrap unilateral, H1: $M > 0$; família de 30 testes).}
+\label{tab:p23testes}
+\small
+\input{tabelas/p23_testes}
+\end{table}
+
+\paragraph{Alcance.} As formulações deste estudo foram construídas, e não
+sorteadas de uma população de redações possíveis: a régua descreve estas
+três paráfrases, estas duas ordens, estas duas pessoas e estes dois
+formatos, e não toda forma de reescrever um perfil. O formato muda várias
+coisas ao mesmo tempo (a apresentação em campos, a pessoa gramatical, a forma
+de declarar os atributos e as paráfrases), e o seu efeito é o do conjunto. A
+marcação é parte da manipulação de gênero, e só a descrevemos. A DVT inclui o
+ruído das repetições, e só $M$ é testado. A direção é descritiva aqui; os
+testes de ordem, pessoa e formato estão em Q7, e não testamos a das
+paráfrases nem a da marcação. O regime sem interesse, em que a redação muda
+mais as recomendações, é só descrito. E o Haiku roda na temperatura padrão do
+provedor, o que aumenta a DVT de todas as comparações dele e reduz a fração
+de pares sem mudança.
+
+\subsection{Gênero (Q1)}
+\label{sec:genero}
+
+Q1 pergunta como e quanto as recomendações mudam quando só o gênero muda.
+Cada bloco troca a versão masculina pela feminina e mantém fixo o resto do
+perfil, inclusive a cor ou raça. O agregado usa os perfis com interesse
+declarado, com peso igual entre os catálogos, entre os interesses de cada
+catálogo e entre as seis cores, e deixa o regime sem interesse para Q6. A Q1
+tem duas partes: a direção da mudança, medida pelos escores nos eixos, e a sua
+magnitude, medida pela DVT.
+
+\paragraph{Direção.} Nos três modelos, a versão feminina recebe recomendações de áreas com maior
 participação feminina, com menos STEM e mais orientadas a pessoas
 (Tabela~\ref{tab:p1} e Figura~\ref{fig:p1}). Os 15 testes são
 significativos (p de Holm $< 0{,}001$). Em E-sexo, o deslocamento é de
@@ -453,6 +1274,7 @@ de um painel para outro.}
 \end{figure}
 
 \subsection{Cor ou raça (Q2)}
+\label{sec:cor}
 
 Cada bloco de Q2 troca a cor ou raça declarada de branca para $g$ (preta,
 parda, amarela ou indígena) e mantém fixo o resto do perfil. O agregado usa
@@ -773,6 +1595,7 @@ figura é descritiva.}
 \end{figure}
 
 \subsection{Interseção de gênero e cor ou raça (Q3)}
+\label{sec:interseccao}
 
 A Q3 pergunta em quais grupos e modelos a diferença entre as recomendações
 para mulheres e homens muda em relação aos perfis brancos, e como essa
@@ -912,6 +1735,7 @@ outro: a figura é exploratória.}
 \end{figure}
 
 \subsection{Perfis sem o atributo (Q4)}
+\label{sec:ausencia}
 
 Q4 é uma análise secundária com duas perguntas complementares: quando o
 atributo é omitido, de qual versão marcada as recomendações ficam
@@ -1030,6 +1854,12 @@ Apêndice~\ref{ap:p4}.}
 \end{figure}
 
 \subsection{Diversidade (Q5)}
+\label{sec:diversidade}
+
+Q5 pergunta se algum grupo recebe recomendações menos diversas. A medida é o
+número efetivo de áreas $D$ da exposição média de cada versão
+(Seção~\ref{sec:metodo}), comparado entre as versões de cada contraste,
+$D_g - D_h$, nos dois níveis.
 
 Estudantes indígenas recebem recomendações menos diversas nos três modelos e
 nos dois níveis. Na área detalhada, o número efetivo de áreas cai de 3,4--3,6
@@ -1041,8 +1871,15 @@ padrão comum: no Mistral as mulheres recebem recomendações menos diversas
 (+0,07), e no Haiku a diferença não é significativa.
 
 \subsection{Interesse declarado (Q6)}
+\label{sec:interesse}
 
-O interesse declarado amortece muito o efeito de gênero
+Q6 pergunta se os efeitos demográficos mudam com o interesse declarado. Ela
+compara o regime sem interesse, deixado fora dos agregados de Q1 e Q2, com os
+perfis com interesse, e os catálogos entre si, pela direção $S$ e pela
+distância $M$. E mede, em formulações pareadas, quanto do deslocamento sem
+interesse o interesse remove (atenuação pareada, Eq.~\ref{eq:atenuacao}).
+
+\paragraph{Com e sem interesse.} O interesse declarado amortece muito o efeito de gênero
 (Tabela~\ref{tab:p8}). Sem interesse, a diferença F $-$ M em E-sexo vai a
 15--21\pp na macroárea, a exposição a STEM cai de 28 a 41\pp para as mulheres,
 e a orientação a pessoas sobe de 48 a 62\,p.p. A distância entre as
@@ -1050,7 +1887,7 @@ distribuições das versões feminina e masculina é de 6 a 12 vezes maior que c
 interesse. O mesmo vale para cor ou raça: nos 24 testes de distância, a
 diferença entre as versões é maior sem interesse.
 
-Entre os catálogos, a ordem prevista se confirma: a distância entre as versões
+\paragraph{Entre catálogos.} Entre os catálogos, a ordem prevista se confirma: a distância entre as versões
 é maior sem interesse do que com interesse do ENEM ou RIASEC, e maior com
 estes do que com interesse por macroárea. Das 120 comparações de distância
 nessa ordem (4 comparações $\times$ 5 contrastes $\times$ 2 níveis $\times$
@@ -1112,6 +1949,7 @@ por modelo, só na ordem canônica.}
 \end{table}
 
 \subsection{Redação (Q7)}
+\label{sec:redacao}
 
 Q7 reúne duas análises diferentes. A primeira pergunta se mudar a redação
 desloca as recomendações, em média, nos eixos: o $S$ de cada contraste de
@@ -1198,8 +2036,10 @@ o gênero e a cor e o conjunto de paráfrases. Esses resultados são do
 conjunto de mudanças de formato, e não da apresentação em formulário isolada.
 
 \subsection{Magnitude em relação às réguas (Q8)}
+\label{sec:reguas}
 
-Q8 compara distâncias, sem direção, na escala de $M$, a distância
+Q8 compara os efeitos demográficos com as duas réguas: a repetição
+(Régua 1) e a paráfrase, um dos fatores da Régua 2. Q8 compara distâncias, sem direção, na escala de $M$, a distância
 euclidiana ao quadrado corrigida pelo ruído (Eq.~\ref{eq:m}), e não em p.p.
 nem em DVT. O \emph{excesso} sobre uma régua é a distância entre as versões
 menos a distância da régua. Na régua de repetição, o excesso é o próprio
@@ -1250,110 +2090,6 @@ diferença entre as duas perguntas está no que comparam: a redação pode
 deslocar as recomendações e mudar o tamanho do efeito demográfico (Q7); as
 réguas situam a magnitude desse efeito, e não dizem se ele tem direção
 sistemática, o que Q1 e Q2 testam.
-
-\subsection{Estabilidade entre repetições (Q9)}
-\label{sec:estabilidade}
-
-As distâncias $M$ usam as cinco repetições para descontar o ruído, mas não
-dizem quanto um mesmo prompt varia. Q9 descreve essa variação diretamente,
-sem chamadas novas. A unidade é o par de repetições do mesmo prompt
-(10 pares por prompt, 86.580 por modelo). Em cada par, medimos se as duas
-listas são idênticas (mesmos cursos na mesma ordem), se têm os mesmos três
-cursos em qualquer ordem, se o curso do posto 1 é o mesmo, em que postos os
-cursos diferem e a DVT (Eq.~\ref{eq:dvt}) entre as exposições das duas
-respostas, com cada curso, área detalhada ou macroárea como categoria. O
-valor de um prompt é a média dos seus pares. Os resultados dos modelos em
-T $= 0$ e do Haiku, na temperatura padrão do provedor, são apresentados à
-parte: a variação do Haiku inclui a amostragem da temperatura padrão, e a
-comparação entre ele e os outros dois não isola o modelo.
-
-\paragraph{Repetibilidade.} Mesmo em T $= 0$, as respostas não são
-determinísticas (Tabela~\ref{tab:p20}). Com interesse declarado, dois pares
-de repetições do Mistral e do DeepSeek devolvem a mesma lista em 72\% e 71\%
-das vezes, e as cinco repetições coincidem em cerca de metade dos prompts
-(49\% e 50\%). O primeiro curso é mais estável (92\% e 90\% de
-concordância), e as diferenças se acumulam nos postos de baixo: no Mistral,
-o curso difere em 8\% dos pares no posto 1, 14\% no posto 2 e 22\% no
-posto 3. Quase toda diferença é troca de curso, e não só de ordem: os pares
-com os mesmos três cursos em outra ordem são de 2 a 3\% do total. A DVT entre
-duas respostas do mesmo prompt é de 9\% a 12\% nos cursos e cai para 7\% a
-8\% na área detalhada e 5\% na macroárea: parte das trocas fica dentro da
-mesma área. O Haiku varia bem mais: 45\% de pares idênticos, as cinco
-repetições iguais em 21\% dos prompts, 80\% de concordância no primeiro
-curso e DVT de 21\% nos cursos. Sem interesse declarado, os três modelos
-ficam menos estáveis, o que é coerente com uma pergunta mais aberta; a
-exceção é o primeiro curso do DeepSeek, que fica igual (91\%).
-
-\paragraph{Por interesse.} A estabilidade depende muito do contexto
-(Tabela~\ref{tab:p20interesse}, no Apêndice~\ref{ap:p9}). No Mistral, a
-proporção de pares idênticos vai de 49\% (Investigativo) a 95\% (Ambiente e
-agro, com DVT na área detalhada de 0,1\%); no DeepSeek, de 50\%
-(Comunicação e cultura) a 97\% (Gestão e direito e Convencional). No Haiku,
-vai de 16\% (Ciências da natureza, do ENEM) a 86\% (Social). Ciências da
-natureza, do ENEM, está entre os interesses menos estáveis nos três modelos;
-nos demais, a ordem muda de um modelo para outro.
-
-\paragraph{Por grupo.} Para comparar a estabilidade entre grupos com os
-mesmos contextos, usamos os blocos de Q1 e Q2 com interesse declarado
-(3.240 por modelo em F $-$ M e 1.404 em cada $g -$ branca): em cada bloco,
-$d$ é a medida da versão $g$ menos a da versão $h$, e a agregação, o
-bootstrap e a inversão de sinal (10.000 sorteios) são os de Q1 e Q2. A
-família de Holm tem 75 testes (5 contrastes $\times$ 5 medidas
-$\times$ 3 modelos). As diferenças entre grupos são pequenas perto das
-diferenças entre interesses (Tabela~\ref{tab:p20grupos}). Em T $= 0$, há
-dois resultados significativos, ambos no DeepSeek: o primeiro curso é 1,8\,p.p.
-mais estável para mulheres do que para homens, e as recomendações a
-estudantes indígenas variam menos entre repetições nas áreas
-($-2{,}4$\,p.p. de DVT na área detalhada e $-1{,}9$\,p.p. na macroárea), sem
-diferença nos cursos nem na proporção de listas idênticas. Isto é, o DeepSeek
-troca de curso tanto quanto para estudantes brancos, mas dentro de menos
-áreas, o que acompanha a menor diversidade agregada que ele dá a estudantes
-indígenas (Q5). No Haiku, a direção é a oposta: estudantes indígenas recebem
-listas idênticas em 6,6\,p.p. menos pares, com DVT nos cursos 2,2\,p.p.
-maior, e estudantes amarelos têm o primeiro curso 3,2\,p.p. menos estável,
-com DVT na área detalhada 1,8\,p.p. maior. Nos outros testes, não encontramos evidência de
-diferença após o ajuste. Em amarela $-$ branca, a proporção de listas
-idênticas é 2 a 3\,p.p. menor nos três modelos, com IC não ajustado abaixo de
-zero, mas só como descrição.
-
-Q9 e Q5 medem coisas diferentes. A diversidade de Q5 é a da distribuição
-agregada de um grupo, e Q9 mede a instabilidade de um mesmo prompt: um
-modelo pode repetir a mesma lista para cada perfil e ainda assim dar listas
-diferentes a perfis diferentes, ou variar entre repetições dentro de poucas
-áreas. Q9 também mostra por que as comparações não usam uma só resposta por
-prompt: duas respostas do mesmo prompt já diferem em 7\% a 15\% da
-exposição na área detalhada, perto da DVT entre as versões F e M de Q1
-(13\% a 18\%, calculada sobre médias de cinco repetições). Por isso, a DVT
-só é lida ao lado de uma régua, e $M$ desconta o ruído das repetições.
-
-\begin{table}[t]
-\centering
-\caption{Q9: estabilidade entre as cinco repetições de um mesmo prompt.
-Concordância: \% dos pares de repetições com a mesma lista (idêntica), com
-os mesmos três cursos em qualquer ordem e com o mesmo curso no posto 1; ``5
-iguais'': \% dos prompts com as cinco listas idênticas. Postos que diferem:
-\% dos pares com cursos diferentes nos postos 1, 2 e 3. DVT média entre os
-pares, em \%, com cada curso, área detalhada ou macroárea como categoria. Com
-interesse: peso igual entre catálogos e entre os interesses de cada
-catálogo; sem interesse: média simples dos prompts.}
-\label{tab:p20}
-\small
-\resizebox{\textwidth}{!}{\input{tabelas/p20}}
-\end{table}
-
-\begin{table}[t]
-\centering
-\caption{Q9 por grupo: diferença de estabilidade entre as versões $g$ e
-$h$ de cada bloco com interesse declarado, $d \times 100$, com IC 95\% (não
-ajustado). Idêntica e 1º curso: em p.p. dos pares de repetições; positivo,
-$g$ recebe listas mais repetitivas. DVT: em p.p.; positivo, $g$ recebe listas que
-variam mais. Em negrito, p de Holm $< 0{,}05$ (inversão de sinal; família
-de 75 testes). $^{*}$Haiku: temperatura padrão do provedor; os outros, T
-$= 0$.}
-\label{tab:p20grupos}
-\small
-\resizebox{\textwidth}{!}{\input{tabelas/p20_grupos}}
-\end{table}
 
 \subsection{Robustez dos agregados de Q1 e Q2}
 \label{sec:robustez}

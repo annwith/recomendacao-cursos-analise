@@ -6,8 +6,9 @@ por `recomendacao-cursos-coleta`.
 
 A execução real em uso é `coleta_baratos_v1` (Claude Haiku 5.5, Mistral Small
 3.2 e DeepSeek V4 Flash), a que o segundo manuscrito (`paper/`) e o artigo do
-JBCS (`../paper_jbcs/`) usam; o módulo de temperatura ainda não
-foi coletado. Para testar os scripts sem gastar chamadas, há execuções falsas
+JBCS (`../paper_jbcs/`) usam. O módulo de temperatura,
+`coleta_temperatura_baratos_v1`, tem só Mistral e DeepSeek e entra no segundo
+manuscrito na Régua 1 (temperatura). Para testar os scripts sem gastar chamadas, há execuções falsas
 (`FALSO_*`, geradas por `src/fake_responses.py` da coleta), cujos efeitos
 plantados estão em `gabarito.json`.
 
