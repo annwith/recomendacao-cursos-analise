@@ -42,7 +42,8 @@ Cegamento: cada chamada é independente e leva só as instruções, o nome do
 curso e o grau. Nada indica de qual modelo do estudo, prompt ou perfil o curso
 veio.
 
-Chaves de API, lidas do ambiente: `ANTHROPIC_API_KEY` e `DEEPINFRA_API_KEY`.
+Chaves de API, lidas do `.env` na raiz do repositório (ou do ambiente):
+`ANTHROPIC_API_KEY` e `DEEPINFRA_API_KEY`.
 """
 
 import hashlib
@@ -54,6 +55,7 @@ from pathlib import Path
 import anthropic
 import openai
 import pandas as pd
+from dotenv import load_dotenv
 
 DATA = Path(__file__).resolve().parent.parent / "data"
 
@@ -167,6 +169,7 @@ def main() -> None:
     Imprime o SHA-256 das instruções, que é o valor a congelar no log, e
     cada resposta à medida que chega.
     """
+    load_dotenv(DATA.parent / ".env")
     pendentes_csv, saida = Path(sys.argv[1]), Path(sys.argv[2])
     pendentes = pd.read_csv(pendentes_csv, dtype=str)
     estrutura = pd.read_csv(DATA / "cine_estrutura.csv", dtype=str)

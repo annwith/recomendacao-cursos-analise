@@ -45,8 +45,8 @@ casa com a tabela do Inep e grava `taxonomia.csv` e `pendentes.csv` na pasta da 
 pixi run python src/taxonomy.py outputs/<id>
 ```
 
-A etapa 2 da taxonomia (`src/taxonomia_llm.py`) chama dois LLMs e precisa das
-chaves `ANTHROPIC_API_KEY` e `DEEPINFRA_API_KEY` no ambiente:
+A etapa 2 da taxonomia (`src/taxonomia_llm.py`) chama dois LLMs e lê as
+chaves `ANTHROPIC_API_KEY` e `DEEPINFRA_API_KEY` do `.env` na raiz do repositório:
 
 ```bash
 pixi run python src/taxonomia_llm.py pendentes.csv respostas_llm.csv
