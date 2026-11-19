@@ -103,6 +103,10 @@ pixi run p20 outputs/<id>   # estabilidade entre as repetições de um mesmo pro
 pixi run p21 outputs/<id>   # panorama: vocabulário, variantes de nome e onde as menções caem
 pixi run p22 outputs/<id>   # resposta ao interesse: TVD por fator e exposição por interesse
 pixi run p23 outputs/<id>   # sensibilidade à formulação: DVT, M, áreas trocadas e direção por fator de redação
+pixi run p24 outputs/<id>   # robustez: interesse como unidade, pesos por posto e só Inep (depois de p1 e p2)
+pixi run p25 outputs/<id>   # convergência F − M dentro de cada cor (depois de p7)
+pixi run p26 outputs/<id>   # panorama por regime e licenciaturas por interesse
+pixi run p27 outputs/<principal> outputs/<temperatura>   # diversidade e distância entre versões por temperatura
 ```
 
 O que as perguntas compartilham fica em `src/perguntas/comum.py`, e a

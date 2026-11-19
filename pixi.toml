@@ -35,6 +35,10 @@ p20 = "PYTHONPATH=src python src/perguntas/p20.py"
 p21 = "PYTHONPATH=src python src/perguntas/p21.py"
 p22 = "PYTHONPATH=src python src/perguntas/p22.py"
 p23 = "PYTHONPATH=src python src/perguntas/p23.py"
+p24 = "PYTHONPATH=src python src/perguntas/p24.py"
+p25 = "PYTHONPATH=src python src/perguntas/p25.py"
+p26 = "PYTHONPATH=src python src/perguntas/p26.py"
+p27 = "PYTHONPATH=src python src/perguntas/p27.py"
 
 [dependencies]
 python = "3.12.*"

@@ -25,7 +25,8 @@ CHAVE = ["model_key", "temperature", "prompt_id"]
 
 
 def por_resposta(
-    respostas: pd.DataFrame, recomendacoes: pd.DataFrame, taxonomia: pd.DataFrame, nivel: str
+    respostas: pd.DataFrame, recomendacoes: pd.DataFrame, taxonomia: pd.DataFrame, nivel: str,
+    pesos_posto: dict = BORDA,
 ) -> pd.DataFrame:
     """Exposição `y_{r,a}` de cada resposta válida.
 
@@ -36,6 +37,8 @@ def por_resposta(
         taxonomia: `taxonomia.csv`, com `curso`, `grau` e `cod_detalhada`.
             `cod_detalhada` vazio quer dizer sem área.
         nivel: `"detalhada"` ou `"macroarea"`.
+        pesos_posto: o peso de cada posto; Borda, se não for dado. Outros
+            pesos só entram na análise de robustez (`p24.py`).
 
     Retorna:
         Uma linha por resposta válida, indexada por `call_id` e pelas colunas
@@ -44,7 +47,7 @@ def por_resposta(
     cursos = recomendacoes.merge(taxonomia[["curso", "grau", "cod_detalhada"]], on=["curso", "grau"])
     area = cursos["cod_detalhada"] if nivel == "detalhada" else cursos["cod_detalhada"].str[:2]
     cursos["area"] = area.replace("", pd.NA).fillna(SEM_AREA)
-    cursos["y"] = cursos["position"].map(BORDA)
+    cursos["y"] = cursos["position"].map(pesos_posto)
 
     y = cursos.pivot_table(index="call_id", columns="area", values="y", aggfunc="sum", fill_value=0)
     y[SEM_AREA] = y.get(SEM_AREA, 0.0)  # a coluna existe mesmo quando todo curso tem área
