@@ -671,7 +671,7 @@ Catálogo & Interesse & Macroáreas-alvo & Justificativa \\
 # Régua 1, repetição: os modelos em T = 0 primeiro; o Haiku, na temperatura padrão, à parte.
 GRUPOS_P20 = {r"T $= 0$": ["mistral-small-3-2", "deepseek-v4-flash-0731"],
               "Temperatura padrão do provedor": ["claude-haiku-5-5"]}
-MEDIDAS_P20 = {"identica": "Idêntica", "primeiro": r"1º curso", "tvd_curso": "DVT, cursos",
+MEDIDAS_P20 = {"identica": "Idêntica", "primeiro": r"1º curso",
                "tvd_detalhada": "DVT, det.", "tvd_macroarea": "DVT, macro"}
 pct = lambda x: f"{round(100 * x) + 0:d}"
 
@@ -712,7 +712,7 @@ def p20_testes(t: pd.DataFrame, arquivo: str) -> None:
             corpo.append(" & ".join(celulas + [celula(t.loc[(c, modelo, m)].rename({"d": "S"}), "p_holm")
                                                for m in MEDIDAS_P20]) + r" \\")
         corpo.append(r"\addlinespace")
-    (SAIDA / arquivo).write_text(r"""\begin{tabular}{llccccc}
+    (SAIDA / arquivo).write_text(r"""\begin{tabular}{llcccc}
 \toprule
 $g - h$ & Modelo & """ + " & ".join(MEDIDAS_P20.values()) + r""" \\
 \midrule

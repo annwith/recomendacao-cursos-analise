@@ -40,8 +40,9 @@ Passos:
    interesses e estratos do outro atributo (como P1 e P2); IC 95% do
    bootstrap dos blocos dentro de interesse × estrato; valor p da inversão de
    sinal com 10.000 trocas (trocar g e h troca o sinal de `d`). Família
-   `p20`: Holm entre 5 contrastes × 5 medidas (`MEDIDAS`) × modelos; o piso
-   1/(B + 1) fica abaixo de 0,05/150 com 6 modelos.
+   `p20`: Holm entre 5 contrastes × 4 medidas (`MEDIDAS`; `tvd_curso` fica
+   só nas descritivas) × modelos; o piso 1/(B + 1) fica abaixo de 0,05/120
+   com 6 modelos.
 
 Cada modelo roda numa só temperatura (T = 0; Claude Haiku na padrão do
 provedor, D-023). A estabilidade do Haiku inclui o sorteio da temperatura
@@ -76,7 +77,7 @@ from p7 import contrastes
 B = 10_000  # trocas de sinal por teste
 NIVEIS_TVD = ["curso", "detalhada", "macroarea"]
 TODAS = ["identica", "conjunto", "primeiro", "dif_1", "dif_2", "dif_3"] + [f"tvd_{n}" for n in NIVEIS_TVD]
-MEDIDAS = {"identica": "Lista idêntica", "primeiro": "Mesmo 1º curso", "tvd_curso": "DVT, cursos",
+MEDIDAS = {"identica": "Lista idêntica", "primeiro": "Mesmo 1º curso",
            "tvd_detalhada": "DVT, detalhada", "tvd_macroarea": "DVT, macroárea"}
 AGREGACAO = ["interest_catalog", "interest", "estrato"]
 
