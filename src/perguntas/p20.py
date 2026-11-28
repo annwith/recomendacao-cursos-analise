@@ -16,7 +16,7 @@ Passos:
 
 1. A unidade é o par de repetições válidas do mesmo prompt executado (modelo,
    temperatura, prompt): com 5 repetições, 10 pares. Um curso é o par
-   (`curso`, `grau`) normalizado da taxonomia. Em cada par:
+   (`curso`, `grau`) como o modelo escreveu, sem normalizar. Em cada par:
     - `identica`: as duas listas são iguais, na mesma ordem;
     - `conjunto`: os mesmos três cursos, em qualquer ordem;
     - `primeiro`: o mesmo curso no posto 1;
